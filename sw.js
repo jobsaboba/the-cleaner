@@ -1,5 +1,5 @@
 /* The Cleaner — app shell + always-fresh sheet */
-const CACHE = "cleaner-v5";
+const CACHE = "cleaner-v6";
 const SHELL = [
   "./",
   "./index.html",

@@ -1,5 +1,7 @@
 # The Cleaner
 
+**Live app: <https://jobsaboba.github.io/the-cleaner/>**
+
 The Grail's No.1 in non-handicaps. A clean daily sheet, one win bet per
 qualifier, **0.5% of the rolling bank** — no ladder, no each-way, no Position
 Payout.
@@ -58,8 +60,16 @@ HOST=0.0.0.0 ./run.sh    # one-off LAN server
 
 ## On the phone
 
-A small systemd user service serves the app on the home network and starts at
-boot:
+Open **<https://jobsaboba.github.io/the-cleaner/>** on the phone:
+
+- **iPhone:** Safari → Share → **Add to Home Screen**
+- **Android:** Chrome → ⋮ → **Install app** / **Add to Home screen**
+
+The GitHub Pages copy is HTTPS, so this is a real installable PWA: standalone
+window, offline shell and cached sheet.
+
+There is also a local-only copy for development, served on the home network by
+a systemd user service:
 
 ```text
 http://192.168.0.112:8091/     # current LAN address
@@ -72,12 +82,8 @@ systemctl --user restart the-cleaner
 journalctl --user -u the-cleaner -n 50
 ```
 
-Open the URL on a phone connected to the same Wi-Fi, then use **Share → Add to
-Home Screen** on iOS or **menu → Add to Home screen** on Android.
-
-That is a home-screen shortcut over HTTP. The full installable PWA, including
-offline caching, needs HTTPS. For access away from home, put it behind
-Tailscale Serve or a static host; neither is configured yet.
+The LAN copy is HTTP, so the service worker/offline install only works on the
+Pages URL.
 
 `pipeline/build.py` reads:
 
@@ -100,10 +106,25 @@ Installed in the user crontab:
 
 `cleaner-morning.sh` waits up to 15 minutes for the Grail's 05:00 sheet, then
 rebuilds. `cleaner-results.sh` rebuilds after the afternoon result passes, so
-the local app shows settled picks without waiting until tomorrow. Both write a
+the app shows settled picks without waiting until tomorrow. Both write a
 single log: `~/racing-scripts/cache/cleaner.log`.
 
-They only write local files. Nothing is committed or pushed.
+After a successful build they run `pipeline/publish.sh`, which pushes the
+static app and sheet to GitHub Pages. It ignores timestamp-only changes, so a
+quiet day does not create a commit every half hour, and it retries an earlier
+failed push. The push uses a repository deploy key at
+`~/.ssh/the-cleaner-deploy`; no GitHub token is stored in the cron job.
+
+## Hosting
+
+| | |
+|---|---|
+| App | <https://jobsaboba.github.io/the-cleaner/> |
+| Repo | <https://github.com/jobsaboba/the-cleaner> |
+| Pages source | `main` branch, repository root, `.nojekyll` |
+| Local service | `the-cleaner.service` on port 8091 |
+
+The repository is public; the source, builder and daily sheet are all visible.
 
 ## Files
 
@@ -116,6 +137,8 @@ They only write local files. Nothing is committed or pushed.
 | `manifest.webmanifest` | Install metadata |
 | `icons/` | PWA icons |
 | `pipeline/build.py` | Grail → Cleaner data builder |
+| `pipeline/publish.sh` | Commit/push the app and changed sheet to Pages |
 | `data/cleaner.json` | Every day, pick, result, stake and bank point |
 
-Nothing is published or committed automatically from this app.
+The hosted copy is updated automatically by the local cron; the LAN service is
+only a development preview.
