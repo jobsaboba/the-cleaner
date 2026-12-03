@@ -52,6 +52,9 @@ cd ~/projects/the-cleaner
 # rebuild the app data from the Grail files (after each Grail publish/settle)
 python3 pipeline/build.py
 
+# rebuild and push the hosted copy to GitHub Pages
+pipeline/publish.sh
+
 # preview locally (stop the background service first if it is running)
 systemctl --user stop the-cleaner
 ./run.sh                 # http://127.0.0.1:8091/
