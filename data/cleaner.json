@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-04T16:17:01+00:00",
+  "generated": "2026-12-04T18:17:01+00:00",
   "latest": "2026-12-04",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-04",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-04",
-    "bets": 234,
+    "bets": 235,
     "wins": 93,
-    "losses": 141,
-    "strike": 39.7,
-    "staked": 21.36,
+    "losses": 142,
+    "strike": 39.6,
+    "staked": 21.47,
     "returned": 33.12,
-    "profit": 11.76,
-    "roi": 55.1,
+    "profit": 11.65,
+    "roi": 54.3,
     "bank_start": 10.0,
-    "bank_end": 21.76,
+    "bank_end": 21.65,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -16.3,
     "max_losing_run": 15,
-    "pending": 2,
+    "pending": 1,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 11.7,
-    "flat_profit": 8.38,
-    "flat_roi": 71.6,
+    "flat_staked": 11.75,
+    "flat_profit": 8.33,
+    "flat_roi": 70.9,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 14,
+        "bets": 15,
         "wins": 3,
-        "staked": 1.54,
-        "profit": -0.42,
-        "roi": -27.3,
-        "strike": 21.4
+        "staked": 1.65,
+        "profit": -0.53,
+        "roi": -32.1,
+        "strike": 20.0
       }
     ],
     "recent": [
+      {
+        "time": "17:30",
+        "meeting": "Dundalk",
+        "race": "Irishinjuredjockeys.com Maiden",
+        "class": "",
+        "distance": "1m",
+        "horse": "On Just Terms",
+        "odds": "8/11",
+        "dec": 1.7273,
+        "score": 51.6,
+        "gap": 21.48,
+        "stars": 5,
+        "jockey": "J M Sheridan",
+        "trainer": "J P O'Brien",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 5,
+        "stake": 0.11,
+        "profit": -0.11,
+        "bank_after": 21.65,
+        "date": "2026-12-04"
+      },
       {
         "time": "15:36",
         "meeting": "Exeter",
@@ -402,29 +425,6 @@
         "stake": 0.11,
         "profit": 0.33,
         "bank_after": 22.57,
-        "date": "2026-12-01"
-      },
-      {
-        "time": "13:40",
-        "meeting": "Southwell",
-        "race": "Book The Bistro In Seasons Restaurant NH Flat Race (Conditional/Amateur) (GBB Race)",
-        "class": "5",
-        "distance": "1m 7f 182y",
-        "horse": "Home Preserves",
-        "odds": "11/2",
-        "dec": 6.5,
-        "score": 108.0,
-        "gap": 11.35,
-        "stars": 4,
-        "jockey": "Lewis Saunders",
-        "trainer": "O Murphy",
-        "value": true,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 7,
-        "stake": 0.11,
-        "profit": -0.11,
-        "bank_after": 22.24,
         "date": "2026-12-01"
       }
     ]
@@ -9432,12 +9432,12 @@
           "jockey": "J M Sheridan",
           "trainer": "J P O'Brien",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.11,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.11,
+          "bank_after": 21.65
         },
         {
           "time": "19:30",
@@ -9472,15 +9472,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 2,
+      "pending": 1,
       "voids": 0,
-      "bets": 3,
+      "bets": 4,
       "wins": 0,
-      "staked": 0.33,
+      "staked": 0.44,
       "returned": 0.0,
-      "profit": -0.33,
+      "profit": -0.44,
       "bank_start": 22.09,
-      "bank_end": 21.76
+      "bank_end": 21.65
     }
   ],
   "equity": [
@@ -10142,7 +10142,7 @@
     },
     {
       "date": "2026-12-04",
-      "bank": 21.76
+      "bank": 21.65
     }
   ]
 }
