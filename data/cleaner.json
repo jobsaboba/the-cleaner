@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-04T18:17:01+00:00",
+  "generated": "2026-12-04T20:17:01+00:00",
   "latest": "2026-12-04",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-04",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-04",
-    "bets": 235,
+    "bets": 236,
     "wins": 93,
-    "losses": 142,
-    "strike": 39.6,
-    "staked": 21.47,
+    "losses": 143,
+    "strike": 39.4,
+    "staked": 21.58,
     "returned": 33.12,
-    "profit": 11.65,
-    "roi": 54.3,
+    "profit": 11.54,
+    "roi": 53.5,
     "bank_start": 10.0,
-    "bank_end": 21.65,
+    "bank_end": 21.54,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -16.3,
     "max_losing_run": 15,
-    "pending": 1,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 11.75,
-    "flat_profit": 8.33,
-    "flat_roi": 70.9,
+    "flat_staked": 11.8,
+    "flat_profit": 8.28,
+    "flat_roi": 70.1,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 15,
+        "bets": 16,
         "wins": 3,
-        "staked": 1.65,
-        "profit": -0.53,
-        "roi": -32.1,
-        "strike": 20.0
+        "staked": 1.76,
+        "profit": -0.64,
+        "roi": -36.4,
+        "strike": 18.8
       }
     ],
     "recent": [
+      {
+        "time": "19:30",
+        "meeting": "Dundalk",
+        "race": "Gorman Gearboxes Ltd. Maiden",
+        "class": "",
+        "distance": "1m 2f 150y",
+        "horse": "Sargent Lightfoot",
+        "odds": "100/1",
+        "dec": 101.0,
+        "score": 89.0,
+        "gap": 24.89,
+        "stars": 2,
+        "jockey": "Adam Browne-Souza",
+        "trainer": "Miss S J Harty",
+        "value": true,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 9,
+        "stake": 0.11,
+        "profit": -0.11,
+        "bank_after": 21.54,
+        "date": "2026-12-04"
+      },
       {
         "time": "17:30",
         "meeting": "Dundalk",
@@ -402,29 +425,6 @@
         "stake": 0.11,
         "profit": -0.11,
         "bank_after": 22.46,
-        "date": "2026-12-01"
-      },
-      {
-        "time": "14:15",
-        "meeting": "Southwell",
-        "race": "Dance Through The Decades Christmas Parties Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "1m 7f 182y",
-        "horse": "Quaviste",
-        "odds": "3/1",
-        "dec": 4.0,
-        "score": 191.3,
-        "gap": 66.32,
-        "stars": 4,
-        "jockey": "Harry Skelton",
-        "trainer": "D Skelton",
-        "value": false,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.11,
-        "profit": 0.33,
-        "bank_after": 22.57,
         "date": "2026-12-01"
       }
     ]
@@ -9454,12 +9454,12 @@
           "jockey": "Adam Browne-Souza",
           "trainer": "Miss S J Harty",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 9,
           "stake": 0.11,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.11,
+          "bank_after": 21.54
         }
       ],
       "scan": {
@@ -9471,16 +9471,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 1,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 4,
+      "bets": 5,
       "wins": 0,
-      "staked": 0.44,
+      "staked": 0.55,
       "returned": 0.0,
-      "profit": -0.44,
+      "profit": -0.55,
       "bank_start": 22.09,
-      "bank_end": 21.65
+      "bank_end": 21.54
     }
   ],
   "equity": [
@@ -10142,7 +10142,7 @@
     },
     {
       "date": "2026-12-04",
-      "bank": 21.65
+      "bank": 21.54
     }
   ]
 }
