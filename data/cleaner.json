@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-04T13:17:02+00:00",
+  "generated": "2026-12-04T13:47:02+00:00",
   "latest": "2026-12-04",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-04",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-04",
-    "bets": 232,
+    "bets": 233,
     "wins": 93,
-    "losses": 139,
-    "strike": 40.1,
-    "staked": 21.14,
+    "losses": 140,
+    "strike": 39.9,
+    "staked": 21.25,
     "returned": 33.12,
-    "profit": 11.98,
-    "roi": 56.7,
+    "profit": 11.87,
+    "roi": 55.9,
     "bank_start": 10.0,
-    "bank_end": 21.98,
+    "bank_end": 21.87,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -16.3,
     "max_losing_run": 15,
-    "pending": 4,
+    "pending": 3,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 11.6,
-    "flat_profit": 8.48,
-    "flat_roi": 73.1,
+    "flat_staked": 11.65,
+    "flat_profit": 8.43,
+    "flat_roi": 72.3,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 12,
+        "bets": 13,
         "wins": 3,
-        "staked": 1.32,
-        "profit": -0.2,
-        "roi": -15.2,
-        "strike": 25.0
+        "staked": 1.43,
+        "profit": -0.31,
+        "roi": -21.7,
+        "strike": 23.1
       }
     ],
     "recent": [
+      {
+        "time": "13:00",
+        "meeting": "Uttoxeter",
+        "race": "QuinnBet Daily Free Bet 'Chasing Excellence' Beginners' Chase (GBB Race)",
+        "class": "3",
+        "distance": "2m 4f",
+        "horse": "Scorpio Rising",
+        "odds": "9/2",
+        "dec": 5.5,
+        "score": 148.7,
+        "gap": 48.59,
+        "stars": 3,
+        "jockey": "S Bowen",
+        "trainer": "O Murphy",
+        "value": true,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 4,
+        "stake": 0.11,
+        "profit": -0.11,
+        "bank_after": 21.87,
+        "date": "2026-12-04"
+      },
       {
         "time": "12:30",
         "meeting": "Uttoxeter",
@@ -402,29 +425,6 @@
         "stake": 0.11,
         "profit": 0.28,
         "bank_after": 22.35,
-        "date": "2026-12-01"
-      },
-      {
-        "time": "11:50",
-        "meeting": "Clonmel",
-        "race": "Adare Manor Opportunity Maiden Hurdle",
-        "class": "",
-        "distance": "2m 102y",
-        "horse": "Elite Ocean",
-        "odds": "9/4",
-        "dec": 3.25,
-        "score": 39.7,
-        "gap": 5.67,
-        "stars": 4,
-        "jockey": "Thomas O'Connor",
-        "trainer": "T Cooper",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 5,
-        "stake": 0.11,
-        "profit": -0.11,
-        "bank_after": 22.07,
         "date": "2026-12-01"
       }
     ]
@@ -9388,12 +9388,12 @@
           "jockey": "S Bowen",
           "trainer": "O Murphy",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 4,
           "stake": 0.11,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.11,
+          "bank_after": 21.87
         },
         {
           "time": "15:36",
@@ -9472,15 +9472,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 4,
+      "pending": 3,
       "voids": 0,
-      "bets": 1,
+      "bets": 2,
       "wins": 0,
-      "staked": 0.11,
+      "staked": 0.22,
       "returned": 0.0,
-      "profit": -0.11,
+      "profit": -0.22,
       "bank_start": 22.09,
-      "bank_end": 21.98
+      "bank_end": 21.87
     }
   ],
   "equity": [
@@ -10142,7 +10142,7 @@
     },
     {
       "date": "2026-12-04",
-      "bank": 21.98
+      "bank": 21.87
     }
   ]
 }
