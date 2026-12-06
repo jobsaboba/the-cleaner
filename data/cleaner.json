@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T13:47:02+00:00",
+  "generated": "2026-12-06T16:17:01+00:00",
   "latest": "2026-12-06",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-06",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-06",
-    "bets": 246,
+    "bets": 247,
     "wins": 96,
-    "losses": 150,
-    "strike": 39.0,
-    "staked": 22.68,
+    "losses": 151,
+    "strike": 38.9,
+    "staked": 22.79,
     "returned": 33.93,
-    "profit": 11.25,
-    "roi": 49.6,
+    "profit": 11.14,
+    "roi": 48.9,
     "bank_start": 10.0,
-    "bank_end": 21.25,
+    "bank_end": 21.14,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -16.3,
     "max_losing_run": 15,
-    "pending": 1,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 12.3,
-    "flat_profit": 8.15,
-    "flat_roi": 66.2,
+    "flat_staked": 12.35,
+    "flat_profit": 8.1,
+    "flat_roi": 65.6,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 26,
+        "bets": 27,
         "wins": 6,
-        "staked": 2.86,
-        "profit": -0.93,
-        "roi": -32.5,
-        "strike": 23.1
+        "staked": 2.97,
+        "profit": -1.04,
+        "roi": -35.0,
+        "strike": 22.2
       }
     ],
     "recent": [
+      {
+        "time": "15:30",
+        "meeting": "Huntingdon",
+        "race": "Sky Bet, For The Fans Henrietta Knight Mares' Open NH Flat Race (Listed) (GBB Race)",
+        "class": "1",
+        "distance": "1m 7f 171y",
+        "horse": "Soleretta",
+        "odds": "13/8",
+        "dec": 2.625,
+        "score": 189.0,
+        "gap": 55.89,
+        "stars": 5,
+        "jockey": "Harry Skelton",
+        "trainer": "D Skelton",
+        "value": false,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.11,
+        "profit": -0.11,
+        "bank_after": 21.14,
+        "date": "2026-12-06"
+      },
       {
         "time": "12:55",
         "meeting": "Cork",
@@ -402,29 +425,6 @@
         "stake": 0.11,
         "profit": -0.11,
         "bank_after": 21.54,
-        "date": "2026-12-04"
-      },
-      {
-        "time": "17:30",
-        "meeting": "Dundalk",
-        "race": "Irishinjuredjockeys.com Maiden",
-        "class": "",
-        "distance": "1m",
-        "horse": "On Just Terms",
-        "odds": "8/11",
-        "dec": 1.7273,
-        "score": 51.6,
-        "gap": 21.48,
-        "stars": 5,
-        "jockey": "J M Sheridan",
-        "trainer": "J P O'Brien",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 5,
-        "stake": 0.11,
-        "profit": -0.11,
-        "bank_after": 21.65,
         "date": "2026-12-04"
       }
     ]
@@ -9744,12 +9744,12 @@
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.11,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.11,
+          "bank_after": 21.14
         }
       ],
       "scan": {
@@ -9761,16 +9761,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 1,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 4,
+      "bets": 5,
       "wins": 1,
-      "staked": 0.44,
+      "staked": 0.55,
       "returned": 0.3,
-      "profit": -0.14,
+      "profit": -0.25,
       "bank_start": 21.39,
-      "bank_end": 21.25
+      "bank_end": 21.14
     }
   ],
   "equity": [
@@ -10440,7 +10440,7 @@
     },
     {
       "date": "2026-12-06",
-      "bank": 21.25
+      "bank": 21.14
     }
   ]
 }
