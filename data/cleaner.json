@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T13:17:02+00:00",
+  "generated": "2026-12-06T13:47:02+00:00",
   "latest": "2026-12-06",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-06",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-06",
-    "bets": 245,
-    "wins": 95,
+    "bets": 246,
+    "wins": 96,
     "losses": 150,
-    "strike": 38.8,
-    "staked": 22.57,
-    "returned": 33.63,
-    "profit": 11.06,
-    "roi": 49.0,
+    "strike": 39.0,
+    "staked": 22.68,
+    "returned": 33.93,
+    "profit": 11.25,
+    "roi": 49.6,
     "bank_start": 10.0,
-    "bank_end": 21.06,
+    "bank_end": 21.25,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -16.3,
     "max_losing_run": 15,
-    "pending": 2,
+    "pending": 1,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 12.25,
-    "flat_profit": 8.06,
-    "flat_roi": 65.8,
+    "flat_staked": 12.3,
+    "flat_profit": 8.15,
+    "flat_roi": 66.2,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 25,
-        "wins": 5,
-        "staked": 2.75,
-        "profit": -1.12,
-        "roi": -40.7,
-        "strike": 20.0
+        "bets": 26,
+        "wins": 6,
+        "staked": 2.86,
+        "profit": -0.93,
+        "roi": -32.5,
+        "strike": 23.1
       }
     ],
     "recent": [
+      {
+        "time": "12:55",
+        "meeting": "Cork",
+        "race": "BAR 1 Betting Maiden Hurdle (Div 2)",
+        "class": "",
+        "distance": "2m 1f 75y",
+        "horse": "The Wager",
+        "odds": "7/4",
+        "dec": 2.75,
+        "score": 188.8,
+        "gap": 118.65,
+        "stars": 4,
+        "jockey": "Paul Townend",
+        "trainer": "W P Mullins",
+        "value": true,
+        "status": "won",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.11,
+        "profit": 0.19,
+        "bank_after": 21.25,
+        "date": "2026-12-06"
+      },
       {
         "time": "12:45",
         "meeting": "Huntingdon",
@@ -402,29 +425,6 @@
         "stake": 0.11,
         "profit": -0.11,
         "bank_after": 21.65,
-        "date": "2026-12-04"
-      },
-      {
-        "time": "15:36",
-        "meeting": "Exeter",
-        "race": "Thanks For Everything Dr Tim Tilsley Open NH Flat Race (GBB Race)",
-        "class": "5",
-        "distance": "2m 161y",
-        "horse": "Midnight Voyage",
-        "odds": "10/3",
-        "dec": 4.3333,
-        "score": 105.6,
-        "gap": 26.71,
-        "stars": 4,
-        "jockey": "Harry Cobden",
-        "trainer": "Miss E C Lavelle",
-        "value": true,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.11,
-        "profit": -0.11,
-        "bank_after": 21.76,
         "date": "2026-12-04"
       }
     ]
@@ -9722,12 +9722,12 @@
           "jockey": "Paul Townend",
           "trainer": "W P Mullins",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.11,
-          "profit": null,
-          "bank_after": null
+          "profit": 0.19,
+          "bank_after": 21.25
         },
         {
           "time": "15:30",
@@ -9762,15 +9762,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 2,
+      "pending": 1,
       "voids": 0,
-      "bets": 3,
-      "wins": 0,
-      "staked": 0.33,
-      "returned": 0.0,
-      "profit": -0.33,
+      "bets": 4,
+      "wins": 1,
+      "staked": 0.44,
+      "returned": 0.3,
+      "profit": -0.14,
       "bank_start": 21.39,
-      "bank_end": 21.06
+      "bank_end": 21.25
     }
   ],
   "equity": [
@@ -10440,7 +10440,7 @@
     },
     {
       "date": "2026-12-06",
-      "bank": 21.06
+      "bank": 21.25
     }
   ]
 }
