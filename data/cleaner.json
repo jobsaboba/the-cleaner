@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-07T13:17:01+00:00",
+  "generated": "2026-12-07T14:17:02+00:00",
   "latest": "2026-12-07",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-07",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-07",
-    "bets": 250,
+    "bets": 251,
     "wins": 97,
-    "losses": 153,
-    "strike": 38.8,
-    "staked": 23.12,
+    "losses": 154,
+    "strike": 38.6,
+    "staked": 23.23,
     "returned": 34.14,
-    "profit": 11.02,
-    "roi": 47.7,
+    "profit": 10.91,
+    "roi": 47.0,
     "bank_start": 10.0,
-    "bank_end": 21.02,
+    "bank_end": 20.91,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -16.3,
+    "max_drawdown_pct": -16.5,
     "max_losing_run": 15,
-    "pending": 3,
+    "pending": 2,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 12.5,
-    "flat_profit": 8.04,
-    "flat_roi": 64.3,
+    "flat_staked": 12.55,
+    "flat_profit": 7.99,
+    "flat_roi": 63.7,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 30,
+        "bets": 31,
         "wins": 7,
-        "staked": 3.3,
-        "profit": -1.16,
-        "roi": -35.2,
-        "strike": 23.3
+        "staked": 3.41,
+        "profit": -1.27,
+        "roi": -37.2,
+        "strike": 22.6
       }
     ],
     "recent": [
+      {
+        "time": "13:25",
+        "meeting": "Ffos Las",
+        "race": "Turf Services EBF 'National Hunt' Maiden Hurdle (GBB Race)",
+        "class": "4",
+        "distance": "2m 4f",
+        "horse": "Ink Black Heart",
+        "odds": "7/1",
+        "dec": 8.0,
+        "score": 169.7,
+        "gap": 90.93,
+        "stars": 4,
+        "jockey": "Harry Skelton",
+        "trainer": "D Skelton",
+        "value": true,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 4,
+        "stake": 0.11,
+        "profit": -0.11,
+        "bank_after": 20.91,
+        "date": "2026-12-07"
+      },
       {
         "time": "12:45",
         "meeting": "Musselburgh",
@@ -402,29 +425,6 @@
         "stake": 0.11,
         "profit": 0.19,
         "bank_after": 21.61,
-        "date": "2026-12-05"
-      },
-      {
-        "time": "12:45",
-        "meeting": "Navan",
-        "race": "Tote Download The Tote App Maiden Hurdle",
-        "class": "",
-        "distance": "2m",
-        "horse": "Glens Anthem",
-        "odds": "2/1",
-        "dec": 3.0,
-        "score": 120.1,
-        "gap": 60.64,
-        "stars": 4,
-        "jockey": "Daniel King",
-        "trainer": "W P Mullins",
-        "value": true,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 3,
-        "stake": 0.11,
-        "profit": -0.11,
-        "bank_after": 21.42,
         "date": "2026-12-05"
       }
     ]
@@ -9856,12 +9856,12 @@
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 4,
           "stake": 0.11,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.11,
+          "bank_after": 20.91
         },
         {
           "time": "15:25",
@@ -9881,7 +9881,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.11,
+          "stake": 0.1,
           "profit": null,
           "bank_after": null
         },
@@ -9903,7 +9903,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.11,
+          "stake": 0.1,
           "profit": null,
           "bank_after": null
         }
@@ -9918,15 +9918,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 3,
+      "pending": 2,
       "voids": 0,
-      "bets": 3,
+      "bets": 4,
       "wins": 1,
-      "staked": 0.33,
+      "staked": 0.44,
       "returned": 0.21,
-      "profit": -0.12,
+      "profit": -0.23,
       "bank_start": 21.14,
-      "bank_end": 21.02
+      "bank_end": 20.91
     }
   ],
   "equity": [
@@ -10600,7 +10600,7 @@
     },
     {
       "date": "2026-12-07",
-      "bank": 21.02
+      "bank": 20.91
     }
   ]
 }
