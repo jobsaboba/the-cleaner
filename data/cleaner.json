@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-07T14:17:02+00:00",
+  "generated": "2026-12-07T15:47:01+00:00",
   "latest": "2026-12-07",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-07",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-07",
-    "bets": 251,
+    "bets": 252,
     "wins": 97,
-    "losses": 154,
-    "strike": 38.6,
-    "staked": 23.23,
+    "losses": 155,
+    "strike": 38.5,
+    "staked": 23.33,
     "returned": 34.14,
-    "profit": 10.91,
-    "roi": 47.0,
+    "profit": 10.81,
+    "roi": 46.3,
     "bank_start": 10.0,
-    "bank_end": 20.91,
+    "bank_end": 20.81,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -16.5,
+    "max_drawdown_pct": -16.9,
     "max_losing_run": 15,
-    "pending": 2,
+    "pending": 1,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 12.55,
-    "flat_profit": 7.99,
-    "flat_roi": 63.7,
+    "flat_staked": 12.6,
+    "flat_profit": 7.94,
+    "flat_roi": 63.0,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 31,
+        "bets": 32,
         "wins": 7,
-        "staked": 3.41,
-        "profit": -1.27,
-        "roi": -37.2,
-        "strike": 22.6
+        "staked": 3.51,
+        "profit": -1.37,
+        "roi": -39.0,
+        "strike": 21.9
       }
     ],
     "recent": [
+      {
+        "time": "15:25",
+        "meeting": "Ffos Las",
+        "race": "Golwg Gwendraeth Open NH Flat Race (GBB Race)",
+        "class": "5",
+        "distance": "1m 7f 182y",
+        "horse": "Nothinlikehim",
+        "odds": "3/1",
+        "dec": 4.0,
+        "score": 180.7,
+        "gap": 68.74,
+        "stars": 4,
+        "jockey": "Harry Skelton",
+        "trainer": "D Skelton",
+        "value": false,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 3,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 20.81,
+        "date": "2026-12-07"
+      },
       {
         "time": "13:25",
         "meeting": "Ffos Las",
@@ -402,29 +425,6 @@
         "stake": 0.11,
         "profit": -0.11,
         "bank_after": 21.5,
-        "date": "2026-12-05"
-      },
-      {
-        "time": "15:05",
-        "meeting": "Navan",
-        "race": "Bet With Tote.ie On Racing & Sports Beginners Chase",
-        "class": "",
-        "distance": "2m 4f 150y",
-        "horse": "Proactif",
-        "odds": "7/4",
-        "dec": 2.75,
-        "score": 146.4,
-        "gap": 25.31,
-        "stars": 5,
-        "jockey": "Mark Walsh",
-        "trainer": "W P Mullins",
-        "value": false,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.11,
-        "profit": 0.19,
-        "bank_after": 21.61,
         "date": "2026-12-05"
       }
     ]
@@ -9878,12 +9878,12 @@
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 20.81
         },
         {
           "time": "18:00",
@@ -9918,15 +9918,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 2,
+      "pending": 1,
       "voids": 0,
-      "bets": 4,
+      "bets": 5,
       "wins": 1,
-      "staked": 0.44,
+      "staked": 0.54,
       "returned": 0.21,
-      "profit": -0.23,
+      "profit": -0.33,
       "bank_start": 21.14,
-      "bank_end": 20.91
+      "bank_end": 20.81
     }
   ],
   "equity": [
@@ -10600,7 +10600,7 @@
     },
     {
       "date": "2026-12-07",
-      "bank": 20.91
+      "bank": 20.81
     }
   ]
 }
