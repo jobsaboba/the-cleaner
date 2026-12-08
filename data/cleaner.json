@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-07T18:47:02+00:00",
-  "latest": "2026-12-07",
+  "generated": "2026-12-08T05:12:02+00:00",
+  "latest": "2026-12-08",
   "rule": {
     "min_runners": 8,
     "rank": 1,
@@ -17,7 +17,7 @@
   },
   "season": {
     "first_day": "2026-01-01",
-    "last_day": "2026-12-07",
+    "last_day": "2026-12-08",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-07",
     "bets": 253,
@@ -34,7 +34,7 @@
     "low": 9.95,
     "max_drawdown_pct": -17.3,
     "max_losing_run": 15,
-    "pending": 0,
+    "pending": 2,
     "voids": 0,
     "flat_stake": 0.05,
     "flat_staked": 12.65,
@@ -9927,6 +9927,74 @@
       "profit": -0.43,
       "bank_start": 21.14,
       "bank_end": 20.71
+    },
+    {
+      "date": "2026-12-08",
+      "picks": [
+        {
+          "time": "13:00",
+          "meeting": "Punchestown",
+          "race": "Matchbook 50/50 Series Irish EBF Maiden Hurdle",
+          "class": "",
+          "distance": "2m 3f 35y",
+          "horse": "Lultimatom",
+          "odds": "13/8",
+          "dec": 2.625,
+          "score": 117.8,
+          "gap": 53.2,
+          "stars": 5,
+          "jockey": "Paul Townend",
+          "trainer": "W P Mullins",
+          "value": false,
+          "status": "pending",
+          "res": null,
+          "pos": null,
+          "stake": 0.1,
+          "profit": null,
+          "bank_after": null
+        },
+        {
+          "time": "14:05",
+          "meeting": "Punchestown",
+          "race": "Connolly's RED MILLS Irish EBF Auction & Median Maiden Hurdle",
+          "class": "",
+          "distance": "2m 156y",
+          "horse": "Dawn Cassidy",
+          "odds": "13/8",
+          "dec": 2.625,
+          "score": 88.8,
+          "gap": 41.98,
+          "stars": 5,
+          "jockey": "Brian Hayes",
+          "trainer": "W P Mullins",
+          "value": false,
+          "status": "pending",
+          "res": null,
+          "pos": null,
+          "stake": 0.1,
+          "profit": null,
+          "bank_after": null
+        }
+      ],
+      "scan": {
+        "races": 24,
+        "live8": 24,
+        "rank1": 24,
+        "nonhcp": 7,
+        "clean": 2,
+        "no_price": 0,
+        "missing_flag": 0
+      },
+      "settled": false,
+      "pending": 2,
+      "voids": 0,
+      "bets": 0,
+      "wins": 0,
+      "staked": 0.0,
+      "returned": 0.0,
+      "profit": null,
+      "bank_start": 20.71,
+      "bank_end": 20.71
     }
   ],
   "equity": [
@@ -10600,6 +10668,10 @@
     },
     {
       "date": "2026-12-07",
+      "bank": 20.71
+    },
+    {
+      "date": "2026-12-08",
       "bank": 20.71
     }
   ]
