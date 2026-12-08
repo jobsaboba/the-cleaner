@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-08T13:17:02+00:00",
+  "generated": "2026-12-08T13:47:02+00:00",
   "latest": "2026-12-08",
   "rule": {
     "min_runners": 8,
@@ -19,27 +19,27 @@
     "first_day": "2026-01-01",
     "last_day": "2026-12-08",
     "first_bet": "2026-01-01",
-    "last_bet": "2026-12-07",
-    "bets": 253,
+    "last_bet": "2026-12-08",
+    "bets": 254,
     "wins": 97,
-    "losses": 156,
-    "strike": 38.3,
-    "staked": 23.43,
+    "losses": 157,
+    "strike": 38.2,
+    "staked": 23.53,
     "returned": 34.14,
-    "profit": 10.71,
-    "roi": 45.7,
+    "profit": 10.61,
+    "roi": 45.1,
     "bank_start": 10.0,
-    "bank_end": 20.71,
+    "bank_end": 20.61,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -17.3,
+    "max_drawdown_pct": -17.7,
     "max_losing_run": 15,
-    "pending": 1,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 12.65,
-    "flat_profit": 7.89,
-    "flat_roi": 62.4,
+    "flat_staked": 12.7,
+    "flat_profit": 7.84,
+    "flat_roi": 61.8,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 33,
+        "bets": 34,
         "wins": 7,
-        "staked": 3.61,
-        "profit": -1.47,
-        "roi": -40.7,
-        "strike": 21.2
+        "staked": 3.71,
+        "profit": -1.57,
+        "roi": -42.3,
+        "strike": 20.6
       }
     ],
     "recent": [
+      {
+        "time": "13:00",
+        "meeting": "Punchestown",
+        "race": "Matchbook 50/50 Series Irish EBF Maiden Hurdle",
+        "class": "",
+        "distance": "2m 3f 35y",
+        "horse": "Lultimatom",
+        "odds": "13/8",
+        "dec": 2.625,
+        "score": 117.8,
+        "gap": 53.2,
+        "stars": 5,
+        "jockey": "Paul Townend",
+        "trainer": "W P Mullins",
+        "value": false,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 3,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 20.61,
+        "date": "2026-12-08"
+      },
       {
         "time": "18:00",
         "meeting": "Wolverhampton",
@@ -403,29 +426,6 @@
         "profit": -0.11,
         "bank_after": 21.28,
         "date": "2026-12-06"
-      },
-      {
-        "time": "15:38",
-        "meeting": "Navan",
-        "race": "Tote Always SP Or Better Flat Race",
-        "class": "",
-        "distance": "2m",
-        "horse": "Green Venture",
-        "odds": "1/1",
-        "dec": 2.0,
-        "score": 191.1,
-        "gap": 122.07,
-        "stars": 4,
-        "jockey": "Mr P W Mullins",
-        "trainer": "W P Mullins",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 6,
-        "stake": 0.11,
-        "profit": -0.11,
-        "bank_after": 21.39,
-        "date": "2026-12-05"
       }
     ]
   },
@@ -9946,12 +9946,12 @@
           "jockey": "Paul Townend",
           "trainer": "W P Mullins",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 20.61
         }
       ],
       "scan": {
@@ -9963,16 +9963,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 1,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 0,
+      "bets": 1,
       "wins": 0,
-      "staked": 0.0,
+      "staked": 0.1,
       "returned": 0.0,
-      "profit": null,
+      "profit": -0.1,
       "bank_start": 20.71,
-      "bank_end": 20.71
+      "bank_end": 20.61
     }
   ],
   "equity": [
@@ -10650,7 +10650,7 @@
     },
     {
       "date": "2026-12-08",
-      "bank": 20.71
+      "bank": 20.61
     }
   ]
 }
