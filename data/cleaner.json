@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-09T13:17:01+00:00",
+  "generated": "2026-12-09T15:47:02+00:00",
   "latest": "2026-12-09",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-09",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-09",
-    "bets": 256,
+    "bets": 257,
     "wins": 98,
-    "losses": 158,
-    "strike": 38.3,
-    "staked": 23.73,
+    "losses": 159,
+    "strike": 38.1,
+    "staked": 23.83,
     "returned": 34.49,
-    "profit": 10.76,
-    "roi": 45.3,
+    "profit": 10.66,
+    "roi": 44.7,
     "bank_start": 10.0,
-    "bank_end": 20.76,
+    "bank_end": 20.66,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -18.1,
     "max_losing_run": 15,
-    "pending": 6,
+    "pending": 5,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 12.8,
-    "flat_profit": 7.92,
-    "flat_roi": 61.9,
+    "flat_staked": 12.85,
+    "flat_profit": 7.87,
+    "flat_roi": 61.2,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 36,
+        "bets": 37,
         "wins": 8,
-        "staked": 3.91,
-        "profit": -1.42,
-        "roi": -36.3,
-        "strike": 22.2
+        "staked": 4.01,
+        "profit": -1.52,
+        "roi": -37.9,
+        "strike": 21.6
       }
     ],
     "recent": [
+      {
+        "time": "15:00",
+        "meeting": "Dundalk",
+        "race": "Christmas Party Nights At Dundalk Stadium Claiming Race",
+        "class": "",
+        "distance": "1m 4f",
+        "horse": "Tyson Fury",
+        "odds": "11/10",
+        "dec": 2.1,
+        "score": 165.6,
+        "gap": 48.57,
+        "stars": 5,
+        "jockey": "Erin Dunseath",
+        "trainer": "N C Kelly",
+        "value": false,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 3,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 20.66,
+        "date": "2026-12-09"
+      },
       {
         "time": "12:31",
         "meeting": "Hexham",
@@ -402,29 +425,6 @@
         "stake": 0.11,
         "profit": 0.19,
         "bank_after": 21.25,
-        "date": "2026-12-06"
-      },
-      {
-        "time": "12:45",
-        "meeting": "Huntingdon",
-        "race": "Sky Bet Build A Bet Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "2m 4f 145y",
-        "horse": "Red Acres Max",
-        "odds": "2/1",
-        "dec": 3.0,
-        "score": 262.9,
-        "gap": 83.98,
-        "stars": 4,
-        "jockey": "G Sheehan",
-        "trainer": "Jamie Snowden",
-        "value": false,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.11,
-        "profit": -0.11,
-        "bank_after": 21.06,
         "date": "2026-12-06"
       }
     ]
@@ -10036,12 +10036,12 @@
           "jockey": "Erin Dunseath",
           "trainer": "N C Kelly",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 20.66
         },
         {
           "time": "16:45",
@@ -10164,15 +10164,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 6,
+      "pending": 5,
       "voids": 0,
-      "bets": 2,
+      "bets": 3,
       "wins": 1,
-      "staked": 0.2,
+      "staked": 0.3,
       "returned": 0.35,
-      "profit": 0.15,
+      "profit": 0.05,
       "bank_start": 20.61,
-      "bank_end": 20.76
+      "bank_end": 20.66
     }
   ],
   "equity": [
@@ -10854,7 +10854,7 @@
     },
     {
       "date": "2026-12-09",
-      "bank": 20.76
+      "bank": 20.66
     }
   ]
 }
