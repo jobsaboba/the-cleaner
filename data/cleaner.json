@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-09T17:47:02+00:00",
+  "generated": "2026-12-09T18:47:02+00:00",
   "latest": "2026-12-09",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-09",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-09",
-    "bets": 260,
+    "bets": 261,
     "wins": 98,
-    "losses": 162,
-    "strike": 37.7,
-    "staked": 24.13,
+    "losses": 163,
+    "strike": 37.5,
+    "staked": 24.23,
     "returned": 34.49,
-    "profit": 10.36,
-    "roi": 42.9,
+    "profit": 10.26,
+    "roi": 42.3,
     "bank_start": 10.0,
-    "bank_end": 20.36,
+    "bank_end": 20.26,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -18.7,
+    "max_drawdown_pct": -19.1,
     "max_losing_run": 15,
-    "pending": 2,
+    "pending": 1,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 13.0,
-    "flat_profit": 7.72,
-    "flat_roi": 59.4,
+    "flat_staked": 13.05,
+    "flat_profit": 7.67,
+    "flat_roi": 58.8,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 40,
+        "bets": 41,
         "wins": 8,
-        "staked": 4.31,
-        "profit": -1.82,
-        "roi": -42.2,
-        "strike": 20.0
+        "staked": 4.41,
+        "profit": -1.92,
+        "roi": -43.5,
+        "strike": 19.5
       }
     ],
     "recent": [
+      {
+        "time": "18:15",
+        "meeting": "Dundalk",
+        "race": "Irish Stallion Farms EBF Maiden",
+        "class": "",
+        "distance": "7f",
+        "horse": "Farmerspolish",
+        "odds": "2/1",
+        "dec": 3.0,
+        "score": 38.0,
+        "gap": 4.33,
+        "stars": 5,
+        "jockey": "Billy Lee",
+        "trainer": "H De Bromhead",
+        "value": false,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 20.26,
+        "date": "2026-12-09"
+      },
       {
         "time": "17:15",
         "meeting": "Dundalk",
@@ -402,29 +425,6 @@
         "stake": 0.11,
         "profit": -0.11,
         "bank_after": 21.02,
-        "date": "2026-12-07"
-      },
-      {
-        "time": "12:37",
-        "meeting": "Lingfield",
-        "race": "ARC AW Horse Of The Month Bonus EBF Restricted Maiden Fillies' Stakes (GBB/GBBPlus Race) (Div 2)",
-        "class": "4",
-        "distance": "1m 1y",
-        "horse": "Jahami",
-        "odds": "10/11",
-        "dec": 1.9091,
-        "score": 100.5,
-        "gap": 52.17,
-        "stars": 5,
-        "jockey": "S D Bowen",
-        "trainer": "R Varian",
-        "value": false,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.11,
-        "profit": 0.1,
-        "bank_after": 21.13,
         "date": "2026-12-07"
       }
     ]
@@ -10124,12 +10124,12 @@
           "jockey": "Billy Lee",
           "trainer": "H De Bromhead",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 20.26
         },
         {
           "time": "19:00",
@@ -10164,15 +10164,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 2,
+      "pending": 1,
       "voids": 0,
-      "bets": 6,
+      "bets": 7,
       "wins": 1,
-      "staked": 0.6,
+      "staked": 0.7,
       "returned": 0.35,
-      "profit": -0.25,
+      "profit": -0.35,
       "bank_start": 20.61,
-      "bank_end": 20.36
+      "bank_end": 20.26
     }
   ],
   "equity": [
@@ -10854,7 +10854,7 @@
     },
     {
       "date": "2026-12-09",
-      "bank": 20.36
+      "bank": 20.26
     }
   ]
 }
