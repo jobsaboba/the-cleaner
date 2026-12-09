@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-09T17:17:02+00:00",
+  "generated": "2026-12-09T17:47:02+00:00",
   "latest": "2026-12-09",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-09",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-09",
-    "bets": 258,
+    "bets": 260,
     "wins": 98,
-    "losses": 160,
-    "strike": 38.0,
-    "staked": 23.93,
+    "losses": 162,
+    "strike": 37.7,
+    "staked": 24.13,
     "returned": 34.49,
-    "profit": 10.56,
-    "roi": 44.1,
+    "profit": 10.36,
+    "roi": 42.9,
     "bank_start": 10.0,
-    "bank_end": 20.56,
+    "bank_end": 20.36,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -18.1,
+    "max_drawdown_pct": -18.7,
     "max_losing_run": 15,
-    "pending": 4,
+    "pending": 2,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 12.9,
-    "flat_profit": 7.82,
-    "flat_roi": 60.6,
+    "flat_staked": 13.0,
+    "flat_profit": 7.72,
+    "flat_roi": 59.4,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,61 @@
       },
       {
         "month": "2026-12",
-        "bets": 38,
+        "bets": 40,
         "wins": 8,
-        "staked": 4.11,
-        "profit": -1.62,
-        "roi": -39.4,
-        "strike": 21.1
+        "staked": 4.31,
+        "profit": -1.82,
+        "roi": -42.2,
+        "strike": 20.0
       }
     ],
     "recent": [
+      {
+        "time": "17:15",
+        "meeting": "Dundalk",
+        "race": "DundalkStadium.com Fillies Maiden",
+        "class": "",
+        "distance": "1m",
+        "horse": "Stooked",
+        "odds": "5/2",
+        "dec": 3.5,
+        "score": 67.2,
+        "gap": 11.15,
+        "stars": 4,
+        "jockey": "Colin Keane",
+        "trainer": "G M Lyons",
+        "value": true,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 20.36,
+        "date": "2026-12-09"
+      },
+      {
+        "time": "17:00",
+        "meeting": "Kempton",
+        "race": "Unibet's New VAR Goal Guarantee British EBF Maiden Stakes (GBB/GBBPlus Race)",
+        "class": "2",
+        "distance": "1m 2f 219y",
+        "horse": "Future Role",
+        "odds": "11/4",
+        "dec": 3.75,
+        "score": 204.6,
+        "gap": 111.58,
+        "stars": 3,
+        "jockey": "Billy Loughnane",
+        "trainer": "C Appleby",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 5,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 20.46,
+        "date": "2026-12-09"
+      },
       {
         "time": "16:45",
         "meeting": "Dundalk",
@@ -380,52 +426,6 @@
         "profit": 0.1,
         "bank_after": 21.13,
         "date": "2026-12-07"
-      },
-      {
-        "time": "12:07",
-        "meeting": "Lingfield",
-        "race": "ARC AW Horse Of The Month Bonus EBF Restricted Maiden Fillies' Stakes (GBB/GBBPlus Race) (Div 1)",
-        "class": "4",
-        "distance": "1m 1y",
-        "horse": "Mystic Shadow",
-        "odds": "9/4",
-        "dec": 3.25,
-        "score": 33.7,
-        "gap": 0.67,
-        "stars": 3,
-        "jockey": "H Crouch",
-        "trainer": "R M Beckett",
-        "value": true,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 3,
-        "stake": 0.11,
-        "profit": -0.11,
-        "bank_after": 21.03,
-        "date": "2026-12-07"
-      },
-      {
-        "time": "15:30",
-        "meeting": "Huntingdon",
-        "race": "Sky Bet, For The Fans Henrietta Knight Mares' Open NH Flat Race (Listed) (GBB Race)",
-        "class": "1",
-        "distance": "1m 7f 171y",
-        "horse": "Soleretta",
-        "odds": "13/8",
-        "dec": 2.625,
-        "score": 189.0,
-        "gap": 55.89,
-        "stars": 5,
-        "jockey": "Harry Skelton",
-        "trainer": "D Skelton",
-        "value": false,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.11,
-        "profit": -0.11,
-        "bank_after": 21.14,
-        "date": "2026-12-06"
       }
     ]
   },
@@ -10080,12 +10080,12 @@
           "jockey": "Billy Loughnane",
           "trainer": "C Appleby",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 20.46
         },
         {
           "time": "17:15",
@@ -10102,12 +10102,12 @@
           "jockey": "Colin Keane",
           "trainer": "G M Lyons",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 20.36
         },
         {
           "time": "18:15",
@@ -10164,15 +10164,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 4,
+      "pending": 2,
       "voids": 0,
-      "bets": 4,
+      "bets": 6,
       "wins": 1,
-      "staked": 0.4,
+      "staked": 0.6,
       "returned": 0.35,
-      "profit": -0.05,
+      "profit": -0.25,
       "bank_start": 20.61,
-      "bank_end": 20.56
+      "bank_end": 20.36
     }
   ],
   "equity": [
@@ -10854,7 +10854,7 @@
     },
     {
       "date": "2026-12-09",
-      "bank": 20.56
+      "bank": 20.36
     }
   ]
 }
