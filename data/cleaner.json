@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-10T15:47:01+00:00",
+  "generated": "2026-12-10T16:17:02+00:00",
   "latest": "2026-12-10",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-10",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-10",
-    "bets": 267,
-    "wins": 99,
+    "bets": 268,
+    "wins": 100,
     "losses": 168,
-    "strike": 37.1,
-    "staked": 24.83,
-    "returned": 34.7,
-    "profit": 9.87,
-    "roi": 39.8,
+    "strike": 37.3,
+    "staked": 24.93,
+    "returned": 35.35,
+    "profit": 10.42,
+    "roi": 41.8,
     "bank_start": 10.0,
-    "bank_end": 19.87,
+    "bank_end": 20.42,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -20.6,
     "max_losing_run": 15,
-    "pending": 1,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 13.35,
-    "flat_profit": 7.47,
-    "flat_roi": 56.0,
+    "flat_staked": 13.4,
+    "flat_profit": 7.75,
+    "flat_roi": 57.8,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 47,
-        "wins": 9,
-        "staked": 5.01,
-        "profit": -2.31,
-        "roi": -46.1,
-        "strike": 19.1
+        "bets": 48,
+        "wins": 10,
+        "staked": 5.11,
+        "profit": -1.76,
+        "roi": -34.4,
+        "strike": 20.8
       }
     ],
     "recent": [
+      {
+        "time": "15:25",
+        "meeting": "Warwick",
+        "race": "Merry Christmas From All At Eventmasters NH Flat Race (Conditional/Amateurs) (GBB Race)",
+        "class": "5",
+        "distance": "2m",
+        "horse": "Highstool Jury",
+        "odds": "11/2",
+        "dec": 6.5,
+        "score": 59.2,
+        "gap": 21.22,
+        "stars": 4,
+        "jockey": "Harry Atkins",
+        "trainer": "D Skelton",
+        "value": true,
+        "status": "won",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.1,
+        "profit": 0.55,
+        "bank_after": 20.42,
+        "date": "2026-12-10"
+      },
       {
         "time": "15:15",
         "meeting": "Newcastle",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 20.66,
-        "date": "2026-12-09"
-      },
-      {
-        "time": "12:31",
-        "meeting": "Hexham",
-        "race": "Paxtons Now Stocking Stihl Equipment Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "2m 4f 28y",
-        "horse": "Lost Frequencies",
-        "odds": "5/2",
-        "dec": 3.5,
-        "score": 125.3,
-        "gap": 19.04,
-        "stars": 3,
-        "jockey": "R P McLernon",
-        "trainer": "S England",
-        "value": true,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.1,
-        "profit": 0.25,
-        "bank_after": 20.76,
         "date": "2026-12-09"
       }
     ]
@@ -10302,12 +10302,12 @@
           "jockey": "Harry Atkins",
           "trainer": "D Skelton",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": 0.55,
+          "bank_after": 20.42
         }
       ],
       "scan": {
@@ -10319,16 +10319,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 1,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 5,
-      "wins": 1,
-      "staked": 0.5,
-      "returned": 0.21,
-      "profit": -0.29,
+      "bets": 6,
+      "wins": 2,
+      "staked": 0.6,
+      "returned": 0.86,
+      "profit": 0.26,
       "bank_start": 20.16,
-      "bank_end": 19.87
+      "bank_end": 20.42
     }
   ],
   "equity": [
@@ -11014,7 +11014,7 @@
     },
     {
       "date": "2026-12-10",
-      "bank": 19.87
+      "bank": 20.42
     }
   ]
 }
