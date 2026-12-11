@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-11T13:17:02+00:00",
+  "generated": "2026-12-11T15:47:02+00:00",
   "latest": "2026-12-11",
   "rule": {
     "min_runners": 8,
@@ -19,27 +19,27 @@
     "first_day": "2026-01-01",
     "last_day": "2026-12-11",
     "first_bet": "2026-01-01",
-    "last_bet": "2026-12-10",
-    "bets": 268,
+    "last_bet": "2026-12-11",
+    "bets": 269,
     "wins": 100,
-    "losses": 168,
-    "strike": 37.3,
-    "staked": 24.93,
+    "losses": 169,
+    "strike": 37.2,
+    "staked": 25.03,
     "returned": 35.35,
-    "profit": 10.42,
-    "roi": 41.8,
+    "profit": 10.32,
+    "roi": 41.2,
     "bank_start": 10.0,
-    "bank_end": 20.42,
+    "bank_end": 20.32,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -20.6,
     "max_losing_run": 15,
-    "pending": 4,
+    "pending": 3,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 13.4,
-    "flat_profit": 7.75,
-    "flat_roi": 57.8,
+    "flat_staked": 13.45,
+    "flat_profit": 7.7,
+    "flat_roi": 57.2,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 48,
+        "bets": 49,
         "wins": 10,
-        "staked": 5.11,
-        "profit": -1.76,
-        "roi": -34.4,
-        "strike": 20.8
+        "staked": 5.21,
+        "profit": -1.86,
+        "roi": -35.7,
+        "strike": 20.4
       }
     ],
     "recent": [
+      {
+        "time": "15:20",
+        "meeting": "Bangor-on-Dee",
+        "race": "Xenon Workplace 'Junior' NH Flat Race (GBB Race)",
+        "class": "4",
+        "distance": "2m 145y",
+        "horse": "Sunshine Sheila",
+        "odds": "15/8",
+        "dec": 2.875,
+        "score": 53.0,
+        "gap": 17.02,
+        "stars": 4,
+        "jockey": "Harry Brown",
+        "trainer": "D McCain Jnr",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 4,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 20.32,
+        "date": "2026-12-11"
+      },
       {
         "time": "15:25",
         "meeting": "Warwick",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 20.56,
-        "date": "2026-12-09"
-      },
-      {
-        "time": "15:00",
-        "meeting": "Dundalk",
-        "race": "Christmas Party Nights At Dundalk Stadium Claiming Race",
-        "class": "",
-        "distance": "1m 4f",
-        "horse": "Tyson Fury",
-        "odds": "11/10",
-        "dec": 2.1,
-        "score": 165.6,
-        "gap": 48.57,
-        "stars": 5,
-        "jockey": "Erin Dunseath",
-        "trainer": "N C Kelly",
-        "value": false,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 3,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 20.66,
         "date": "2026-12-09"
       }
     ]
@@ -10348,12 +10348,12 @@
           "jockey": "Harry Brown",
           "trainer": "D McCain Jnr",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 4,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 20.32
         },
         {
           "time": "17:15",
@@ -10432,15 +10432,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 4,
+      "pending": 3,
       "voids": 0,
-      "bets": 0,
+      "bets": 1,
       "wins": 0,
-      "staked": 0.0,
+      "staked": 0.1,
       "returned": 0.0,
-      "profit": null,
+      "profit": -0.1,
       "bank_start": 20.42,
-      "bank_end": 20.42
+      "bank_end": 20.32
     }
   ],
   "equity": [
@@ -11130,7 +11130,7 @@
     },
     {
       "date": "2026-12-11",
-      "bank": 20.42
+      "bank": 20.32
     }
   ]
 }
