@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-11T17:47:02+00:00",
+  "generated": "2026-12-11T19:17:02+00:00",
   "latest": "2026-12-11",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-11",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-11",
-    "bets": 270,
+    "bets": 271,
     "wins": 100,
-    "losses": 170,
-    "strike": 37.0,
-    "staked": 25.13,
+    "losses": 171,
+    "strike": 36.9,
+    "staked": 25.23,
     "returned": 35.35,
-    "profit": 10.22,
-    "roi": 40.7,
+    "profit": 10.12,
+    "roi": 40.1,
     "bank_start": 10.0,
-    "bank_end": 20.22,
+    "bank_end": 20.12,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -20.6,
     "max_losing_run": 15,
-    "pending": 2,
+    "pending": 1,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 13.5,
-    "flat_profit": 7.65,
-    "flat_roi": 56.7,
+    "flat_staked": 13.55,
+    "flat_profit": 7.6,
+    "flat_roi": 56.1,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 50,
+        "bets": 51,
         "wins": 10,
-        "staked": 5.31,
-        "profit": -1.96,
-        "roi": -36.9,
-        "strike": 20.0
+        "staked": 5.41,
+        "profit": -2.06,
+        "roi": -38.1,
+        "strike": 19.6
       }
     ],
     "recent": [
+      {
+        "time": "18:45",
+        "meeting": "Dundalk",
+        "race": "Irish Stallion Farms EBF Median Auction Fillies Maiden",
+        "class": "",
+        "distance": "7f",
+        "horse": "Shenata",
+        "odds": "5/2",
+        "dec": 3.5,
+        "score": 135.2,
+        "gap": 42.19,
+        "stars": 5,
+        "jockey": "Rory Mulligan",
+        "trainer": "J P Murtagh",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 5,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 20.12,
+        "date": "2026-12-11"
+      },
       {
         "time": "17:15",
         "meeting": "Dundalk",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 20.36,
-        "date": "2026-12-09"
-      },
-      {
-        "time": "17:00",
-        "meeting": "Kempton",
-        "race": "Unibet's New VAR Goal Guarantee British EBF Maiden Stakes (GBB/GBBPlus Race)",
-        "class": "2",
-        "distance": "1m 2f 219y",
-        "horse": "Future Role",
-        "odds": "11/4",
-        "dec": 3.75,
-        "score": 204.6,
-        "gap": 111.58,
-        "stars": 3,
-        "jockey": "Billy Loughnane",
-        "trainer": "C Appleby",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 5,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 20.46,
         "date": "2026-12-09"
       }
     ]
@@ -10392,12 +10392,12 @@
           "jockey": "Rory Mulligan",
           "trainer": "J P Murtagh",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 20.12
         },
         {
           "time": "19:15",
@@ -10432,15 +10432,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 2,
+      "pending": 1,
       "voids": 0,
-      "bets": 2,
+      "bets": 3,
       "wins": 0,
-      "staked": 0.2,
+      "staked": 0.3,
       "returned": 0.0,
-      "profit": -0.2,
+      "profit": -0.3,
       "bank_start": 20.42,
-      "bank_end": 20.22
+      "bank_end": 20.12
     }
   ],
   "equity": [
@@ -11130,7 +11130,7 @@
     },
     {
       "date": "2026-12-11",
-      "bank": 20.22
+      "bank": 20.12
     }
   ]
 }
