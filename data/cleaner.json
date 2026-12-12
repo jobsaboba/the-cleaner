@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-12T15:47:02+00:00",
+  "generated": "2026-12-12T16:47:02+00:00",
   "latest": "2026-12-12",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-12",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-12",
-    "bets": 277,
+    "bets": 278,
     "wins": 102,
-    "losses": 175,
-    "strike": 36.8,
-    "staked": 25.85,
+    "losses": 176,
+    "strike": 36.7,
+    "staked": 25.95,
     "returned": 36.55,
-    "profit": 10.7,
-    "roi": 41.4,
+    "profit": 10.6,
+    "roi": 40.8,
     "bank_start": 10.0,
-    "bank_end": 20.7,
+    "bank_end": 20.6,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -20.6,
     "max_losing_run": 15,
-    "pending": 1,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 13.85,
-    "flat_profit": 7.9,
-    "flat_roi": 57.0,
+    "flat_staked": 13.9,
+    "flat_profit": 7.85,
+    "flat_roi": 56.5,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 57,
+        "bets": 58,
         "wins": 12,
-        "staked": 6.03,
-        "profit": -1.48,
-        "roi": -24.5,
-        "strike": 21.1
+        "staked": 6.13,
+        "profit": -1.58,
+        "roi": -25.8,
+        "strike": 20.7
       }
     ],
     "recent": [
+      {
+        "time": "16:15",
+        "meeting": "Newcastle",
+        "race": "ARC 1M Bonus Classified Selling Stakes",
+        "class": "6",
+        "distance": "6f",
+        "horse": "Peacock's Way",
+        "odds": "14/1",
+        "dec": 15.0,
+        "score": 105.4,
+        "gap": 38.09,
+        "stars": 2,
+        "jockey": "Jason Hart",
+        "trainer": "J Candlish",
+        "value": true,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 7,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 20.6,
+        "date": "2026-12-12"
+      },
       {
         "time": "15:22",
         "meeting": "Fairyhouse",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 19.87,
-        "date": "2026-12-10"
-      },
-      {
-        "time": "13:15",
-        "meeting": "Newcastle",
-        "race": "Sky Sports Racing Sky 415 Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "2m 190y",
-        "horse": "Chisum",
-        "odds": "7/4",
-        "dec": 2.75,
-        "score": 87.4,
-        "gap": 10.03,
-        "stars": 5,
-        "jockey": "William Shanahan",
-        "trainer": "J Candlish",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 5,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.97,
         "date": "2026-12-10"
       }
     ]
@@ -10570,12 +10570,12 @@
           "jockey": "Jason Hart",
           "trainer": "J Candlish",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 20.6
         }
       ],
       "scan": {
@@ -10587,16 +10587,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 1,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 5,
+      "bets": 6,
       "wins": 1,
-      "staked": 0.52,
+      "staked": 0.62,
       "returned": 0.9,
-      "profit": 0.38,
+      "profit": 0.28,
       "bank_start": 20.32,
-      "bank_end": 20.7
+      "bank_end": 20.6
     }
   ],
   "equity": [
@@ -11290,7 +11290,7 @@
     },
     {
       "date": "2026-12-12",
-      "bank": 20.7
+      "bank": 20.6
     }
   ]
 }
