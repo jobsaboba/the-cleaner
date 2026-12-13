@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-12T16:47:02+00:00",
-  "latest": "2026-12-12",
+  "generated": "2026-12-13T05:12:02+00:00",
+  "latest": "2026-12-13",
   "rule": {
     "min_runners": 8,
     "rank": 1,
@@ -17,7 +17,7 @@
   },
   "season": {
     "first_day": "2026-01-01",
-    "last_day": "2026-12-12",
+    "last_day": "2026-12-13",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-12",
     "bets": 278,
@@ -34,7 +34,7 @@
     "low": 9.95,
     "max_drawdown_pct": -20.6,
     "max_losing_run": 15,
-    "pending": 0,
+    "pending": 4,
     "voids": 0,
     "flat_stake": 0.05,
     "flat_staked": 13.9,
@@ -10597,6 +10597,118 @@
       "profit": 0.28,
       "bank_start": 20.32,
       "bank_end": 20.6
+    },
+    {
+      "date": "2026-12-13",
+      "picks": [
+        {
+          "time": "12:55",
+          "meeting": "Southwell",
+          "race": "Conference And Events At Southwell Racecourse Maiden Hurdle (GBB Race)",
+          "class": "4",
+          "distance": "1m 7f 182y",
+          "horse": "County Prospect",
+          "odds": "13/8",
+          "dec": 2.625,
+          "score": 135.7,
+          "gap": 12.79,
+          "stars": 5,
+          "jockey": "G Sheehan",
+          "trainer": "Jamie Snowden",
+          "value": false,
+          "status": "pending",
+          "res": null,
+          "pos": null,
+          "stake": 0.1,
+          "profit": null,
+          "bank_after": null
+        },
+        {
+          "time": "13:18",
+          "meeting": "Wincanton",
+          "race": "Chiropractic Heigh Pain, Neigh Gain Maiden Hurdle (GBB Race)",
+          "class": "4",
+          "distance": "1m 7f 50y",
+          "horse": "Lilly Lux",
+          "odds": "5/1",
+          "dec": 6.0,
+          "score": 88.3,
+          "gap": 18.29,
+          "stars": 5,
+          "jockey": "J J Burke",
+          "trainer": "George Baker",
+          "value": true,
+          "status": "pending",
+          "res": null,
+          "pos": null,
+          "stake": 0.1,
+          "profit": null,
+          "bank_after": null
+        },
+        {
+          "time": "13:25",
+          "meeting": "Southwell",
+          "race": "New Years Family Race Day Mares' Maiden Hurdle (GBB Race)",
+          "class": "4",
+          "distance": "2m 4f 88y",
+          "horse": "Sapphos Word",
+          "odds": "4/7",
+          "dec": 1.5714,
+          "score": 145.7,
+          "gap": 24.03,
+          "stars": 5,
+          "jockey": "G Sheehan",
+          "trainer": "Jamie Snowden",
+          "value": false,
+          "status": "pending",
+          "res": null,
+          "pos": null,
+          "stake": 0.1,
+          "profit": null,
+          "bank_after": null
+        },
+        {
+          "time": "15:18",
+          "meeting": "Carlisle",
+          "race": "Merry Christmas Mares' Open NH Flat Race (GBB Race)",
+          "class": "5",
+          "distance": "2m 1f",
+          "horse": "Jezebel Eyes",
+          "odds": "13/8",
+          "dec": 2.625,
+          "score": 211.9,
+          "gap": 100.96,
+          "stars": 4,
+          "jockey": "Dylan Johnston",
+          "trainer": "S Thomas",
+          "value": true,
+          "status": "pending",
+          "res": null,
+          "pos": null,
+          "stake": 0.1,
+          "profit": null,
+          "bank_after": null
+        }
+      ],
+      "scan": {
+        "races": 16,
+        "live8": 16,
+        "rank1": 16,
+        "nonhcp": 5,
+        "clean": 4,
+        "no_price": 0,
+        "missing_flag": 0
+      },
+      "settled": false,
+      "pending": 4,
+      "voids": 0,
+      "bets": 0,
+      "wins": 0,
+      "staked": 0.0,
+      "returned": 0.0,
+      "profit": null,
+      "bank_start": 20.6,
+      "bank_end": 20.6
     }
   ],
   "equity": [
@@ -11290,6 +11402,10 @@
     },
     {
       "date": "2026-12-12",
+      "bank": 20.6
+    },
+    {
+      "date": "2026-12-13",
       "bank": 20.6
     }
   ]
