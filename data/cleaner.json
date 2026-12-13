@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-13T13:47:02+00:00",
+  "generated": "2026-12-13T14:17:02+00:00",
   "latest": "2026-12-13",
   "rule": {
     "min_runners": 8,
@@ -20,25 +20,25 @@
     "last_day": "2026-12-13",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-13",
-    "bets": 280,
-    "wins": 102,
+    "bets": 281,
+    "wins": 103,
     "losses": 178,
-    "strike": 36.4,
-    "staked": 26.15,
-    "returned": 36.55,
-    "profit": 10.4,
+    "strike": 36.7,
+    "staked": 26.25,
+    "returned": 36.71,
+    "profit": 10.46,
     "roi": 39.8,
     "bank_start": 10.0,
-    "bank_end": 20.4,
+    "bank_end": 20.46,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -20.6,
     "max_losing_run": 15,
-    "pending": 2,
+    "pending": 1,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 14.0,
-    "flat_profit": 7.75,
+    "flat_staked": 14.05,
+    "flat_profit": 7.78,
     "flat_roi": 55.3,
     "months": [
       {
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 60,
-        "wins": 12,
-        "staked": 6.33,
-        "profit": -1.78,
-        "roi": -28.1,
-        "strike": 20.0
+        "bets": 61,
+        "wins": 13,
+        "staked": 6.43,
+        "profit": -1.72,
+        "roi": -26.7,
+        "strike": 21.3
       }
     ],
     "recent": [
+      {
+        "time": "13:25",
+        "meeting": "Southwell",
+        "race": "New Years Family Race Day Mares' Maiden Hurdle (GBB Race)",
+        "class": "4",
+        "distance": "2m 4f 88y",
+        "horse": "Sapphos Word",
+        "odds": "4/7",
+        "dec": 1.5714,
+        "score": 145.7,
+        "gap": 24.03,
+        "stars": 5,
+        "jockey": "G Sheehan",
+        "trainer": "Jamie Snowden",
+        "value": false,
+        "status": "won",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.1,
+        "profit": 0.06,
+        "bank_after": 20.46,
+        "date": "2026-12-13"
+      },
       {
         "time": "13:18",
         "meeting": "Wincanton",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 20.22,
-        "date": "2026-12-11"
-      },
-      {
-        "time": "15:20",
-        "meeting": "Bangor-on-Dee",
-        "race": "Xenon Workplace 'Junior' NH Flat Race (GBB Race)",
-        "class": "4",
-        "distance": "2m 145y",
-        "horse": "Sunshine Sheila",
-        "odds": "15/8",
-        "dec": 2.875,
-        "score": 53.0,
-        "gap": 17.02,
-        "stars": 4,
-        "jockey": "Harry Brown",
-        "trainer": "D McCain Jnr",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 4,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 20.32,
         "date": "2026-12-11"
       }
     ]
@@ -10660,12 +10660,12 @@
           "jockey": "G Sheehan",
           "trainer": "Jamie Snowden",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": 0.06,
+          "bank_after": 20.46
         },
         {
           "time": "15:18",
@@ -10700,15 +10700,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 2,
+      "pending": 1,
       "voids": 0,
-      "bets": 2,
-      "wins": 0,
-      "staked": 0.2,
-      "returned": 0.0,
-      "profit": -0.2,
+      "bets": 3,
+      "wins": 1,
+      "staked": 0.3,
+      "returned": 0.16,
+      "profit": -0.14,
       "bank_start": 20.6,
-      "bank_end": 20.4
+      "bank_end": 20.46
     }
   ],
   "equity": [
@@ -11406,7 +11406,7 @@
     },
     {
       "date": "2026-12-13",
-      "bank": 20.4
+      "bank": 20.46
     }
   ]
 }
