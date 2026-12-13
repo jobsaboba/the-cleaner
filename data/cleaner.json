@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-13T05:12:02+00:00",
+  "generated": "2026-12-13T13:17:02+00:00",
   "latest": "2026-12-13",
   "rule": {
     "min_runners": 8,
@@ -19,27 +19,27 @@
     "first_day": "2026-01-01",
     "last_day": "2026-12-13",
     "first_bet": "2026-01-01",
-    "last_bet": "2026-12-12",
-    "bets": 278,
+    "last_bet": "2026-12-13",
+    "bets": 279,
     "wins": 102,
-    "losses": 176,
-    "strike": 36.7,
-    "staked": 25.95,
+    "losses": 177,
+    "strike": 36.6,
+    "staked": 26.05,
     "returned": 36.55,
-    "profit": 10.6,
-    "roi": 40.8,
+    "profit": 10.5,
+    "roi": 40.3,
     "bank_start": 10.0,
-    "bank_end": 20.6,
+    "bank_end": 20.5,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -20.6,
     "max_losing_run": 15,
-    "pending": 4,
+    "pending": 3,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 13.9,
-    "flat_profit": 7.85,
-    "flat_roi": 56.5,
+    "flat_staked": 13.95,
+    "flat_profit": 7.8,
+    "flat_roi": 55.9,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 58,
+        "bets": 59,
         "wins": 12,
-        "staked": 6.13,
-        "profit": -1.58,
-        "roi": -25.8,
-        "strike": 20.7
+        "staked": 6.23,
+        "profit": -1.68,
+        "roi": -27.0,
+        "strike": 20.3
       }
     ],
     "recent": [
+      {
+        "time": "12:55",
+        "meeting": "Southwell",
+        "race": "Conference And Events At Southwell Racecourse Maiden Hurdle (GBB Race)",
+        "class": "4",
+        "distance": "1m 7f 182y",
+        "horse": "County Prospect",
+        "odds": "13/8",
+        "dec": 2.625,
+        "score": 135.7,
+        "gap": 12.79,
+        "stars": 5,
+        "jockey": "G Sheehan",
+        "trainer": "Jamie Snowden",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": null,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 20.5,
+        "date": "2026-12-13"
+      },
       {
         "time": "16:15",
         "meeting": "Newcastle",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": 0.55,
         "bank_after": 20.42,
-        "date": "2026-12-10"
-      },
-      {
-        "time": "15:15",
-        "meeting": "Newcastle",
-        "race": "Free Bets On attheraces.com Open NH Flat Race (GBB Race)",
-        "class": "5",
-        "distance": "2m 190y",
-        "horse": "Timberwacker",
-        "odds": "3/1",
-        "dec": 4.0,
-        "score": 81.1,
-        "gap": 49.46,
-        "stars": 4,
-        "jockey": "Danny McMenamin",
-        "trainer": "N G Richards",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 4,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.87,
         "date": "2026-12-10"
       }
     ]
@@ -10616,12 +10616,12 @@
           "jockey": "G Sheehan",
           "trainer": "Jamie Snowden",
           "value": false,
-          "status": "pending",
-          "res": null,
+          "status": "lost",
+          "res": "LOSE",
           "pos": null,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 20.5
         },
         {
           "time": "13:18",
@@ -10693,22 +10693,22 @@
       "scan": {
         "races": 16,
         "live8": 16,
-        "rank1": 16,
+        "rank1": 15,
         "nonhcp": 5,
         "clean": 4,
         "no_price": 0,
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 4,
+      "pending": 3,
       "voids": 0,
-      "bets": 0,
+      "bets": 1,
       "wins": 0,
-      "staked": 0.0,
+      "staked": 0.1,
       "returned": 0.0,
-      "profit": null,
+      "profit": -0.1,
       "bank_start": 20.6,
-      "bank_end": 20.6
+      "bank_end": 20.5
     }
   ],
   "equity": [
@@ -11406,7 +11406,7 @@
     },
     {
       "date": "2026-12-13",
-      "bank": 20.6
+      "bank": 20.5
     }
   ]
 }
