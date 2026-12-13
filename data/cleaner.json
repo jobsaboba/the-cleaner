@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-13T14:17:02+00:00",
+  "generated": "2026-12-13T15:47:02+00:00",
   "latest": "2026-12-13",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-13",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-13",
-    "bets": 281,
+    "bets": 282,
     "wins": 103,
-    "losses": 178,
-    "strike": 36.7,
-    "staked": 26.25,
+    "losses": 179,
+    "strike": 36.5,
+    "staked": 26.35,
     "returned": 36.71,
-    "profit": 10.46,
-    "roi": 39.8,
+    "profit": 10.36,
+    "roi": 39.3,
     "bank_start": 10.0,
-    "bank_end": 20.46,
+    "bank_end": 20.36,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -20.6,
     "max_losing_run": 15,
-    "pending": 1,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 14.05,
-    "flat_profit": 7.78,
-    "flat_roi": 55.3,
+    "flat_staked": 14.1,
+    "flat_profit": 7.73,
+    "flat_roi": 54.8,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 61,
+        "bets": 62,
         "wins": 13,
-        "staked": 6.43,
-        "profit": -1.72,
-        "roi": -26.7,
-        "strike": 21.3
+        "staked": 6.53,
+        "profit": -1.82,
+        "roi": -27.9,
+        "strike": 21.0
       }
     ],
     "recent": [
+      {
+        "time": "15:18",
+        "meeting": "Carlisle",
+        "race": "Merry Christmas Mares' Open NH Flat Race (GBB Race)",
+        "class": "5",
+        "distance": "2m 1f",
+        "horse": "Jezebel Eyes",
+        "odds": "13/8",
+        "dec": 2.625,
+        "score": 211.9,
+        "gap": 100.96,
+        "stars": 4,
+        "jockey": "Dylan Johnston",
+        "trainer": "S Thomas",
+        "value": true,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 20.36,
+        "date": "2026-12-13"
+      },
       {
         "time": "13:25",
         "meeting": "Southwell",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 20.12,
-        "date": "2026-12-11"
-      },
-      {
-        "time": "17:15",
-        "meeting": "Dundalk",
-        "race": "Irish Stallion Farms EBF Race",
-        "class": "",
-        "distance": "5f",
-        "horse": "Sapphire Sun",
-        "odds": "8/1",
-        "dec": 9.0,
-        "score": 122.2,
-        "gap": 56.73,
-        "stars": 3,
-        "jockey": "Rory Mulligan",
-        "trainer": "J P Murtagh",
-        "value": true,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 4,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 20.22,
         "date": "2026-12-11"
       }
     ]
@@ -10682,12 +10682,12 @@
           "jockey": "Dylan Johnston",
           "trainer": "S Thomas",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 20.36
         }
       ],
       "scan": {
@@ -10699,16 +10699,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 1,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 3,
+      "bets": 4,
       "wins": 1,
-      "staked": 0.3,
+      "staked": 0.4,
       "returned": 0.16,
-      "profit": -0.14,
+      "profit": -0.24,
       "bank_start": 20.6,
-      "bank_end": 20.46
+      "bank_end": 20.36
     }
   ],
   "equity": [
@@ -11406,7 +11406,7 @@
     },
     {
       "date": "2026-12-13",
-      "bank": 20.46
+      "bank": 20.36
     }
   ]
 }
