@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-14T18:17:02+00:00",
+  "generated": "2026-12-14T18:47:02+00:00",
   "latest": "2026-12-14",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-14",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-14",
-    "bets": 290,
+    "bets": 291,
     "wins": 104,
-    "losses": 186,
-    "strike": 35.9,
-    "staked": 27.15,
+    "losses": 187,
+    "strike": 35.7,
+    "staked": 27.25,
     "returned": 37.11,
-    "profit": 9.96,
-    "roi": 36.7,
+    "profit": 9.86,
+    "roi": 36.2,
     "bank_start": 10.0,
-    "bank_end": 19.96,
+    "bank_end": 19.86,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -20.6,
+    "max_drawdown_pct": -20.7,
     "max_losing_run": 15,
-    "pending": 1,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 14.5,
-    "flat_profit": 7.53,
-    "flat_roi": 51.9,
+    "flat_staked": 14.55,
+    "flat_profit": 7.48,
+    "flat_roi": 51.4,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 70,
+        "bets": 71,
         "wins": 14,
-        "staked": 7.33,
-        "profit": -2.22,
-        "roi": -30.3,
-        "strike": 20.0
+        "staked": 7.43,
+        "profit": -2.32,
+        "roi": -31.2,
+        "strike": 19.7
       }
     ],
     "recent": [
+      {
+        "time": "18:00",
+        "meeting": "Wolverhampton",
+        "race": "Midnite Built Different Maiden Stakes (GBB Race)",
+        "class": "4",
+        "distance": "6f 20y",
+        "horse": "Easton Arrow",
+        "odds": "7/1",
+        "dec": 8.0,
+        "score": 58.0,
+        "gap": 6.33,
+        "stars": 3,
+        "jockey": "Callum Shepherd",
+        "trainer": "C Hills",
+        "value": true,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 7,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.86,
+        "date": "2026-12-14"
+      },
       {
         "time": "17:30",
         "meeting": "Wolverhampton",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 20.4,
-        "date": "2026-12-13"
-      },
-      {
-        "time": "12:55",
-        "meeting": "Southwell",
-        "race": "Conference And Events At Southwell Racecourse Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "1m 7f 182y",
-        "horse": "County Prospect",
-        "odds": "13/8",
-        "dec": 2.625,
-        "score": 135.7,
-        "gap": 12.79,
-        "stars": 5,
-        "jockey": "G Sheehan",
-        "trainer": "Jamie Snowden",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": null,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 20.5,
         "date": "2026-12-13"
       }
     ]
@@ -10904,12 +10904,12 @@
           "jockey": "Callum Shepherd",
           "trainer": "C Hills",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.86
         }
       ],
       "scan": {
@@ -10921,16 +10921,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 1,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 8,
+      "bets": 9,
       "wins": 1,
-      "staked": 0.8,
+      "staked": 0.9,
       "returned": 0.4,
-      "profit": -0.4,
+      "profit": -0.5,
       "bank_start": 20.36,
-      "bank_end": 19.96
+      "bank_end": 19.86
     }
   ],
   "equity": [
@@ -11632,7 +11632,7 @@
     },
     {
       "date": "2026-12-14",
-      "bank": 19.96
+      "bank": 19.86
     }
   ]
 }
