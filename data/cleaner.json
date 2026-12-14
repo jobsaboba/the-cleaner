@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-14T14:47:02+00:00",
+  "generated": "2026-12-14T16:17:02+00:00",
   "latest": "2026-12-14",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-14",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-14",
-    "bets": 287,
+    "bets": 288,
     "wins": 104,
-    "losses": 183,
-    "strike": 36.2,
-    "staked": 26.85,
+    "losses": 184,
+    "strike": 36.1,
+    "staked": 26.95,
     "returned": 37.11,
-    "profit": 10.26,
-    "roi": 38.2,
+    "profit": 10.16,
+    "roi": 37.7,
     "bank_start": 10.0,
-    "bank_end": 20.26,
+    "bank_end": 20.16,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -20.6,
     "max_losing_run": 15,
-    "pending": 4,
+    "pending": 3,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 14.35,
-    "flat_profit": 7.68,
-    "flat_roi": 53.5,
+    "flat_staked": 14.4,
+    "flat_profit": 7.63,
+    "flat_roi": 53.0,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 67,
+        "bets": 68,
         "wins": 14,
-        "staked": 7.03,
-        "profit": -1.92,
-        "roi": -27.3,
-        "strike": 20.9
+        "staked": 7.13,
+        "profit": -2.02,
+        "roi": -28.3,
+        "strike": 20.6
       }
     ],
     "recent": [
+      {
+        "time": "15:30",
+        "meeting": "Plumpton",
+        "race": "weatherbysshop.co.uk Mares' Open NH Flat Race (GBB Race)",
+        "class": "5",
+        "distance": "2m 1f 169y",
+        "horse": "Pretty Fortunate",
+        "odds": "7/2",
+        "dec": 4.5,
+        "score": 126.0,
+        "gap": 0.82,
+        "stars": 4,
+        "jockey": "James Bowen",
+        "trainer": "N J Henderson",
+        "value": true,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 4,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 20.16,
+        "date": "2026-12-14"
+      },
       {
         "time": "14:20",
         "meeting": "Naas",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 20.7,
-        "date": "2026-12-12"
-      },
-      {
-        "time": "13:37",
-        "meeting": "Fairyhouse",
-        "race": "Fairyhouse Christmas Parties Maiden Hurdle",
-        "class": "",
-        "distance": "3m",
-        "horse": "Heldam",
-        "odds": "6/1",
-        "dec": 7.0,
-        "score": 158.0,
-        "gap": 69.12,
-        "stars": 4,
-        "jockey": "Paul Townend",
-        "trainer": "W P Mullins",
-        "value": true,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 20.8,
         "date": "2026-12-12"
       }
     ]
@@ -10838,12 +10838,12 @@
           "jockey": "James Bowen",
           "trainer": "N J Henderson",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 4,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 20.16
         },
         {
           "time": "17:00",
@@ -10922,15 +10922,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 4,
+      "pending": 3,
       "voids": 0,
-      "bets": 5,
+      "bets": 6,
       "wins": 1,
-      "staked": 0.5,
+      "staked": 0.6,
       "returned": 0.4,
-      "profit": -0.1,
+      "profit": -0.2,
       "bank_start": 20.36,
-      "bank_end": 20.26
+      "bank_end": 20.16
     }
   ],
   "equity": [
@@ -11632,7 +11632,7 @@
     },
     {
       "date": "2026-12-14",
-      "bank": 20.26
+      "bank": 20.16
     }
   ]
 }
