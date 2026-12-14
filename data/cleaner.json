@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-14T16:17:02+00:00",
+  "generated": "2026-12-14T17:47:02+00:00",
   "latest": "2026-12-14",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-14",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-14",
-    "bets": 288,
+    "bets": 289,
     "wins": 104,
-    "losses": 184,
-    "strike": 36.1,
-    "staked": 26.95,
+    "losses": 185,
+    "strike": 36.0,
+    "staked": 27.05,
     "returned": 37.11,
-    "profit": 10.16,
-    "roi": 37.7,
+    "profit": 10.06,
+    "roi": 37.2,
     "bank_start": 10.0,
-    "bank_end": 20.16,
+    "bank_end": 20.06,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -20.6,
     "max_losing_run": 15,
-    "pending": 3,
+    "pending": 2,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 14.4,
-    "flat_profit": 7.63,
-    "flat_roi": 53.0,
+    "flat_staked": 14.45,
+    "flat_profit": 7.58,
+    "flat_roi": 52.4,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 68,
+        "bets": 69,
         "wins": 14,
-        "staked": 7.13,
-        "profit": -2.02,
-        "roi": -28.3,
-        "strike": 20.6
+        "staked": 7.23,
+        "profit": -2.12,
+        "roi": -29.3,
+        "strike": 20.3
       }
     ],
     "recent": [
+      {
+        "time": "17:00",
+        "meeting": "Wolverhampton",
+        "race": "All Weather Championships EBF Restricted Maiden Stakes (GBB Race) (Div 1)",
+        "class": "4",
+        "distance": "7f 36y",
+        "horse": "Macau",
+        "odds": "9/4",
+        "dec": 3.25,
+        "score": 58.5,
+        "gap": 5.16,
+        "stars": 3,
+        "jockey": "L Morris",
+        "trainer": "A Watson",
+        "value": true,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 20.06,
+        "date": "2026-12-14"
+      },
       {
         "time": "15:30",
         "meeting": "Plumpton",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 20.6,
-        "date": "2026-12-12"
-      },
-      {
-        "time": "15:22",
-        "meeting": "Fairyhouse",
-        "race": "Irish Stallion Farms EBF 4-Y-O Fillies Flat Race",
-        "class": "",
-        "distance": "2m 55y",
-        "horse": "Fleur Dino",
-        "odds": "5/4",
-        "dec": 2.25,
-        "score": 169.5,
-        "gap": 119.46,
-        "stars": 5,
-        "jockey": "Mr P W Mullins",
-        "trainer": "W P Mullins",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": null,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 20.7,
         "date": "2026-12-12"
       }
     ]
@@ -10860,12 +10860,12 @@
           "jockey": "L Morris",
           "trainer": "A Watson",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 20.06
         },
         {
           "time": "17:30",
@@ -10922,15 +10922,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 3,
+      "pending": 2,
       "voids": 0,
-      "bets": 6,
+      "bets": 7,
       "wins": 1,
-      "staked": 0.6,
+      "staked": 0.7,
       "returned": 0.4,
-      "profit": -0.2,
+      "profit": -0.3,
       "bank_start": 20.36,
-      "bank_end": 20.16
+      "bank_end": 20.06
     }
   ],
   "equity": [
@@ -11632,7 +11632,7 @@
     },
     {
       "date": "2026-12-14",
-      "bank": 20.16
+      "bank": 20.06
     }
   ]
 }
