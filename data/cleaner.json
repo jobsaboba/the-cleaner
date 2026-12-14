@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-14T13:47:02+00:00",
+  "generated": "2026-12-14T14:17:02+00:00",
   "latest": "2026-12-14",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-14",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-14",
-    "bets": 285,
+    "bets": 286,
     "wins": 103,
-    "losses": 182,
-    "strike": 36.1,
-    "staked": 26.65,
+    "losses": 183,
+    "strike": 36.0,
+    "staked": 26.75,
     "returned": 36.71,
-    "profit": 10.06,
-    "roi": 37.7,
+    "profit": 9.96,
+    "roi": 37.2,
     "bank_start": 10.0,
-    "bank_end": 20.06,
+    "bank_end": 19.96,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -20.6,
     "max_losing_run": 15,
-    "pending": 8,
+    "pending": 5,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 14.25,
-    "flat_profit": 7.58,
-    "flat_roi": 53.2,
+    "flat_staked": 14.3,
+    "flat_profit": 7.53,
+    "flat_roi": 52.6,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 65,
+        "bets": 66,
         "wins": 13,
-        "staked": 6.83,
-        "profit": -2.12,
-        "roi": -31.0,
-        "strike": 20.0
+        "staked": 6.93,
+        "profit": -2.22,
+        "roi": -32.0,
+        "strike": 19.7
       }
     ],
     "recent": [
+      {
+        "time": "13:50",
+        "meeting": "Naas",
+        "race": "Connolly's RED MILLS Irish EBF Auction & Median Maiden Hurdle",
+        "class": "",
+        "distance": "2m 3f",
+        "horse": "Tiktok Casey",
+        "odds": "9/2",
+        "dec": 5.5,
+        "score": 44.8,
+        "gap": 8.76,
+        "stars": 4,
+        "jockey": "Sam Ewing",
+        "trainer": "Peter Fahey",
+        "value": true,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": null,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.96,
+        "date": "2026-12-14"
+      },
       {
         "time": "13:20",
         "meeting": "Naas",
@@ -402,29 +425,6 @@
         "stake": 0.11,
         "profit": -0.11,
         "bank_after": 20.9,
-        "date": "2026-12-12"
-      },
-      {
-        "time": "12:12",
-        "meeting": "Lingfield",
-        "race": "Cancerbusters Den And Taz Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "2m",
-        "horse": "Lord Melbourne",
-        "odds": "2/1",
-        "dec": 3.0,
-        "score": 106.1,
-        "gap": 1.79,
-        "stars": 5,
-        "jockey": "Stan Sheppard",
-        "trainer": "R M Beckett",
-        "value": false,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.11,
-        "profit": -0.11,
-        "bank_after": 21.01,
         "date": "2026-12-12"
       }
     ]
@@ -10780,28 +10780,6 @@
           "bank_after": 20.06
         },
         {
-          "time": "13:30",
-          "meeting": "Plumpton",
-          "race": "Kalm Club Christmas Maiden Hurdle (GBB Race)",
-          "class": "4",
-          "distance": "2m 4f 116y",
-          "horse": "Treasure Born",
-          "odds": "6/1",
-          "dec": 7.0,
-          "score": 136.7,
-          "gap": 15.34,
-          "stars": 4,
-          "jockey": "G Sheehan",
-          "trainer": "Jamie Snowden",
-          "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
-          "stake": 0.1,
-          "profit": null,
-          "bank_after": null
-        },
-        {
           "time": "13:50",
           "meeting": "Naas",
           "race": "Connolly's RED MILLS Irish EBF Auction & Median Maiden Hurdle",
@@ -10816,12 +10794,12 @@
           "jockey": "Sam Ewing",
           "trainer": "Peter Fahey",
           "value": true,
-          "status": "pending",
-          "res": null,
+          "status": "lost",
+          "res": "LOSE",
           "pos": null,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.96
         },
         {
           "time": "14:20",
@@ -10838,28 +10816,6 @@
           "jockey": "Sean O'Keeffe",
           "trainer": "P Nolan",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
-          "stake": 0.1,
-          "profit": null,
-          "bank_after": null
-        },
-        {
-          "time": "14:50",
-          "meeting": "Naas",
-          "race": "Naas Racecourse Membership On Sale Now Mares Maiden Hurdle",
-          "class": "",
-          "distance": "2m",
-          "horse": "Kirsca De Thaix",
-          "odds": "5/1",
-          "dec": 6.0,
-          "score": 198.5,
-          "gap": 73.98,
-          "stars": 4,
-          "jockey": "Paul Townend",
-          "trainer": "W P Mullins",
-          "value": true,
           "status": "pending",
           "res": null,
           "pos": null,
@@ -10958,23 +10914,23 @@
       ],
       "scan": {
         "races": 23,
-        "live8": 23,
-        "rank1": 22,
-        "nonhcp": 11,
-        "clean": 11,
+        "live8": 22,
+        "rank1": 20,
+        "nonhcp": 9,
+        "clean": 9,
         "no_price": 0,
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 8,
+      "pending": 5,
       "voids": 0,
-      "bets": 3,
+      "bets": 4,
       "wins": 0,
-      "staked": 0.3,
+      "staked": 0.4,
       "returned": 0.0,
-      "profit": -0.3,
+      "profit": -0.4,
       "bank_start": 20.36,
-      "bank_end": 20.06
+      "bank_end": 19.96
     }
   ],
   "equity": [
@@ -11676,7 +11632,7 @@
     },
     {
       "date": "2026-12-14",
-      "bank": 20.06
+      "bank": 19.96
     }
   ]
 }
