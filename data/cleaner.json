@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-14T14:17:02+00:00",
+  "generated": "2026-12-14T14:47:02+00:00",
   "latest": "2026-12-14",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-14",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-14",
-    "bets": 286,
-    "wins": 103,
+    "bets": 287,
+    "wins": 104,
     "losses": 183,
-    "strike": 36.0,
-    "staked": 26.75,
-    "returned": 36.71,
-    "profit": 9.96,
-    "roi": 37.2,
+    "strike": 36.2,
+    "staked": 26.85,
+    "returned": 37.11,
+    "profit": 10.26,
+    "roi": 38.2,
     "bank_start": 10.0,
-    "bank_end": 19.96,
+    "bank_end": 20.26,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -20.6,
     "max_losing_run": 15,
-    "pending": 5,
+    "pending": 4,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 14.3,
-    "flat_profit": 7.53,
-    "flat_roi": 52.6,
+    "flat_staked": 14.35,
+    "flat_profit": 7.68,
+    "flat_roi": 53.5,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 66,
-        "wins": 13,
-        "staked": 6.93,
-        "profit": -2.22,
-        "roi": -32.0,
-        "strike": 19.7
+        "bets": 67,
+        "wins": 14,
+        "staked": 7.03,
+        "profit": -1.92,
+        "roi": -27.3,
+        "strike": 20.9
       }
     ],
     "recent": [
+      {
+        "time": "14:20",
+        "meeting": "Naas",
+        "race": "BAR 1 Casino Maiden Hurdle",
+        "class": "",
+        "distance": "2m 3f",
+        "horse": "Mcallister",
+        "odds": "3/1",
+        "dec": 4.0,
+        "score": 37.8,
+        "gap": 11.76,
+        "stars": 5,
+        "jockey": "Sean O'Keeffe",
+        "trainer": "P Nolan",
+        "value": false,
+        "status": "won",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.1,
+        "profit": 0.3,
+        "bank_after": 20.26,
+        "date": "2026-12-14"
+      },
       {
         "time": "13:50",
         "meeting": "Naas",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 20.8,
-        "date": "2026-12-12"
-      },
-      {
-        "time": "12:30",
-        "meeting": "Fairyhouse",
-        "race": "Sign Up To GavinLynchRacing.com 3-Y-O Maiden Hurdle",
-        "class": "",
-        "distance": "2m 55y",
-        "horse": "No Tears",
-        "odds": "15/8",
-        "dec": 2.875,
-        "score": 187.0,
-        "gap": 134.12,
-        "stars": 5,
-        "jockey": "Paul Townend",
-        "trainer": "W P Mullins",
-        "value": false,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.11,
-        "profit": -0.11,
-        "bank_after": 20.9,
         "date": "2026-12-12"
       }
     ]
@@ -10816,12 +10816,12 @@
           "jockey": "Sean O'Keeffe",
           "trainer": "P Nolan",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": 0.3,
+          "bank_after": 20.26
         },
         {
           "time": "15:30",
@@ -10922,15 +10922,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 5,
+      "pending": 4,
       "voids": 0,
-      "bets": 4,
-      "wins": 0,
-      "staked": 0.4,
-      "returned": 0.0,
-      "profit": -0.4,
+      "bets": 5,
+      "wins": 1,
+      "staked": 0.5,
+      "returned": 0.4,
+      "profit": -0.1,
       "bank_start": 20.36,
-      "bank_end": 19.96
+      "bank_end": 20.26
     }
   ],
   "equity": [
@@ -11632,7 +11632,7 @@
     },
     {
       "date": "2026-12-14",
-      "bank": 19.96
+      "bank": 20.26
     }
   ]
 }
