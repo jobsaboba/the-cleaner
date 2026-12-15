@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-14T18:47:02+00:00",
-  "latest": "2026-12-14",
+  "generated": "2026-12-15T05:12:02+00:00",
+  "latest": "2026-12-15",
   "rule": {
     "min_runners": 8,
     "rank": 1,
@@ -17,7 +17,7 @@
   },
   "season": {
     "first_day": "2026-01-01",
-    "last_day": "2026-12-14",
+    "last_day": "2026-12-15",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-14",
     "bets": 291,
@@ -10931,6 +10931,29 @@
       "profit": -0.5,
       "bank_start": 20.36,
       "bank_end": 19.86
+    },
+    {
+      "date": "2026-12-15",
+      "picks": [],
+      "scan": {
+        "races": 8,
+        "live8": 8,
+        "rank1": 8,
+        "nonhcp": 2,
+        "clean": 0,
+        "no_price": 0,
+        "missing_flag": 0
+      },
+      "settled": true,
+      "pending": 0,
+      "voids": 0,
+      "bets": 0,
+      "wins": 0,
+      "staked": 0.0,
+      "returned": 0.0,
+      "profit": null,
+      "bank_start": 19.86,
+      "bank_end": 19.86
     }
   ],
   "equity": [
@@ -11632,6 +11655,10 @@
     },
     {
       "date": "2026-12-14",
+      "bank": 19.86
+    },
+    {
+      "date": "2026-12-15",
       "bank": 19.86
     }
   ]
