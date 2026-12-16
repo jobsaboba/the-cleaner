@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-16T16:47:02+00:00",
+  "generated": "2026-12-16T20:17:02+00:00",
   "latest": "2026-12-16",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-16",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-16",
-    "bets": 295,
+    "bets": 296,
     "wins": 105,
-    "losses": 190,
-    "strike": 35.6,
-    "staked": 27.65,
+    "losses": 191,
+    "strike": 35.5,
+    "staked": 27.75,
     "returned": 37.49,
-    "profit": 9.84,
-    "roi": 35.6,
+    "profit": 9.74,
+    "roi": 35.1,
     "bank_start": 10.0,
-    "bank_end": 19.84,
+    "bank_end": 19.74,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -21.5,
     "max_losing_run": 15,
-    "pending": 1,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 14.75,
-    "flat_profit": 7.46,
-    "flat_roi": 50.6,
+    "flat_staked": 14.8,
+    "flat_profit": 7.41,
+    "flat_roi": 50.1,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 75,
+        "bets": 76,
         "wins": 15,
-        "staked": 7.83,
-        "profit": -2.34,
-        "roi": -29.9,
-        "strike": 20.0
+        "staked": 7.93,
+        "profit": -2.44,
+        "roi": -30.8,
+        "strike": 19.7
       }
     ],
     "recent": [
+      {
+        "time": "19:30",
+        "meeting": "Dundalk",
+        "race": "Floodlit Fridays At Dundalk Stadium Maiden",
+        "class": "",
+        "distance": "1m 4f",
+        "horse": "Theorist",
+        "odds": "3/1",
+        "dec": 4.0,
+        "score": 60.0,
+        "gap": 33.29,
+        "stars": 5,
+        "jockey": "Ross Coakley",
+        "trainer": "D P Coakley",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 4,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.74,
+        "date": "2026-12-16"
+      },
       {
         "time": "16:10",
         "meeting": "Southwell",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 20.06,
-        "date": "2026-12-14"
-      },
-      {
-        "time": "12:50",
-        "meeting": "Naas",
-        "race": "Irish Stallion Farms EBF Academy Hurdle",
-        "class": "",
-        "distance": "2m 1f 40y",
-        "horse": "Glenageary",
-        "odds": "15/8",
-        "dec": 2.875,
-        "score": 125.3,
-        "gap": 77.01,
-        "stars": 4,
-        "jockey": "Danny Mullins",
-        "trainer": "W P Mullins",
-        "value": true,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": null,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 20.16,
         "date": "2026-12-14"
       }
     ]
@@ -11061,12 +11061,12 @@
           "jockey": "Ross Coakley",
           "trainer": "D P Coakley",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 4,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.74
         }
       ],
       "scan": {
@@ -11078,16 +11078,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 1,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 4,
+      "bets": 5,
       "wins": 1,
-      "staked": 0.4,
+      "staked": 0.5,
       "returned": 0.38,
-      "profit": -0.02,
+      "profit": -0.12,
       "bank_start": 19.86,
-      "bank_end": 19.84
+      "bank_end": 19.74
     }
   ],
   "equity": [
@@ -11797,7 +11797,7 @@
     },
     {
       "date": "2026-12-16",
-      "bank": 19.84
+      "bank": 19.74
     }
   ]
 }
