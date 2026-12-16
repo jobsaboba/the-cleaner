@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-16T16:17:02+00:00",
+  "generated": "2026-12-16T16:47:02+00:00",
   "latest": "2026-12-16",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-16",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-16",
-    "bets": 294,
+    "bets": 295,
     "wins": 105,
-    "losses": 189,
-    "strike": 35.7,
-    "staked": 27.55,
+    "losses": 190,
+    "strike": 35.6,
+    "staked": 27.65,
     "returned": 37.49,
-    "profit": 9.94,
-    "roi": 36.1,
+    "profit": 9.84,
+    "roi": 35.6,
     "bank_start": 10.0,
-    "bank_end": 19.94,
+    "bank_end": 19.84,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -21.5,
     "max_losing_run": 15,
-    "pending": 2,
+    "pending": 1,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 14.7,
-    "flat_profit": 7.51,
-    "flat_roi": 51.1,
+    "flat_staked": 14.75,
+    "flat_profit": 7.46,
+    "flat_roi": 50.6,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 74,
+        "bets": 75,
         "wins": 15,
-        "staked": 7.73,
-        "profit": -2.24,
-        "roi": -29.0,
-        "strike": 20.3
+        "staked": 7.83,
+        "profit": -2.34,
+        "roi": -29.9,
+        "strike": 20.0
       }
     ],
     "recent": [
+      {
+        "time": "16:10",
+        "meeting": "Southwell",
+        "race": "AWC Season 14 Maiden Stakes (GBB Race)",
+        "class": "3",
+        "distance": "7f 14y",
+        "horse": "Two Of A Kind",
+        "odds": "7/4",
+        "dec": 2.75,
+        "score": 81.5,
+        "gap": 28.03,
+        "stars": 5,
+        "jockey": "Harry Vigors",
+        "trainer": "Ollie Sangster",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 6,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.84,
+        "date": "2026-12-16"
+      },
       {
         "time": "15:32",
         "meeting": "Ayr",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 20.16,
-        "date": "2026-12-14"
-      },
-      {
-        "time": "11:50",
-        "meeting": "Naas",
-        "race": "BAR 1 Betting Download The App Beginners Chase",
-        "class": "",
-        "distance": "2m 4f",
-        "horse": "Sortudo",
-        "odds": "11/4",
-        "dec": 3.75,
-        "score": 252.5,
-        "gap": 75.88,
-        "stars": 5,
-        "jockey": "Paul Townend",
-        "trainer": "W P Mullins",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 4,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 20.26,
         "date": "2026-12-14"
       }
     ]
@@ -11039,12 +11039,12 @@
           "jockey": "Harry Vigors",
           "trainer": "Ollie Sangster",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 6,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.84
         },
         {
           "time": "19:30",
@@ -11079,15 +11079,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 2,
+      "pending": 1,
       "voids": 0,
-      "bets": 3,
+      "bets": 4,
       "wins": 1,
-      "staked": 0.3,
+      "staked": 0.4,
       "returned": 0.38,
-      "profit": 0.08,
+      "profit": -0.02,
       "bank_start": 19.86,
-      "bank_end": 19.94
+      "bank_end": 19.84
     }
   ],
   "equity": [
@@ -11797,7 +11797,7 @@
     },
     {
       "date": "2026-12-16",
-      "bank": 19.94
+      "bank": 19.84
     }
   ]
 }
