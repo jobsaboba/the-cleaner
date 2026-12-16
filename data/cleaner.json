@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-16T15:47:02+00:00",
+  "generated": "2026-12-16T16:17:02+00:00",
   "latest": "2026-12-16",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-16",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-16",
-    "bets": 293,
-    "wins": 104,
+    "bets": 294,
+    "wins": 105,
     "losses": 189,
-    "strike": 35.5,
-    "staked": 27.45,
-    "returned": 37.11,
-    "profit": 9.66,
-    "roi": 35.2,
+    "strike": 35.7,
+    "staked": 27.55,
+    "returned": 37.49,
+    "profit": 9.94,
+    "roi": 36.1,
     "bank_start": 10.0,
-    "bank_end": 19.66,
+    "bank_end": 19.94,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -21.5,
     "max_losing_run": 15,
-    "pending": 3,
+    "pending": 2,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 14.65,
-    "flat_profit": 7.38,
-    "flat_roi": 50.4,
+    "flat_staked": 14.7,
+    "flat_profit": 7.51,
+    "flat_roi": 51.1,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 73,
-        "wins": 14,
-        "staked": 7.63,
-        "profit": -2.52,
-        "roi": -33.0,
-        "strike": 19.2
+        "bets": 74,
+        "wins": 15,
+        "staked": 7.73,
+        "profit": -2.24,
+        "roi": -29.0,
+        "strike": 20.3
       }
     ],
     "recent": [
+      {
+        "time": "15:32",
+        "meeting": "Ayr",
+        "race": "Racing TV Is The Home Of Live Racing Open NH Flat Race (GBB Race)",
+        "class": "4",
+        "distance": "2m",
+        "horse": "Dennehys Cross",
+        "odds": "11/4",
+        "dec": 3.75,
+        "score": 119.0,
+        "gap": 19.55,
+        "stars": 5,
+        "jockey": "Kielan Woods",
+        "trainer": "F O'Brien",
+        "value": true,
+        "status": "won",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.1,
+        "profit": 0.28,
+        "bank_after": 19.94,
+        "date": "2026-12-16"
+      },
       {
         "time": "15:20",
         "meeting": "Newbury",
@@ -403,29 +426,6 @@
         "profit": -0.1,
         "bank_after": 20.26,
         "date": "2026-12-14"
-      },
-      {
-        "time": "15:18",
-        "meeting": "Carlisle",
-        "race": "Merry Christmas Mares' Open NH Flat Race (GBB Race)",
-        "class": "5",
-        "distance": "2m 1f",
-        "horse": "Jezebel Eyes",
-        "odds": "13/8",
-        "dec": 2.625,
-        "score": 211.9,
-        "gap": 100.96,
-        "stars": 4,
-        "jockey": "Dylan Johnston",
-        "trainer": "S Thomas",
-        "value": true,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 20.36,
-        "date": "2026-12-13"
       }
     ]
   },
@@ -11017,12 +11017,12 @@
           "jockey": "Kielan Woods",
           "trainer": "F O'Brien",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": 0.28,
+          "bank_after": 19.94
         },
         {
           "time": "16:10",
@@ -11079,15 +11079,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 3,
+      "pending": 2,
       "voids": 0,
-      "bets": 2,
-      "wins": 0,
-      "staked": 0.2,
-      "returned": 0.0,
-      "profit": -0.2,
+      "bets": 3,
+      "wins": 1,
+      "staked": 0.3,
+      "returned": 0.38,
+      "profit": 0.08,
       "bank_start": 19.86,
-      "bank_end": 19.66
+      "bank_end": 19.94
     }
   ],
   "equity": [
@@ -11797,7 +11797,7 @@
     },
     {
       "date": "2026-12-16",
-      "bank": 19.66
+      "bank": 19.94
     }
   ]
 }
