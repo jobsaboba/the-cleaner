@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-16T05:12:02+00:00",
+  "generated": "2026-12-16T13:17:02+00:00",
   "latest": "2026-12-16",
   "rule": {
     "min_runners": 8,
@@ -19,27 +19,27 @@
     "first_day": "2026-01-01",
     "last_day": "2026-12-16",
     "first_bet": "2026-01-01",
-    "last_bet": "2026-12-14",
-    "bets": 291,
+    "last_bet": "2026-12-16",
+    "bets": 292,
     "wins": 104,
-    "losses": 187,
-    "strike": 35.7,
-    "staked": 27.25,
+    "losses": 188,
+    "strike": 35.6,
+    "staked": 27.35,
     "returned": 37.11,
-    "profit": 9.86,
-    "roi": 36.2,
+    "profit": 9.76,
+    "roi": 35.7,
     "bank_start": 10.0,
-    "bank_end": 19.86,
+    "bank_end": 19.76,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -20.7,
+    "max_drawdown_pct": -21.1,
     "max_losing_run": 15,
-    "pending": 7,
+    "pending": 4,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 14.55,
-    "flat_profit": 7.48,
-    "flat_roi": 51.4,
+    "flat_staked": 14.6,
+    "flat_profit": 7.43,
+    "flat_roi": 50.9,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 71,
+        "bets": 72,
         "wins": 14,
-        "staked": 7.43,
-        "profit": -2.32,
-        "roi": -31.2,
-        "strike": 19.7
+        "staked": 7.53,
+        "profit": -2.42,
+        "roi": -32.1,
+        "strike": 19.4
       }
     ],
     "recent": [
+      {
+        "time": "12:00",
+        "meeting": "Newbury",
+        "race": "Darts Boost Now Live At BetVictor Juvenile Hurdle (GBB Race)",
+        "class": "3",
+        "distance": "2m 69y",
+        "horse": "Mature",
+        "odds": "2/1",
+        "dec": 3.0,
+        "score": 79.7,
+        "gap": 21.19,
+        "stars": 5,
+        "jockey": "S Bowen",
+        "trainer": "James Owen",
+        "value": true,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 3,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.76,
+        "date": "2026-12-16"
+      },
       {
         "time": "18:00",
         "meeting": "Wolverhampton",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": 0.06,
         "bank_after": 20.46,
-        "date": "2026-12-13"
-      },
-      {
-        "time": "13:18",
-        "meeting": "Wincanton",
-        "race": "Chiropractic Heigh Pain, Neigh Gain Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "1m 7f 50y",
-        "horse": "Lilly Lux",
-        "odds": "5/1",
-        "dec": 6.0,
-        "score": 88.3,
-        "gap": 18.29,
-        "stars": 5,
-        "jockey": "J J Burke",
-        "trainer": "George Baker",
-        "value": true,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 20.4,
         "date": "2026-12-13"
       }
     ]
@@ -10973,34 +10973,12 @@
           "jockey": "S Bowen",
           "trainer": "James Owen",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
-        },
-        {
-          "time": "12:30",
-          "meeting": "Newbury",
-          "race": "Try The BetVictor Win Boost Wheel Maiden Hurdle (GBB Race)",
-          "class": "4",
-          "distance": "2m 69y",
-          "horse": "Red One",
-          "odds": "6/1",
-          "dec": 7.0,
-          "score": 100.2,
-          "gap": 19.12,
-          "stars": 3,
-          "jockey": "N de Boinville",
-          "trainer": "N J Henderson",
-          "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
-          "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.76
         },
         {
           "time": "15:20",
@@ -11069,28 +11047,6 @@
           "bank_after": null
         },
         {
-          "time": "19:00",
-          "meeting": "Dundalk",
-          "race": "BAR 1 Casino Slots Games & Live Casino Race",
-          "class": "",
-          "distance": "1m",
-          "horse": "Celestial Order",
-          "odds": "13/8",
-          "dec": 2.625,
-          "score": 70.0,
-          "gap": 24.62,
-          "stars": 5,
-          "jockey": "Ben Coen",
-          "trainer": "N Lupini",
-          "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
-          "stake": 0.1,
-          "profit": null,
-          "bank_after": null
-        },
-        {
           "time": "19:30",
           "meeting": "Dundalk",
           "race": "Floodlit Fridays At Dundalk Stadium Maiden",
@@ -11115,23 +11071,23 @@
       ],
       "scan": {
         "races": 31,
-        "live8": 31,
-        "rank1": 31,
-        "nonhcp": 10,
-        "clean": 7,
+        "live8": 28,
+        "rank1": 26,
+        "nonhcp": 8,
+        "clean": 5,
         "no_price": 0,
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 7,
+      "pending": 4,
       "voids": 0,
-      "bets": 0,
+      "bets": 1,
       "wins": 0,
-      "staked": 0.0,
+      "staked": 0.1,
       "returned": 0.0,
-      "profit": null,
+      "profit": -0.1,
       "bank_start": 19.86,
-      "bank_end": 19.86
+      "bank_end": 19.76
     }
   ],
   "equity": [
@@ -11841,7 +11797,7 @@
     },
     {
       "date": "2026-12-16",
-      "bank": 19.86
+      "bank": 19.76
     }
   ]
 }
