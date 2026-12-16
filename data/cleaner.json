@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-16T13:17:02+00:00",
+  "generated": "2026-12-16T15:47:02+00:00",
   "latest": "2026-12-16",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-16",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-16",
-    "bets": 292,
+    "bets": 293,
     "wins": 104,
-    "losses": 188,
-    "strike": 35.6,
-    "staked": 27.35,
+    "losses": 189,
+    "strike": 35.5,
+    "staked": 27.45,
     "returned": 37.11,
-    "profit": 9.76,
-    "roi": 35.7,
+    "profit": 9.66,
+    "roi": 35.2,
     "bank_start": 10.0,
-    "bank_end": 19.76,
+    "bank_end": 19.66,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -21.1,
+    "max_drawdown_pct": -21.5,
     "max_losing_run": 15,
-    "pending": 4,
+    "pending": 3,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 14.6,
-    "flat_profit": 7.43,
-    "flat_roi": 50.9,
+    "flat_staked": 14.65,
+    "flat_profit": 7.38,
+    "flat_roi": 50.4,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 72,
+        "bets": 73,
         "wins": 14,
-        "staked": 7.53,
-        "profit": -2.42,
-        "roi": -32.1,
-        "strike": 19.4
+        "staked": 7.63,
+        "profit": -2.52,
+        "roi": -33.0,
+        "strike": 19.2
       }
     ],
     "recent": [
+      {
+        "time": "15:20",
+        "meeting": "Newbury",
+        "race": "OLBG Racing Syndicates Fillies' 'Junior' NH Flat Race (GBB Race)",
+        "class": "4",
+        "distance": "2m 69y",
+        "horse": "Starfire Forlonge",
+        "odds": "8/1",
+        "dec": 9.0,
+        "score": 78.5,
+        "gap": 32.21,
+        "stars": 4,
+        "jockey": "C Gethings",
+        "trainer": "Jamie Snowden",
+        "value": true,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.66,
+        "date": "2026-12-16"
+      },
       {
         "time": "12:00",
         "meeting": "Newbury",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 20.36,
-        "date": "2026-12-13"
-      },
-      {
-        "time": "13:25",
-        "meeting": "Southwell",
-        "race": "New Years Family Race Day Mares' Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "2m 4f 88y",
-        "horse": "Sapphos Word",
-        "odds": "4/7",
-        "dec": 1.5714,
-        "score": 145.7,
-        "gap": 24.03,
-        "stars": 5,
-        "jockey": "G Sheehan",
-        "trainer": "Jamie Snowden",
-        "value": false,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.1,
-        "profit": 0.06,
-        "bank_after": 20.46,
         "date": "2026-12-13"
       }
     ]
@@ -10995,12 +10995,12 @@
           "jockey": "C Gethings",
           "trainer": "Jamie Snowden",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.66
         },
         {
           "time": "15:32",
@@ -11079,15 +11079,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 4,
+      "pending": 3,
       "voids": 0,
-      "bets": 1,
+      "bets": 2,
       "wins": 0,
-      "staked": 0.1,
+      "staked": 0.2,
       "returned": 0.0,
-      "profit": -0.1,
+      "profit": -0.2,
       "bank_start": 19.86,
-      "bank_end": 19.76
+      "bank_end": 19.66
     }
   ],
   "equity": [
@@ -11797,7 +11797,7 @@
     },
     {
       "date": "2026-12-16",
-      "bank": 19.76
+      "bank": 19.66
     }
   ]
 }
