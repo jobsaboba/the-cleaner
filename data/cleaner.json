@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-17T15:17:01+00:00",
+  "generated": "2026-12-17T15:47:01+00:00",
   "latest": "2026-12-17",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-17",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-17",
-    "bets": 303,
+    "bets": 304,
     "wins": 107,
-    "losses": 196,
-    "strike": 35.3,
-    "staked": 28.45,
+    "losses": 197,
+    "strike": 35.2,
+    "staked": 28.55,
     "returned": 38.02,
-    "profit": 9.57,
-    "roi": 33.6,
+    "profit": 9.47,
+    "roi": 33.2,
     "bank_start": 10.0,
-    "bank_end": 19.57,
+    "bank_end": 19.47,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -22.2,
     "max_losing_run": 15,
-    "pending": 1,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 15.15,
-    "flat_profit": 7.33,
-    "flat_roi": 48.4,
+    "flat_staked": 15.2,
+    "flat_profit": 7.28,
+    "flat_roi": 47.9,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 83,
+        "bets": 84,
         "wins": 17,
-        "staked": 8.63,
-        "profit": -2.61,
-        "roi": -30.2,
-        "strike": 20.5
+        "staked": 8.73,
+        "profit": -2.71,
+        "roi": -31.0,
+        "strike": 20.2
       }
     ],
     "recent": [
+      {
+        "time": "15:21",
+        "meeting": "Ffos Las",
+        "race": "Adept GRP Cabinets 'Newcomers' NH Flat Race (GBB Race)",
+        "class": "5",
+        "distance": "1m 7f 182y",
+        "horse": "Posh Park",
+        "odds": "9/4",
+        "dec": 3.25,
+        "score": 157.3,
+        "gap": 49.33,
+        "stars": 5,
+        "jockey": "Harry Skelton",
+        "trainer": "D Skelton",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": null,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.47,
+        "date": "2026-12-17"
+      },
       {
         "time": "14:27",
         "meeting": "Punchestown",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 19.66,
-        "date": "2026-12-16"
-      },
-      {
-        "time": "12:00",
-        "meeting": "Newbury",
-        "race": "Darts Boost Now Live At BetVictor Juvenile Hurdle (GBB Race)",
-        "class": "3",
-        "distance": "2m 69y",
-        "horse": "Mature",
-        "odds": "2/1",
-        "dec": 3.0,
-        "score": 79.7,
-        "gap": 21.19,
-        "stars": 5,
-        "jockey": "S Bowen",
-        "trainer": "James Owen",
-        "value": true,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 3,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.76,
         "date": "2026-12-16"
       }
     ]
@@ -11261,12 +11261,12 @@
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
           "value": false,
-          "status": "pending",
-          "res": null,
+          "status": "lost",
+          "res": "LOSE",
           "pos": null,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.47
         }
       ],
       "scan": {
@@ -11278,16 +11278,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 1,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 7,
+      "bets": 8,
       "wins": 2,
-      "staked": 0.7,
+      "staked": 0.8,
       "returned": 0.53,
-      "profit": -0.17,
+      "profit": -0.27,
       "bank_start": 19.74,
-      "bank_end": 19.57
+      "bank_end": 19.47
     }
   ],
   "equity": [
@@ -12001,7 +12001,7 @@
     },
     {
       "date": "2026-12-17",
-      "bank": 19.57
+      "bank": 19.47
     }
   ]
 }
