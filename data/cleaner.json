@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-17T13:47:02+00:00",
+  "generated": "2026-12-17T14:17:02+00:00",
   "latest": "2026-12-17",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-17",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-17",
-    "bets": 301,
+    "bets": 302,
     "wins": 106,
-    "losses": 195,
-    "strike": 35.2,
-    "staked": 28.25,
+    "losses": 196,
+    "strike": 35.1,
+    "staked": 28.35,
     "returned": 37.82,
-    "profit": 9.57,
-    "roi": 33.9,
+    "profit": 9.47,
+    "roi": 33.4,
     "bank_start": 10.0,
-    "bank_end": 19.57,
+    "bank_end": 19.47,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -21.9,
+    "max_drawdown_pct": -22.2,
     "max_losing_run": 15,
-    "pending": 4,
+    "pending": 3,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 15.05,
-    "flat_profit": 7.33,
-    "flat_roi": 48.7,
+    "flat_staked": 15.1,
+    "flat_profit": 7.28,
+    "flat_roi": 48.2,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 81,
+        "bets": 82,
         "wins": 16,
-        "staked": 8.43,
-        "profit": -2.61,
-        "roi": -31.0,
-        "strike": 19.8
+        "staked": 8.53,
+        "profit": -2.71,
+        "roi": -31.8,
+        "strike": 19.5
       }
     ],
     "recent": [
+      {
+        "time": "13:45",
+        "meeting": "Exeter",
+        "race": "PricedUp Now With Best Odds Guaranteed Juvenile Maiden Hurdle (GBB Race)",
+        "class": "4",
+        "distance": "2m 161y",
+        "horse": "Royal Castle",
+        "odds": "50/1",
+        "dec": 51.0,
+        "score": 85.4,
+        "gap": 15.99,
+        "stars": 1,
+        "jockey": "James Best",
+        "trainer": "N J Hawke",
+        "value": true,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.47,
+        "date": "2026-12-17"
+      },
       {
         "time": "13:15",
         "meeting": "Exeter",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 19.86,
-        "date": "2026-12-14"
-      },
-      {
-        "time": "17:30",
-        "meeting": "Wolverhampton",
-        "race": "All Weather Championships EBF Restricted Maiden Stakes (GBB Race) (Div 2)",
-        "class": "4",
-        "distance": "7f 36y",
-        "horse": "Eversabi",
-        "odds": "11/4",
-        "dec": 3.75,
-        "score": 64.8,
-        "gap": 18.76,
-        "stars": 4,
-        "jockey": "George Wood",
-        "trainer": "Jack Jones",
-        "value": true,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 4,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.96,
         "date": "2026-12-14"
       }
     ]
@@ -11217,12 +11217,12 @@
           "jockey": "James Best",
           "trainer": "N J Hawke",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.47
         },
         {
           "time": "14:27",
@@ -11301,15 +11301,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 4,
+      "pending": 3,
       "voids": 0,
-      "bets": 5,
+      "bets": 6,
       "wins": 1,
-      "staked": 0.5,
+      "staked": 0.6,
       "returned": 0.33,
-      "profit": -0.17,
+      "profit": -0.27,
       "bank_start": 19.74,
-      "bank_end": 19.57
+      "bank_end": 19.47
     }
   ],
   "equity": [
@@ -12023,7 +12023,7 @@
     },
     {
       "date": "2026-12-17",
-      "bank": 19.57
+      "bank": 19.47
     }
   ]
 }
