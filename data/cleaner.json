@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-17T14:47:02+00:00",
+  "generated": "2026-12-17T15:17:01+00:00",
   "latest": "2026-12-17",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-17",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-17",
-    "bets": 302,
-    "wins": 106,
+    "bets": 303,
+    "wins": 107,
     "losses": 196,
-    "strike": 35.1,
-    "staked": 28.35,
-    "returned": 37.82,
-    "profit": 9.47,
-    "roi": 33.4,
+    "strike": 35.3,
+    "staked": 28.45,
+    "returned": 38.02,
+    "profit": 9.57,
+    "roi": 33.6,
     "bank_start": 10.0,
-    "bank_end": 19.47,
+    "bank_end": 19.57,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -22.2,
     "max_losing_run": 15,
-    "pending": 3,
+    "pending": 1,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 15.1,
-    "flat_profit": 7.28,
-    "flat_roi": 48.2,
+    "flat_staked": 15.15,
+    "flat_profit": 7.33,
+    "flat_roi": 48.4,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 82,
-        "wins": 16,
-        "staked": 8.53,
-        "profit": -2.71,
-        "roi": -31.8,
-        "strike": 19.5
+        "bets": 83,
+        "wins": 17,
+        "staked": 8.63,
+        "profit": -2.61,
+        "roi": -30.2,
+        "strike": 20.5
       }
     ],
     "recent": [
+      {
+        "time": "14:27",
+        "meeting": "Punchestown",
+        "race": "Watch The Matchbook Cheltenham Trail Maiden Hurdle",
+        "class": "",
+        "distance": "2m 3f 136y",
+        "horse": "Love Sign D'aunou",
+        "odds": "1/1",
+        "dec": 2.0,
+        "score": 166.9,
+        "gap": 58.9,
+        "stars": 5,
+        "jockey": "Paul Townend",
+        "trainer": "W P Mullins",
+        "value": false,
+        "status": "won",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.1,
+        "profit": 0.1,
+        "bank_after": 19.57,
+        "date": "2026-12-17"
+      },
       {
         "time": "13:45",
         "meeting": "Exeter",
@@ -403,29 +426,6 @@
         "profit": -0.1,
         "bank_after": 19.76,
         "date": "2026-12-16"
-      },
-      {
-        "time": "18:00",
-        "meeting": "Wolverhampton",
-        "race": "Midnite Built Different Maiden Stakes (GBB Race)",
-        "class": "4",
-        "distance": "6f 20y",
-        "horse": "Easton Arrow",
-        "odds": "7/1",
-        "dec": 8.0,
-        "score": 58.0,
-        "gap": 6.33,
-        "stars": 3,
-        "jockey": "Callum Shepherd",
-        "trainer": "C Hills",
-        "value": true,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 7,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.86,
-        "date": "2026-12-14"
       }
     ]
   },
@@ -11239,12 +11239,12 @@
           "jockey": "Paul Townend",
           "trainer": "W P Mullins",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": 0.1,
+          "bank_after": 19.57
         },
         {
           "time": "15:21",
@@ -11267,49 +11267,27 @@
           "stake": 0.1,
           "profit": null,
           "bank_after": null
-        },
-        {
-          "time": "15:27",
-          "meeting": "Punchestown",
-          "race": "Merry Christmas From All At Matchbook Flat Race",
-          "class": "",
-          "distance": "1m 7f 170y",
-          "horse": "Order Of The King",
-          "odds": "12/1",
-          "dec": 13.0,
-          "score": 56.0,
-          "gap": 8.71,
-          "stars": 3,
-          "jockey": "Mr E Mahon",
-          "trainer": "Aengus King",
-          "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
-          "stake": 0.1,
-          "profit": null,
-          "bank_after": null
         }
       ],
       "scan": {
         "races": 31,
-        "live8": 30,
-        "rank1": 30,
-        "nonhcp": 14,
-        "clean": 9,
+        "live8": 29,
+        "rank1": 29,
+        "nonhcp": 13,
+        "clean": 8,
         "no_price": 0,
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 3,
+      "pending": 1,
       "voids": 0,
-      "bets": 6,
-      "wins": 1,
-      "staked": 0.6,
-      "returned": 0.33,
-      "profit": -0.27,
+      "bets": 7,
+      "wins": 2,
+      "staked": 0.7,
+      "returned": 0.53,
+      "profit": -0.17,
       "bank_start": 19.74,
-      "bank_end": 19.47
+      "bank_end": 19.57
     }
   ],
   "equity": [
@@ -12023,7 +12001,7 @@
     },
     {
       "date": "2026-12-17",
-      "bank": 19.47
+      "bank": 19.57
     }
   ]
 }
