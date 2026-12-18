@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-18T15:47:01+00:00",
+  "generated": "2026-12-18T16:17:02+00:00",
   "latest": "2026-12-18",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-18",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-18",
-    "bets": 305,
+    "bets": 306,
     "wins": 107,
-    "losses": 198,
-    "strike": 35.1,
-    "staked": 28.65,
+    "losses": 199,
+    "strike": 35.0,
+    "staked": 28.75,
     "returned": 38.02,
-    "profit": 9.37,
-    "roi": 32.7,
+    "profit": 9.27,
+    "roi": 32.2,
     "bank_start": 10.0,
-    "bank_end": 19.37,
+    "bank_end": 19.27,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -22.6,
+    "max_drawdown_pct": -23.0,
     "max_losing_run": 15,
-    "pending": 3,
+    "pending": 2,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 15.25,
-    "flat_profit": 7.23,
-    "flat_roi": 47.4,
+    "flat_staked": 15.3,
+    "flat_profit": 7.18,
+    "flat_roi": 46.9,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 85,
+        "bets": 86,
         "wins": 17,
-        "staked": 8.83,
-        "profit": -2.81,
-        "roi": -31.8,
-        "strike": 20.0
+        "staked": 8.93,
+        "profit": -2.91,
+        "roi": -32.6,
+        "strike": 19.8
       }
     ],
     "recent": [
+      {
+        "time": "15:30",
+        "meeting": "Ascot",
+        "race": "Scudamore Open NH Flat Race (Listed) (GBB Race)",
+        "class": "1",
+        "distance": "1m 7f 157y",
+        "horse": "Power Steering",
+        "odds": "9/2",
+        "dec": 5.5,
+        "score": 159.4,
+        "gap": 43.09,
+        "stars": 4,
+        "jockey": "J J Burke",
+        "trainer": "H Fry",
+        "value": true,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 3,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.27,
+        "date": "2026-12-18"
+      },
       {
         "time": "12:05",
         "meeting": "Uttoxeter",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 19.84,
-        "date": "2026-12-16"
-      },
-      {
-        "time": "15:32",
-        "meeting": "Ayr",
-        "race": "Racing TV Is The Home Of Live Racing Open NH Flat Race (GBB Race)",
-        "class": "4",
-        "distance": "2m",
-        "horse": "Dennehys Cross",
-        "odds": "11/4",
-        "dec": 3.75,
-        "score": 119.0,
-        "gap": 19.55,
-        "stars": 5,
-        "jockey": "Kielan Woods",
-        "trainer": "F O'Brien",
-        "value": true,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.1,
-        "profit": 0.28,
-        "bank_after": 19.94,
         "date": "2026-12-16"
       }
     ]
@@ -11329,12 +11329,12 @@
           "jockey": "J J Burke",
           "trainer": "H Fry",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.27
         },
         {
           "time": "18:20",
@@ -11391,15 +11391,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 3,
+      "pending": 2,
       "voids": 0,
-      "bets": 1,
+      "bets": 2,
       "wins": 0,
-      "staked": 0.1,
+      "staked": 0.2,
       "returned": 0.0,
-      "profit": -0.1,
+      "profit": -0.2,
       "bank_start": 19.47,
-      "bank_end": 19.37
+      "bank_end": 19.27
     }
   ],
   "equity": [
@@ -12117,7 +12117,7 @@
     },
     {
       "date": "2026-12-18",
-      "bank": 19.37
+      "bank": 19.27
     }
   ]
 }
