@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-18T16:17:02+00:00",
+  "generated": "2026-12-18T18:47:02+00:00",
   "latest": "2026-12-18",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-18",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-18",
-    "bets": 306,
+    "bets": 307,
     "wins": 107,
-    "losses": 199,
-    "strike": 35.0,
-    "staked": 28.75,
+    "losses": 200,
+    "strike": 34.9,
+    "staked": 28.85,
     "returned": 38.02,
-    "profit": 9.27,
-    "roi": 32.2,
+    "profit": 9.17,
+    "roi": 31.8,
     "bank_start": 10.0,
-    "bank_end": 19.27,
+    "bank_end": 19.17,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -23.0,
+    "max_drawdown_pct": -23.4,
     "max_losing_run": 15,
-    "pending": 2,
+    "pending": 1,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 15.3,
-    "flat_profit": 7.18,
-    "flat_roi": 46.9,
+    "flat_staked": 15.35,
+    "flat_profit": 7.13,
+    "flat_roi": 46.4,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 86,
+        "bets": 87,
         "wins": 17,
-        "staked": 8.93,
-        "profit": -2.91,
-        "roi": -32.6,
-        "strike": 19.8
+        "staked": 9.03,
+        "profit": -3.01,
+        "roi": -33.3,
+        "strike": 19.5
       }
     ],
     "recent": [
+      {
+        "time": "18:20",
+        "meeting": "Dundalk",
+        "race": "EIS - Equine International Shipping Maiden",
+        "class": "",
+        "distance": "1m",
+        "horse": "Poker",
+        "odds": "3/1",
+        "dec": 4.0,
+        "score": 94.8,
+        "gap": 54.82,
+        "stars": 3,
+        "jockey": "Donagh O'Connor",
+        "trainer": "Robson Aguiar",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 10,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.17,
+        "date": "2026-12-18"
+      },
       {
         "time": "15:30",
         "meeting": "Ascot",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 19.74,
-        "date": "2026-12-16"
-      },
-      {
-        "time": "16:10",
-        "meeting": "Southwell",
-        "race": "AWC Season 14 Maiden Stakes (GBB Race)",
-        "class": "3",
-        "distance": "7f 14y",
-        "horse": "Two Of A Kind",
-        "odds": "7/4",
-        "dec": 2.75,
-        "score": 81.5,
-        "gap": 28.03,
-        "stars": 5,
-        "jockey": "Harry Vigors",
-        "trainer": "Ollie Sangster",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 6,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.84,
         "date": "2026-12-16"
       }
     ]
@@ -11351,12 +11351,12 @@
           "jockey": "Donagh O'Connor",
           "trainer": "Robson Aguiar",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 10,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.17
         },
         {
           "time": "18:50",
@@ -11391,15 +11391,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 2,
+      "pending": 1,
       "voids": 0,
-      "bets": 2,
+      "bets": 3,
       "wins": 0,
-      "staked": 0.2,
+      "staked": 0.3,
       "returned": 0.0,
-      "profit": -0.2,
+      "profit": -0.3,
       "bank_start": 19.47,
-      "bank_end": 19.27
+      "bank_end": 19.17
     }
   ],
   "equity": [
@@ -12117,7 +12117,7 @@
     },
     {
       "date": "2026-12-18",
-      "bank": 19.27
+      "bank": 19.17
     }
   ]
 }
