@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-18T05:12:02+00:00",
+  "generated": "2026-12-18T13:17:02+00:00",
   "latest": "2026-12-18",
   "rule": {
     "min_runners": 8,
@@ -19,27 +19,27 @@
     "first_day": "2026-01-01",
     "last_day": "2026-12-18",
     "first_bet": "2026-01-01",
-    "last_bet": "2026-12-17",
-    "bets": 304,
+    "last_bet": "2026-12-18",
+    "bets": 305,
     "wins": 107,
-    "losses": 197,
-    "strike": 35.2,
-    "staked": 28.55,
+    "losses": 198,
+    "strike": 35.1,
+    "staked": 28.65,
     "returned": 38.02,
-    "profit": 9.47,
-    "roi": 33.2,
+    "profit": 9.37,
+    "roi": 32.7,
     "bank_start": 10.0,
-    "bank_end": 19.47,
+    "bank_end": 19.37,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -22.2,
+    "max_drawdown_pct": -22.6,
     "max_losing_run": 15,
-    "pending": 5,
+    "pending": 4,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 15.2,
-    "flat_profit": 7.28,
-    "flat_roi": 47.9,
+    "flat_staked": 15.25,
+    "flat_profit": 7.23,
+    "flat_roi": 47.4,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 84,
+        "bets": 85,
         "wins": 17,
-        "staked": 8.73,
-        "profit": -2.71,
-        "roi": -31.0,
-        "strike": 20.2
+        "staked": 8.83,
+        "profit": -2.81,
+        "roi": -31.8,
+        "strike": 20.0
       }
     ],
     "recent": [
+      {
+        "time": "12:05",
+        "meeting": "Uttoxeter",
+        "race": "Go Greener Energy Maiden Hurdle (GBB Race)",
+        "class": "4",
+        "distance": "1m 7f 168y",
+        "horse": "Big Win",
+        "odds": "8/1",
+        "dec": 9.0,
+        "score": 166.8,
+        "gap": 33.91,
+        "stars": 4,
+        "jockey": "S Bowen",
+        "trainer": "James Owen",
+        "value": true,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 8,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.37,
+        "date": "2026-12-18"
+      },
       {
         "time": "15:21",
         "meeting": "Ffos Las",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": 0.28,
         "bank_after": 19.94,
-        "date": "2026-12-16"
-      },
-      {
-        "time": "15:20",
-        "meeting": "Newbury",
-        "race": "OLBG Racing Syndicates Fillies' 'Junior' NH Flat Race (GBB Race)",
-        "class": "4",
-        "distance": "2m 69y",
-        "horse": "Starfire Forlonge",
-        "odds": "8/1",
-        "dec": 9.0,
-        "score": 78.5,
-        "gap": 32.21,
-        "stars": 4,
-        "jockey": "C Gethings",
-        "trainer": "Jamie Snowden",
-        "value": true,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.66,
         "date": "2026-12-16"
       }
     ]
@@ -11307,12 +11307,12 @@
           "jockey": "S Bowen",
           "trainer": "James Owen",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 8,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.37
         },
         {
           "time": "15:30",
@@ -11405,23 +11405,23 @@
       ],
       "scan": {
         "races": 31,
-        "live8": 31,
-        "rank1": 31,
+        "live8": 30,
+        "rank1": 29,
         "nonhcp": 7,
         "clean": 5,
         "no_price": 0,
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 5,
+      "pending": 4,
       "voids": 0,
-      "bets": 0,
+      "bets": 1,
       "wins": 0,
-      "staked": 0.0,
+      "staked": 0.1,
       "returned": 0.0,
-      "profit": null,
+      "profit": -0.1,
       "bank_start": 19.47,
-      "bank_end": 19.47
+      "bank_end": 19.37
     }
   ],
   "equity": [
@@ -12139,7 +12139,7 @@
     },
     {
       "date": "2026-12-18",
-      "bank": 19.47
+      "bank": 19.37
     }
   ]
 }
