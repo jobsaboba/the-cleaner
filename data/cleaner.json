@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-19T15:47:02+00:00",
+  "generated": "2026-12-19T16:17:02+00:00",
   "latest": "2026-12-19",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-19",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-19",
-    "bets": 312,
+    "bets": 313,
     "wins": 107,
-    "losses": 205,
-    "strike": 34.3,
-    "staked": 29.32,
+    "losses": 206,
+    "strike": 34.2,
+    "staked": 29.41,
     "returned": 38.02,
-    "profit": 8.7,
-    "roi": 29.7,
+    "profit": 8.61,
+    "roi": 29.3,
     "bank_start": 10.0,
-    "bank_end": 18.7,
+    "bank_end": 18.61,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -25.3,
+    "max_drawdown_pct": -25.6,
     "max_losing_run": 15,
-    "pending": 2,
+    "pending": 1,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 15.6,
-    "flat_profit": 6.88,
-    "flat_roi": 44.1,
+    "flat_staked": 15.65,
+    "flat_profit": 6.83,
+    "flat_roi": 43.6,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 92,
+        "bets": 93,
         "wins": 17,
-        "staked": 9.5,
-        "profit": -3.48,
-        "roi": -36.6,
-        "strike": 18.5
+        "staked": 9.59,
+        "profit": -3.57,
+        "roi": -37.2,
+        "strike": 18.3
       }
     ],
     "recent": [
+      {
+        "time": "15:35",
+        "meeting": "Thurles",
+        "race": "Irish Stallion Farms EBF Mares Flat Race",
+        "class": "",
+        "distance": "1m 7f 165y",
+        "horse": "Banada Breeze",
+        "odds": "25/1",
+        "dec": 26.0,
+        "score": 88.0,
+        "gap": 27.0,
+        "stars": 3,
+        "jockey": "Mr P W Mullins",
+        "trainer": "Mrs D Foster",
+        "value": true,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 6,
+        "stake": 0.09,
+        "profit": -0.09,
+        "bank_after": 18.61,
+        "date": "2026-12-19"
+      },
       {
         "time": "15:10",
         "meeting": "Hereford",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 19.47,
-        "date": "2026-12-17"
-      },
-      {
-        "time": "13:15",
-        "meeting": "Exeter",
-        "race": "PricedUp Bet Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "2m 161y",
-        "horse": "Maya L'abeille",
-        "odds": "50/1",
-        "dec": 51.0,
-        "score": 85.4,
-        "gap": 27.13,
-        "stars": 2,
-        "jockey": "James Best",
-        "trainer": "N J Hawke",
-        "value": true,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 3,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.57,
         "date": "2026-12-17"
       }
     ]
@@ -11507,12 +11507,12 @@
           "jockey": "Mr P W Mullins",
           "trainer": "Mrs D Foster",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 6,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.09,
+          "bank_after": 18.61
         },
         {
           "time": "16:15",
@@ -11547,15 +11547,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 2,
+      "pending": 1,
       "voids": 0,
-      "bets": 4,
+      "bets": 5,
       "wins": 0,
-      "staked": 0.37,
+      "staked": 0.46,
       "returned": 0.0,
-      "profit": -0.37,
+      "profit": -0.46,
       "bank_start": 19.07,
-      "bank_end": 18.7
+      "bank_end": 18.61
     }
   ],
   "equity": [
@@ -12277,7 +12277,7 @@
     },
     {
       "date": "2026-12-19",
-      "bank": 18.7
+      "bank": 18.61
     }
   ]
 }
