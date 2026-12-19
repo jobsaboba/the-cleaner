@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-19T05:12:02+00:00",
+  "generated": "2026-12-19T13:17:02+00:00",
   "latest": "2026-12-19",
   "rule": {
     "min_runners": 8,
@@ -11480,7 +11480,7 @@
           "odds": "11/10",
           "dec": 2.1,
           "score": 177.5,
-          "gap": 113.0,
+          "gap": 146.86,
           "stars": 5,
           "jockey": "Mr P W Mullins",
           "trainer": "W P Mullins",
@@ -11561,8 +11561,8 @@
       ],
       "scan": {
         "races": 37,
-        "live8": 37,
-        "rank1": 37,
+        "live8": 34,
+        "rank1": 34,
         "nonhcp": 9,
         "clean": 7,
         "no_price": 0,
