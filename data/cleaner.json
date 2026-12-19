@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-19T13:47:02+00:00",
+  "generated": "2026-12-19T14:17:02+00:00",
   "latest": "2026-12-19",
   "rule": {
     "min_runners": 8,
@@ -19,27 +19,27 @@
     "first_day": "2026-01-01",
     "last_day": "2026-12-19",
     "first_bet": "2026-01-01",
-    "last_bet": "2026-12-18",
-    "bets": 308,
+    "last_bet": "2026-12-19",
+    "bets": 309,
     "wins": 107,
-    "losses": 201,
-    "strike": 34.7,
-    "staked": 28.95,
+    "losses": 202,
+    "strike": 34.6,
+    "staked": 29.05,
     "returned": 38.02,
-    "profit": 9.07,
-    "roi": 31.3,
+    "profit": 8.97,
+    "roi": 30.9,
     "bank_start": 10.0,
-    "bank_end": 19.07,
+    "bank_end": 18.97,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -23.8,
+    "max_drawdown_pct": -24.2,
     "max_losing_run": 15,
-    "pending": 6,
+    "pending": 5,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 15.4,
-    "flat_profit": 7.08,
-    "flat_roi": 46.0,
+    "flat_staked": 15.45,
+    "flat_profit": 7.03,
+    "flat_roi": 45.5,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 88,
+        "bets": 89,
         "wins": 17,
-        "staked": 9.13,
-        "profit": -3.11,
-        "roi": -34.1,
-        "strike": 19.3
+        "staked": 9.23,
+        "profit": -3.21,
+        "roi": -34.8,
+        "strike": 19.1
       }
     ],
     "recent": [
+      {
+        "time": "13:52",
+        "meeting": "Thurles",
+        "race": "William Hill Challenge Series Maiden Hurdle (Div 1)",
+        "class": "",
+        "distance": "1m 7f 165y",
+        "horse": "Mailloche",
+        "odds": "13/8",
+        "dec": 2.625,
+        "score": 107.0,
+        "gap": 7.86,
+        "stars": 5,
+        "jockey": "Brian Hayes",
+        "trainer": "W P Mullins",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": null,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 18.97,
+        "date": "2026-12-19"
+      },
       {
         "time": "18:50",
         "meeting": "Dundalk",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 19.54,
-        "date": "2026-12-17"
-      },
-      {
-        "time": "12:27",
-        "meeting": "Punchestown",
-        "race": "Matchbook Backing Irish Racing 3-Y-O Maiden Hurdle",
-        "class": "",
-        "distance": "1m 7f 170y",
-        "horse": "Rum Tum Tiger",
-        "odds": "2/1",
-        "dec": 3.0,
-        "score": 93.3,
-        "gap": 52.6,
-        "stars": 5,
-        "jockey": "Harry Cobden",
-        "trainer": "W P Mullins",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 4,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.64,
         "date": "2026-12-17"
       }
     ]
@@ -11419,12 +11419,12 @@
           "jockey": "Brian Hayes",
           "trainer": "W P Mullins",
           "value": false,
-          "status": "pending",
-          "res": null,
+          "status": "lost",
+          "res": "LOSE",
           "pos": null,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 18.97
         },
         {
           "time": "14:09",
@@ -11444,7 +11444,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.1,
+          "stake": 0.09,
           "profit": null,
           "bank_after": null
         },
@@ -11466,7 +11466,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.1,
+          "stake": 0.09,
           "profit": null,
           "bank_after": null
         },
@@ -11488,7 +11488,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.1,
+          "stake": 0.09,
           "profit": null,
           "bank_after": null
         },
@@ -11510,7 +11510,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.1,
+          "stake": 0.09,
           "profit": null,
           "bank_after": null
         },
@@ -11532,7 +11532,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.1,
+          "stake": 0.09,
           "profit": null,
           "bank_after": null
         }
@@ -11547,15 +11547,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 6,
+      "pending": 5,
       "voids": 0,
-      "bets": 0,
+      "bets": 1,
       "wins": 0,
-      "staked": 0.0,
+      "staked": 0.1,
       "returned": 0.0,
-      "profit": null,
+      "profit": -0.1,
       "bank_start": 19.07,
-      "bank_end": 19.07
+      "bank_end": 18.97
     }
   ],
   "equity": [
@@ -12277,7 +12277,7 @@
     },
     {
       "date": "2026-12-19",
-      "bank": 19.07
+      "bank": 18.97
     }
   ]
 }
