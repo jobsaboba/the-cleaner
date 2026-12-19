@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-19T14:47:02+00:00",
+  "generated": "2026-12-19T15:17:02+00:00",
   "latest": "2026-12-19",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-19",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-19",
-    "bets": 310,
+    "bets": 311,
     "wins": 107,
-    "losses": 203,
-    "strike": 34.5,
-    "staked": 29.14,
+    "losses": 204,
+    "strike": 34.4,
+    "staked": 29.23,
     "returned": 38.02,
-    "profit": 8.88,
-    "roi": 30.5,
+    "profit": 8.79,
+    "roi": 30.1,
     "bank_start": 10.0,
-    "bank_end": 18.88,
+    "bank_end": 18.79,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -24.6,
+    "max_drawdown_pct": -24.9,
     "max_losing_run": 15,
-    "pending": 4,
+    "pending": 3,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 15.5,
-    "flat_profit": 6.98,
-    "flat_roi": 45.0,
+    "flat_staked": 15.55,
+    "flat_profit": 6.93,
+    "flat_roi": 44.5,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 90,
+        "bets": 91,
         "wins": 17,
-        "staked": 9.32,
-        "profit": -3.3,
-        "roi": -35.4,
-        "strike": 18.9
+        "staked": 9.41,
+        "profit": -3.39,
+        "roi": -36.0,
+        "strike": 18.7
       }
     ],
     "recent": [
+      {
+        "time": "14:27",
+        "meeting": "Thurles",
+        "race": "William Hill Challenge Series Maiden Hurdle (Div 2)",
+        "class": "",
+        "distance": "1m 7f 165y",
+        "horse": "Pelican Hill",
+        "odds": "11/10",
+        "dec": 2.1,
+        "score": 177.5,
+        "gap": 146.86,
+        "stars": 5,
+        "jockey": "Mr P W Mullins",
+        "trainer": "W P Mullins",
+        "value": false,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.09,
+        "profit": -0.09,
+        "bank_after": 18.79,
+        "date": "2026-12-19"
+      },
       {
         "time": "14:09",
         "meeting": "Wolverhampton",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 19.67,
-        "date": "2026-12-17"
-      },
-      {
-        "time": "12:51",
-        "meeting": "Ffos Las",
-        "race": "Mickey Bowen Racing Mares' 'National Hunt' Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "1m 7f 182y",
-        "horse": "Port And Brandy",
-        "odds": "9/4",
-        "dec": 3.25,
-        "score": 88.0,
-        "gap": 26.62,
-        "stars": 4,
-        "jockey": "S Bowen",
-        "trainer": "M Bowen",
-        "value": false,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.1,
-        "profit": 0.23,
-        "bank_after": 19.77,
         "date": "2026-12-17"
       }
     ]
@@ -11463,12 +11463,12 @@
           "jockey": "Mr P W Mullins",
           "trainer": "W P Mullins",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.09,
+          "bank_after": 18.79
         },
         {
           "time": "15:10",
@@ -11547,15 +11547,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 4,
+      "pending": 3,
       "voids": 0,
-      "bets": 2,
+      "bets": 3,
       "wins": 0,
-      "staked": 0.19,
+      "staked": 0.28,
       "returned": 0.0,
-      "profit": -0.19,
+      "profit": -0.28,
       "bank_start": 19.07,
-      "bank_end": 18.88
+      "bank_end": 18.79
     }
   ],
   "equity": [
@@ -12277,7 +12277,7 @@
     },
     {
       "date": "2026-12-19",
-      "bank": 18.88
+      "bank": 18.79
     }
   ]
 }
