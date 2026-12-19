@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-19T14:17:02+00:00",
+  "generated": "2026-12-19T14:47:02+00:00",
   "latest": "2026-12-19",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-19",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-19",
-    "bets": 309,
+    "bets": 310,
     "wins": 107,
-    "losses": 202,
-    "strike": 34.6,
-    "staked": 29.05,
+    "losses": 203,
+    "strike": 34.5,
+    "staked": 29.14,
     "returned": 38.02,
-    "profit": 8.97,
-    "roi": 30.9,
+    "profit": 8.88,
+    "roi": 30.5,
     "bank_start": 10.0,
-    "bank_end": 18.97,
+    "bank_end": 18.88,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -24.2,
+    "max_drawdown_pct": -24.6,
     "max_losing_run": 15,
-    "pending": 5,
+    "pending": 4,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 15.45,
-    "flat_profit": 7.03,
-    "flat_roi": 45.5,
+    "flat_staked": 15.5,
+    "flat_profit": 6.98,
+    "flat_roi": 45.0,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 89,
+        "bets": 90,
         "wins": 17,
-        "staked": 9.23,
-        "profit": -3.21,
-        "roi": -34.8,
-        "strike": 19.1
+        "staked": 9.32,
+        "profit": -3.3,
+        "roi": -35.4,
+        "strike": 18.9
       }
     ],
     "recent": [
+      {
+        "time": "14:09",
+        "meeting": "Wolverhampton",
+        "race": "AWC Season 14 Has Begun EBF Maiden Fillies' Stakes (GBB/GBBPlus Race)",
+        "class": "3",
+        "distance": "1m 1f 104y",
+        "horse": "Enchanted Lily",
+        "odds": "11/4",
+        "dec": 3.75,
+        "score": 115.3,
+        "gap": 68.31,
+        "stars": 5,
+        "jockey": "Billy Loughnane",
+        "trainer": "C Appleby",
+        "value": false,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 3,
+        "stake": 0.09,
+        "profit": -0.09,
+        "bank_after": 18.88,
+        "date": "2026-12-19"
+      },
       {
         "time": "13:52",
         "meeting": "Thurles",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": 0.23,
         "bank_after": 19.77,
-        "date": "2026-12-17"
-      },
-      {
-        "time": "12:34",
-        "meeting": "Catterick",
-        "race": "Download The Raceday Ready App Now Juvenile Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "1m 7f 156y",
-        "horse": "Central Command",
-        "odds": "5/6",
-        "dec": 1.8333,
-        "score": 195.1,
-        "gap": 134.06,
-        "stars": 5,
-        "jockey": "B S Hughes",
-        "trainer": "Jamie Snowden",
-        "value": false,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.54,
         "date": "2026-12-17"
       }
     ]
@@ -11441,12 +11441,12 @@
           "jockey": "Billy Loughnane",
           "trainer": "C Appleby",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.09,
+          "bank_after": 18.88
         },
         {
           "time": "14:27",
@@ -11539,23 +11539,23 @@
       ],
       "scan": {
         "races": 37,
-        "live8": 33,
-        "rank1": 33,
+        "live8": 32,
+        "rank1": 32,
         "nonhcp": 8,
         "clean": 6,
         "no_price": 0,
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 5,
+      "pending": 4,
       "voids": 0,
-      "bets": 1,
+      "bets": 2,
       "wins": 0,
-      "staked": 0.1,
+      "staked": 0.19,
       "returned": 0.0,
-      "profit": -0.1,
+      "profit": -0.19,
       "bank_start": 19.07,
-      "bank_end": 18.97
+      "bank_end": 18.88
     }
   ],
   "equity": [
@@ -12277,7 +12277,7 @@
     },
     {
       "date": "2026-12-19",
-      "bank": 18.97
+      "bank": 18.88
     }
   ]
 }
