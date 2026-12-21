@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-21T15:47:02+00:00",
+  "generated": "2026-12-21T19:17:02+00:00",
   "latest": "2026-12-21",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-21",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-21",
-    "bets": 317,
+    "bets": 318,
     "wins": 107,
-    "losses": 210,
-    "strike": 33.8,
-    "staked": 29.77,
+    "losses": 211,
+    "strike": 33.6,
+    "staked": 29.86,
     "returned": 38.02,
-    "profit": 8.25,
-    "roi": 27.7,
+    "profit": 8.16,
+    "roi": 27.3,
     "bank_start": 10.0,
-    "bank_end": 18.25,
+    "bank_end": 18.16,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -27.1,
+    "max_drawdown_pct": -27.4,
     "max_losing_run": 15,
-    "pending": 1,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 15.85,
-    "flat_profit": 6.63,
-    "flat_roi": 41.8,
+    "flat_staked": 15.9,
+    "flat_profit": 6.58,
+    "flat_roi": 41.4,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 97,
+        "bets": 98,
         "wins": 17,
-        "staked": 9.95,
-        "profit": -3.93,
-        "roi": -39.5,
-        "strike": 17.5
+        "staked": 10.04,
+        "profit": -4.02,
+        "roi": -40.0,
+        "strike": 17.3
       }
     ],
     "recent": [
+      {
+        "time": "18:30",
+        "meeting": "Wolverhampton",
+        "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race)",
+        "class": "4",
+        "distance": "6f 20y",
+        "horse": "La Bassette",
+        "odds": "7/4",
+        "dec": 2.75,
+        "score": 62.0,
+        "gap": 18.68,
+        "stars": 5,
+        "jockey": "Billy Loughnane",
+        "trainer": "C G Cox",
+        "value": false,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.09,
+        "profit": -0.09,
+        "bank_after": 18.16,
+        "date": "2026-12-21"
+      },
       {
         "time": "15:10",
         "meeting": "Musselburgh",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 19.17,
-        "date": "2026-12-18"
-      },
-      {
-        "time": "15:30",
-        "meeting": "Ascot",
-        "race": "Scudamore Open NH Flat Race (Listed) (GBB Race)",
-        "class": "1",
-        "distance": "1m 7f 157y",
-        "horse": "Power Steering",
-        "odds": "9/2",
-        "dec": 5.5,
-        "score": 159.4,
-        "gap": 43.09,
-        "stars": 4,
-        "jockey": "J J Burke",
-        "trainer": "H Fry",
-        "value": true,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 3,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.27,
         "date": "2026-12-18"
       }
     ]
@@ -11664,12 +11664,12 @@
           "jockey": "Billy Loughnane",
           "trainer": "C G Cox",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.09,
+          "bank_after": 18.16
         }
       ],
       "scan": {
@@ -11681,16 +11681,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 1,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 3,
+      "bets": 4,
       "wins": 0,
-      "staked": 0.27,
+      "staked": 0.36,
       "returned": 0.0,
-      "profit": -0.27,
+      "profit": -0.36,
       "bank_start": 18.52,
-      "bank_end": 18.25
+      "bank_end": 18.16
     }
   ],
   "equity": [
@@ -12420,7 +12420,7 @@
     },
     {
       "date": "2026-12-21",
-      "bank": 18.25
+      "bank": 18.16
     }
   ]
 }
