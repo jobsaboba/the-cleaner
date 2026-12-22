@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-22T05:12:01+00:00",
+  "generated": "2026-12-22T14:17:01+00:00",
   "latest": "2026-12-22",
   "rule": {
     "min_runners": 8,
@@ -19,27 +19,27 @@
     "first_day": "2026-01-01",
     "last_day": "2026-12-22",
     "first_bet": "2026-01-01",
-    "last_bet": "2026-12-21",
-    "bets": 318,
-    "wins": 107,
+    "last_bet": "2026-12-22",
+    "bets": 319,
+    "wins": 108,
     "losses": 211,
-    "strike": 33.6,
-    "staked": 29.86,
-    "returned": 38.02,
-    "profit": 8.16,
-    "roi": 27.3,
+    "strike": 33.9,
+    "staked": 29.95,
+    "returned": 38.47,
+    "profit": 8.52,
+    "roi": 28.4,
     "bank_start": 10.0,
-    "bank_end": 18.16,
+    "bank_end": 18.52,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -27.4,
     "max_losing_run": 15,
-    "pending": 2,
+    "pending": 1,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 15.9,
-    "flat_profit": 6.58,
-    "flat_roi": 41.4,
+    "flat_staked": 15.95,
+    "flat_profit": 6.78,
+    "flat_roi": 42.5,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 98,
-        "wins": 17,
-        "staked": 10.04,
-        "profit": -4.02,
-        "roi": -40.0,
-        "strike": 17.3
+        "bets": 99,
+        "wins": 18,
+        "staked": 10.13,
+        "profit": -3.66,
+        "roi": -36.1,
+        "strike": 18.2
       }
     ],
     "recent": [
+      {
+        "time": "13:30",
+        "meeting": "Lingfield",
+        "race": "Jim Wilds Little Christmas Cracker Mares' Maiden Hurdle (GBB Race)",
+        "class": "4",
+        "distance": "2m 3f 110y",
+        "horse": "Royale Navy",
+        "odds": "4/1",
+        "dec": 5.0,
+        "score": 159.1,
+        "gap": 60.66,
+        "stars": 4,
+        "jockey": "G Sheehan",
+        "trainer": "Jamie Snowden",
+        "value": true,
+        "status": "won",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.09,
+        "profit": 0.36,
+        "bank_after": 18.52,
+        "date": "2026-12-22"
+      },
       {
         "time": "18:30",
         "meeting": "Wolverhampton",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 19.07,
-        "date": "2026-12-18"
-      },
-      {
-        "time": "18:20",
-        "meeting": "Dundalk",
-        "race": "EIS - Equine International Shipping Maiden",
-        "class": "",
-        "distance": "1m",
-        "horse": "Poker",
-        "odds": "3/1",
-        "dec": 4.0,
-        "score": 94.8,
-        "gap": 54.82,
-        "stars": 3,
-        "jockey": "Donagh O'Connor",
-        "trainer": "Robson Aguiar",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 10,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.17,
         "date": "2026-12-18"
       }
     ]
@@ -11710,12 +11710,12 @@
           "jockey": "G Sheehan",
           "trainer": "Jamie Snowden",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": 0.36,
+          "bank_after": 18.52
         },
         {
           "time": "15:15",
@@ -11750,15 +11750,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 2,
+      "pending": 1,
       "voids": 0,
-      "bets": 0,
-      "wins": 0,
-      "staked": 0.0,
-      "returned": 0.0,
-      "profit": null,
+      "bets": 1,
+      "wins": 1,
+      "staked": 0.09,
+      "returned": 0.45,
+      "profit": 0.36,
       "bank_start": 18.16,
-      "bank_end": 18.16
+      "bank_end": 18.52
     }
   ],
   "equity": [
@@ -12492,7 +12492,7 @@
     },
     {
       "date": "2026-12-22",
-      "bank": 18.16
+      "bank": 18.52
     }
   ]
 }
