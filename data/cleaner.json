@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-21T19:17:02+00:00",
-  "latest": "2026-12-21",
+  "generated": "2026-12-22T05:12:01+00:00",
+  "latest": "2026-12-22",
   "rule": {
     "min_runners": 8,
     "rank": 1,
@@ -17,7 +17,7 @@
   },
   "season": {
     "first_day": "2026-01-01",
-    "last_day": "2026-12-21",
+    "last_day": "2026-12-22",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-21",
     "bets": 318,
@@ -34,7 +34,7 @@
     "low": 9.95,
     "max_drawdown_pct": -27.4,
     "max_losing_run": 15,
-    "pending": 0,
+    "pending": 2,
     "voids": 0,
     "flat_stake": 0.05,
     "flat_staked": 15.9,
@@ -11691,6 +11691,74 @@
       "profit": -0.36,
       "bank_start": 18.52,
       "bank_end": 18.16
+    },
+    {
+      "date": "2026-12-22",
+      "picks": [
+        {
+          "time": "13:30",
+          "meeting": "Lingfield",
+          "race": "Jim Wilds Little Christmas Cracker Mares' Maiden Hurdle (GBB Race)",
+          "class": "4",
+          "distance": "2m 3f 110y",
+          "horse": "Royale Navy",
+          "odds": "4/1",
+          "dec": 5.0,
+          "score": 159.1,
+          "gap": 60.66,
+          "stars": 4,
+          "jockey": "G Sheehan",
+          "trainer": "Jamie Snowden",
+          "value": true,
+          "status": "pending",
+          "res": null,
+          "pos": null,
+          "stake": 0.09,
+          "profit": null,
+          "bank_after": null
+        },
+        {
+          "time": "15:15",
+          "meeting": "Sedgefield",
+          "race": "Patricia Hodgson Is Nearly 70 Mares' Open NH Flat Race (GBB Race)",
+          "class": "5",
+          "distance": "2m 178y",
+          "horse": "Izzy Tin",
+          "odds": "5/1",
+          "dec": 6.0,
+          "score": 93.2,
+          "gap": 4.84,
+          "stars": 4,
+          "jockey": "Kielan Woods",
+          "trainer": "F O'Brien",
+          "value": true,
+          "status": "pending",
+          "res": null,
+          "pos": null,
+          "stake": 0.09,
+          "profit": null,
+          "bank_after": null
+        }
+      ],
+      "scan": {
+        "races": 14,
+        "live8": 14,
+        "rank1": 14,
+        "nonhcp": 3,
+        "clean": 2,
+        "no_price": 0,
+        "missing_flag": 0
+      },
+      "settled": false,
+      "pending": 2,
+      "voids": 0,
+      "bets": 0,
+      "wins": 0,
+      "staked": 0.0,
+      "returned": 0.0,
+      "profit": null,
+      "bank_start": 18.16,
+      "bank_end": 18.16
     }
   ],
   "equity": [
@@ -12420,6 +12488,10 @@
     },
     {
       "date": "2026-12-21",
+      "bank": 18.16
+    },
+    {
+      "date": "2026-12-22",
       "bank": 18.16
     }
   ]
