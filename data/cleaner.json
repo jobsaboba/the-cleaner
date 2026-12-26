@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-26T13:47:02+00:00",
+  "generated": "2026-12-26T14:47:02+00:00",
   "latest": "2026-12-26",
   "rule": {
     "min_runners": 8,
@@ -12030,8 +12030,8 @@
       ],
       "scan": {
         "races": 39,
-        "live8": 36,
-        "rank1": 35,
+        "live8": 35,
+        "rank1": 34,
         "nonhcp": 18,
         "clean": 12,
         "no_price": 0,
