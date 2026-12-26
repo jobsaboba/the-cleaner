@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-26T14:47:02+00:00",
+  "generated": "2026-12-26T15:17:03+00:00",
   "latest": "2026-12-26",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-26",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-26",
-    "bets": 327,
+    "bets": 328,
     "wins": 110,
-    "losses": 217,
-    "strike": 33.6,
-    "staked": 30.67,
+    "losses": 218,
+    "strike": 33.5,
+    "staked": 30.76,
     "returned": 38.83,
-    "profit": 8.16,
-    "roi": 26.6,
+    "profit": 8.07,
+    "roi": 26.2,
     "bank_start": 10.0,
-    "bank_end": 18.16,
+    "bank_end": 18.07,
     "peak": 25.03,
     "low": 9.95,
-    "max_drawdown_pct": -27.4,
+    "max_drawdown_pct": -27.8,
     "max_losing_run": 15,
-    "pending": 5,
+    "pending": 4,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 16.35,
-    "flat_profit": 6.58,
-    "flat_roi": 40.2,
+    "flat_staked": 16.4,
+    "flat_profit": 6.53,
+    "flat_roi": 39.8,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 107,
+        "bets": 108,
         "wins": 20,
-        "staked": 10.85,
-        "profit": -4.02,
-        "roi": -37.1,
-        "strike": 18.7
+        "staked": 10.94,
+        "profit": -4.11,
+        "roi": -37.6,
+        "strike": 18.5
       }
     ],
     "recent": [
+      {
+        "time": "14:30",
+        "meeting": "Kempton",
+        "race": "Ladbrokes King George VI Chase (Grade 1) (GBB Race)",
+        "class": "1",
+        "distance": "3m",
+        "horse": "Banbridge",
+        "odds": "6/1",
+        "dec": 7.0,
+        "score": 245.6,
+        "gap": 26.63,
+        "stars": 3,
+        "jockey": "S Bowen",
+        "trainer": "J P O'Brien",
+        "value": true,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": null,
+        "stake": 0.09,
+        "profit": -0.09,
+        "bank_after": 18.07,
+        "date": "2026-12-26"
+      },
       {
         "time": "13:10",
         "meeting": "Leopardstown",
@@ -402,29 +425,6 @@
         "stake": 0.09,
         "profit": -0.09,
         "bank_after": 18.25,
-        "date": "2026-12-21"
-      },
-      {
-        "time": "12:30",
-        "meeting": "Taunton",
-        "race": "RoR Horses For Courses Black Corton Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "2m 104y",
-        "horse": "Saint Canary Rock",
-        "odds": "9/4",
-        "dec": 3.25,
-        "score": 90.3,
-        "gap": 28.53,
-        "stars": 4,
-        "jockey": "Lorcan Williams",
-        "trainer": "J Scott",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 4,
-        "stake": 0.09,
-        "profit": -0.09,
-        "bank_after": 18.34,
         "date": "2026-12-21"
       }
     ]
@@ -11932,12 +11932,12 @@
           "jockey": "S Bowen",
           "trainer": "J P O'Brien",
           "value": true,
-          "status": "pending",
-          "res": null,
+          "status": "lost",
+          "res": "LOSE",
           "pos": null,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.09,
+          "bank_after": 18.07
         },
         {
           "time": "15:22",
@@ -12038,15 +12038,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 5,
+      "pending": 4,
       "voids": 0,
-      "bets": 7,
+      "bets": 8,
       "wins": 2,
-      "staked": 0.63,
+      "staked": 0.72,
       "returned": 0.36,
-      "profit": -0.27,
+      "profit": -0.36,
       "bank_start": 18.43,
-      "bank_end": 18.16
+      "bank_end": 18.07
     }
   ],
   "equity": [
@@ -12784,7 +12784,7 @@
     },
     {
       "date": "2026-12-26",
-      "bank": 18.16
+      "bank": 18.07
     }
   ]
 }
