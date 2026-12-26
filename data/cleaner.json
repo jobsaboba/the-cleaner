@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-26T15:47:03+00:00",
+  "generated": "2026-12-26T16:17:02+00:00",
   "latest": "2026-12-26",
   "rule": {
     "min_runners": 8,
@@ -20,25 +20,25 @@
     "last_day": "2026-12-26",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-26",
-    "bets": 330,
-    "wins": 111,
-    "losses": 219,
-    "strike": 33.6,
-    "staked": 30.94,
-    "returned": 39.07,
-    "profit": 8.13,
+    "bets": 332,
+    "wins": 112,
+    "losses": 220,
+    "strike": 33.7,
+    "staked": 31.12,
+    "returned": 39.3,
+    "profit": 8.18,
     "roi": 26.3,
     "bank_start": 10.0,
-    "bank_end": 18.13,
+    "bank_end": 18.18,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -27.8,
     "max_losing_run": 15,
-    "pending": 2,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 16.5,
-    "flat_profit": 6.56,
+    "flat_staked": 16.6,
+    "flat_profit": 6.58,
     "flat_roi": 39.7,
     "months": [
       {
@@ -142,15 +142,61 @@
       },
       {
         "month": "2026-12",
-        "bets": 110,
-        "wins": 21,
-        "staked": 11.12,
-        "profit": -4.05,
-        "roi": -36.4,
-        "strike": 19.1
+        "bets": 112,
+        "wins": 22,
+        "staked": 11.3,
+        "profit": -4.0,
+        "roi": -35.4,
+        "strike": 19.6
       }
     ],
     "recent": [
+      {
+        "time": "15:52",
+        "meeting": "Limerick",
+        "race": "Voyage Property Mares Flat Race",
+        "class": "",
+        "distance": "2m",
+        "horse": "Easygoingone",
+        "odds": "10/11",
+        "dec": 1.9091,
+        "score": 105.5,
+        "gap": 80.5,
+        "stars": 4,
+        "jockey": "Miss J Townend",
+        "trainer": "W P Mullins",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": null,
+        "stake": 0.09,
+        "profit": -0.09,
+        "bank_after": 18.18,
+        "date": "2026-12-26"
+      },
+      {
+        "time": "15:32",
+        "meeting": "Leopardstown",
+        "race": "Sandyford House Flat Race",
+        "class": "",
+        "distance": "2m",
+        "horse": "Cleverfox",
+        "odds": "6/4",
+        "dec": 2.5,
+        "score": 98.8,
+        "gap": 63.83,
+        "stars": 5,
+        "jockey": "Mr P W Mullins",
+        "trainer": "W P Mullins",
+        "value": false,
+        "status": "won",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.09,
+        "profit": 0.14,
+        "bank_after": 18.27,
+        "date": "2026-12-26"
+      },
       {
         "time": "15:25",
         "meeting": "Aintree",
@@ -380,52 +426,6 @@
         "profit": 0.11,
         "bank_after": 18.54,
         "date": "2026-12-26"
-      },
-      {
-        "time": "15:15",
-        "meeting": "Sedgefield",
-        "race": "Patricia Hodgson Is Nearly 70 Mares' Open NH Flat Race (GBB Race)",
-        "class": "5",
-        "distance": "2m 178y",
-        "horse": "Izzy Tin",
-        "odds": "5/1",
-        "dec": 6.0,
-        "score": 93.2,
-        "gap": 4.84,
-        "stars": 4,
-        "jockey": "Kielan Woods",
-        "trainer": "F O'Brien",
-        "value": true,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 7,
-        "stake": 0.09,
-        "profit": -0.09,
-        "bank_after": 18.43,
-        "date": "2026-12-22"
-      },
-      {
-        "time": "13:30",
-        "meeting": "Lingfield",
-        "race": "Jim Wilds Little Christmas Cracker Mares' Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "2m 3f 110y",
-        "horse": "Royale Navy",
-        "odds": "4/1",
-        "dec": 5.0,
-        "score": 159.1,
-        "gap": 60.66,
-        "stars": 4,
-        "jockey": "G Sheehan",
-        "trainer": "Jamie Snowden",
-        "value": true,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.09,
-        "profit": 0.36,
-        "bank_after": 18.52,
-        "date": "2026-12-22"
       }
     ]
   },
@@ -11998,12 +11998,12 @@
           "jockey": "Mr P W Mullins",
           "trainer": "W P Mullins",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": 0.14,
+          "bank_after": 18.27
         },
         {
           "time": "15:52",
@@ -12020,12 +12020,12 @@
           "jockey": "Miss J Townend",
           "trainer": "W P Mullins",
           "value": false,
-          "status": "pending",
-          "res": null,
+          "status": "lost",
+          "res": "LOSE",
           "pos": null,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.09,
+          "bank_after": 18.18
         }
       ],
       "scan": {
@@ -12037,16 +12037,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 2,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 10,
-      "wins": 3,
-      "staked": 0.9,
-      "returned": 0.6,
-      "profit": -0.3,
+      "bets": 12,
+      "wins": 4,
+      "staked": 1.08,
+      "returned": 0.83,
+      "profit": -0.25,
       "bank_start": 18.43,
-      "bank_end": 18.13
+      "bank_end": 18.18
     }
   ],
   "equity": [
@@ -12784,7 +12784,7 @@
     },
     {
       "date": "2026-12-26",
-      "bank": 18.13
+      "bank": 18.18
     }
   ]
 }
