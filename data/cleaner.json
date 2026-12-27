@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-27T13:17:02+00:00",
+  "generated": "2026-12-27T13:47:02+00:00",
   "latest": "2026-12-27",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-27",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-27",
-    "bets": 336,
+    "bets": 337,
     "wins": 115,
-    "losses": 221,
-    "strike": 34.2,
-    "staked": 31.49,
+    "losses": 222,
+    "strike": 34.1,
+    "staked": 31.58,
     "returned": 40.4,
-    "profit": 8.91,
-    "roi": 28.3,
+    "profit": 8.82,
+    "roi": 27.9,
     "bank_start": 10.0,
-    "bank_end": 18.91,
+    "bank_end": 18.82,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -27.8,
     "max_losing_run": 15,
-    "pending": 3,
+    "pending": 2,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 16.8,
-    "flat_profit": 7.0,
-    "flat_roi": 41.6,
+    "flat_staked": 16.85,
+    "flat_profit": 6.95,
+    "flat_roi": 41.2,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 116,
+        "bets": 117,
         "wins": 25,
-        "staked": 11.67,
-        "profit": -3.27,
-        "roi": -28.0,
-        "strike": 21.6
+        "staked": 11.76,
+        "profit": -3.36,
+        "roi": -28.6,
+        "strike": 21.4
       }
     ],
     "recent": [
+      {
+        "time": "13:17",
+        "meeting": "Wetherby",
+        "race": "Boyle Sports Juvenile Hurdle (GBB Race)",
+        "class": "4",
+        "distance": "2m",
+        "horse": "Leonato",
+        "odds": "11/2",
+        "dec": 6.5,
+        "score": 234.1,
+        "gap": 111.56,
+        "stars": 4,
+        "jockey": "G Sheehan",
+        "trainer": "Jamie Snowden",
+        "value": true,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": null,
+        "stake": 0.09,
+        "profit": -0.09,
+        "bank_after": 18.82,
+        "date": "2026-12-27"
+      },
       {
         "time": "12:27",
         "meeting": "Limerick",
@@ -402,29 +425,6 @@
         "stake": 0.09,
         "profit": 0.07,
         "bank_after": 18.25,
-        "date": "2026-12-26"
-      },
-      {
-        "time": "12:45",
-        "meeting": "Kempton",
-        "race": "'Join Ladbrokes Bet 5 Pound Get 30 Pound' Maiden Hurdle (GBB Race)",
-        "class": "2",
-        "distance": "2m",
-        "horse": "Lover Desbois",
-        "odds": "6/4",
-        "dec": 2.5,
-        "score": 172.1,
-        "gap": 31.83,
-        "stars": 5,
-        "jockey": "Paul O'Brien",
-        "trainer": "Harry Derham",
-        "value": false,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": null,
-        "stake": 0.09,
-        "profit": -0.09,
-        "bank_after": 18.18,
         "date": "2026-12-26"
       }
     ]
@@ -12154,12 +12154,12 @@
           "jockey": "G Sheehan",
           "trainer": "Jamie Snowden",
           "value": true,
-          "status": "pending",
-          "res": null,
+          "status": "lost",
+          "res": "LOSE",
           "pos": null,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.09,
+          "bank_after": 18.82
         },
         {
           "time": "15:42",
@@ -12216,15 +12216,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 3,
+      "pending": 2,
       "voids": 0,
-      "bets": 4,
+      "bets": 5,
       "wins": 3,
-      "staked": 0.37,
+      "staked": 0.46,
       "returned": 1.1,
-      "profit": 0.73,
+      "profit": 0.64,
       "bank_start": 18.18,
-      "bank_end": 18.91
+      "bank_end": 18.82
     }
   ],
   "equity": [
@@ -12966,7 +12966,7 @@
     },
     {
       "date": "2026-12-27",
-      "bank": 18.91
+      "bank": 18.82
     }
   ]
 }
