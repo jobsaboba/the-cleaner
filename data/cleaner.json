@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-27T14:17:02+00:00",
+  "generated": "2026-12-27T16:17:02+00:00",
   "latest": "2026-12-27",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-27",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-27",
-    "bets": 337,
+    "bets": 339,
     "wins": 115,
-    "losses": 222,
-    "strike": 34.1,
-    "staked": 31.58,
+    "losses": 224,
+    "strike": 33.9,
+    "staked": 31.76,
     "returned": 40.4,
-    "profit": 8.82,
-    "roi": 27.9,
+    "profit": 8.64,
+    "roi": 27.2,
     "bank_start": 10.0,
-    "bank_end": 18.82,
+    "bank_end": 18.64,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -27.8,
     "max_losing_run": 15,
-    "pending": 2,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 16.85,
-    "flat_profit": 6.95,
-    "flat_roi": 41.2,
+    "flat_staked": 16.95,
+    "flat_profit": 6.85,
+    "flat_roi": 40.4,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,61 @@
       },
       {
         "month": "2026-12",
-        "bets": 117,
+        "bets": 119,
         "wins": 25,
-        "staked": 11.76,
-        "profit": -3.36,
-        "roi": -28.6,
-        "strike": 21.4
+        "staked": 11.94,
+        "profit": -3.54,
+        "roi": -29.6,
+        "strike": 21.0
       }
     ],
     "recent": [
+      {
+        "time": "15:55",
+        "meeting": "Limerick",
+        "race": "D & J Glazing Flat Race",
+        "class": "",
+        "distance": "2m 2f",
+        "horse": "Gypsy Rover",
+        "odds": "11/8",
+        "dec": 2.375,
+        "score": 70.0,
+        "gap": 22.0,
+        "stars": 4,
+        "jockey": "Mr Elliot Ohgren",
+        "trainer": "W P Mullins",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": null,
+        "stake": 0.09,
+        "profit": -0.09,
+        "bank_after": 18.64,
+        "date": "2026-12-27"
+      },
+      {
+        "time": "15:42",
+        "meeting": "Leopardstown",
+        "race": "Paddy Power The Flat One Flat Race",
+        "class": "",
+        "distance": "2m 4f",
+        "horse": "Peckham Echo",
+        "odds": "7/4",
+        "dec": 2.75,
+        "score": 56.0,
+        "gap": 24.0,
+        "stars": 5,
+        "jockey": "Miss J Townend",
+        "trainer": "W P Mullins",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 5,
+        "stake": 0.09,
+        "profit": -0.09,
+        "bank_after": 18.73,
+        "date": "2026-12-27"
+      },
       {
         "time": "13:17",
         "meeting": "Wetherby",
@@ -379,52 +425,6 @@
         "stake": 0.09,
         "profit": -0.09,
         "bank_after": 18.07,
-        "date": "2026-12-26"
-      },
-      {
-        "time": "13:10",
-        "meeting": "Leopardstown",
-        "race": "Sandyford House/Paschal's Juvenile Hurdle (Grade 2)",
-        "class": "1",
-        "distance": "2m",
-        "horse": "Atomic City",
-        "odds": "7/2",
-        "dec": 4.5,
-        "score": 107.0,
-        "gap": 9.69,
-        "stars": 4,
-        "jockey": "Mark Walsh",
-        "trainer": "J P O'Brien",
-        "value": true,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 3,
-        "stake": 0.09,
-        "profit": -0.09,
-        "bank_after": 18.16,
-        "date": "2026-12-26"
-      },
-      {
-        "time": "12:58",
-        "meeting": "Limerick",
-        "race": "Signsplus Maiden Hurdle",
-        "class": "",
-        "distance": "2m",
-        "horse": "M'as Tu Vu Lord",
-        "odds": "4/5",
-        "dec": 1.8,
-        "score": 94.6,
-        "gap": 50.64,
-        "stars": 5,
-        "jockey": "Simon Torrens",
-        "trainer": "W P Mullins",
-        "value": false,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.09,
-        "profit": 0.07,
-        "bank_after": 18.25,
         "date": "2026-12-26"
       }
     ]
@@ -12176,12 +12176,12 @@
           "jockey": "Miss J Townend",
           "trainer": "W P Mullins",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.09,
+          "bank_after": 18.73
         },
         {
           "time": "15:55",
@@ -12198,12 +12198,12 @@
           "jockey": "Mr Elliot Ohgren",
           "trainer": "W P Mullins",
           "value": false,
-          "status": "pending",
-          "res": null,
+          "status": "lost",
+          "res": "LOSE",
           "pos": null,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.09,
+          "bank_after": 18.64
         }
       ],
       "scan": {
@@ -12215,16 +12215,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 2,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 5,
+      "bets": 7,
       "wins": 3,
-      "staked": 0.46,
+      "staked": 0.64,
       "returned": 1.1,
-      "profit": 0.64,
+      "profit": 0.46,
       "bank_start": 18.18,
-      "bank_end": 18.82
+      "bank_end": 18.64
     }
   ],
   "equity": [
@@ -12966,7 +12966,7 @@
     },
     {
       "date": "2026-12-27",
-      "bank": 18.82
+      "bank": 18.64
     }
   ]
 }
