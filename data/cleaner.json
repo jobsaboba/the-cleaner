@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-28T15:17:02+00:00",
+  "generated": "2026-12-28T15:47:03+00:00",
   "latest": "2026-12-28",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-28",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-28",
-    "bets": 346,
+    "bets": 347,
     "wins": 117,
-    "losses": 229,
-    "strike": 33.8,
-    "staked": 32.42,
+    "losses": 230,
+    "strike": 33.7,
+    "staked": 32.51,
     "returned": 41.37,
-    "profit": 8.95,
-    "roi": 27.6,
+    "profit": 8.86,
+    "roi": 27.3,
     "bank_start": 10.0,
-    "bank_end": 18.95,
+    "bank_end": 18.86,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -27.8,
     "max_losing_run": 15,
-    "pending": 1,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 17.3,
-    "flat_profit": 7.02,
-    "flat_roi": 40.6,
+    "flat_staked": 17.35,
+    "flat_profit": 6.97,
+    "flat_roi": 40.2,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 126,
+        "bets": 127,
         "wins": 27,
-        "staked": 12.6,
-        "profit": -3.23,
-        "roi": -25.6,
-        "strike": 21.4
+        "staked": 12.69,
+        "profit": -3.32,
+        "roi": -26.2,
+        "strike": 21.3
       }
     ],
     "recent": [
+      {
+        "time": "15:10",
+        "meeting": "Leopardstown",
+        "race": "Tattersalls Ireland MSL Mercedes-Benz Sales Bumper",
+        "class": "",
+        "distance": "2m 34y",
+        "horse": "Julius Caesar",
+        "odds": "3/1",
+        "dec": 4.0,
+        "score": 96.3,
+        "gap": 42.67,
+        "stars": 4,
+        "jockey": "Mr P W Mullins",
+        "trainer": "W P Mullins",
+        "value": false,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.09,
+        "profit": -0.09,
+        "bank_after": 18.86,
+        "date": "2026-12-28"
+      },
       {
         "time": "14:35",
         "meeting": "Leopardstown",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 18.91,
-        "date": "2026-12-27"
-      },
-      {
-        "time": "12:20",
-        "meeting": "Hereford",
-        "race": "BetTOM Horse Racing Today Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "2m 3f 147y",
-        "horse": "The Lightmaker",
-        "odds": "11/4",
-        "dec": 3.75,
-        "score": 97.5,
-        "gap": 12.53,
-        "stars": 5,
-        "jockey": "Brendan Powell",
-        "trainer": "Dan Horsford",
-        "value": true,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.09,
-        "profit": 0.25,
-        "bank_after": 19.01,
         "date": "2026-12-27"
       }
     ]
@@ -12398,12 +12398,12 @@
           "jockey": "Mr P W Mullins",
           "trainer": "W P Mullins",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.09,
+          "bank_after": 18.86
         }
       ],
       "scan": {
@@ -12415,16 +12415,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 1,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 7,
+      "bets": 8,
       "wins": 2,
-      "staked": 0.66,
+      "staked": 0.75,
       "returned": 0.97,
-      "profit": 0.31,
+      "profit": 0.22,
       "bank_start": 18.64,
-      "bank_end": 18.95
+      "bank_end": 18.86
     }
   ],
   "equity": [
@@ -13170,7 +13170,7 @@
     },
     {
       "date": "2026-12-28",
-      "bank": 18.95
+      "bank": 18.86
     }
   ]
 }
