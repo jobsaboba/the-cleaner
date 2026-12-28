@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-28T13:17:02+00:00",
+  "generated": "2026-12-28T14:17:02+00:00",
   "latest": "2026-12-28",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-28",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-28",
-    "bets": 344,
+    "bets": 345,
     "wins": 117,
-    "losses": 227,
-    "strike": 34.0,
-    "staked": 32.22,
+    "losses": 228,
+    "strike": 33.9,
+    "staked": 32.32,
     "returned": 41.37,
-    "profit": 9.15,
-    "roi": 28.4,
+    "profit": 9.05,
+    "roi": 28.0,
     "bank_start": 10.0,
-    "bank_end": 19.15,
+    "bank_end": 19.05,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -27.8,
     "max_losing_run": 15,
-    "pending": 3,
+    "pending": 2,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 17.2,
-    "flat_profit": 7.12,
-    "flat_roi": 41.4,
+    "flat_staked": 17.25,
+    "flat_profit": 7.07,
+    "flat_roi": 41.0,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 124,
+        "bets": 125,
         "wins": 27,
-        "staked": 12.4,
-        "profit": -3.03,
-        "roi": -24.4,
-        "strike": 21.8
+        "staked": 12.5,
+        "profit": -3.13,
+        "roi": -25.0,
+        "strike": 21.6
       }
     ],
     "recent": [
+      {
+        "time": "13:25",
+        "meeting": "Leopardstown",
+        "race": "Neville Hotels Christmas Hurdle (Grade 1)",
+        "class": "1",
+        "distance": "2m 7f 80y",
+        "horse": "Wodhooh",
+        "odds": "13/8",
+        "dec": 2.625,
+        "score": 194.2,
+        "gap": 1.79,
+        "stars": 5,
+        "jockey": "Jack Kennedy",
+        "trainer": "G Elliott",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": null,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.05,
+        "date": "2026-12-28"
+      },
       {
         "time": "12:50",
         "meeting": "Leopardstown",
@@ -402,29 +425,6 @@
         "stake": 0.09,
         "profit": 0.22,
         "bank_after": 18.76,
-        "date": "2026-12-27"
-      },
-      {
-        "time": "11:45",
-        "meeting": "Hereford",
-        "race": "BetTOM Christmas Racing Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "2m 53y",
-        "horse": "Ruling Planet",
-        "odds": "4/1",
-        "dec": 5.0,
-        "score": 103.0,
-        "gap": 9.53,
-        "stars": 5,
-        "jockey": "Mr Freddie Robson",
-        "trainer": "B Pauling",
-        "value": true,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.09,
-        "profit": 0.36,
-        "bank_after": 18.54,
         "date": "2026-12-27"
       }
     ]
@@ -12354,12 +12354,12 @@
           "jockey": "Jack Kennedy",
           "trainer": "G Elliott",
           "value": false,
-          "status": "pending",
-          "res": null,
+          "status": "lost",
+          "res": "LOSE",
           "pos": null,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.05
         },
         {
           "time": "14:35",
@@ -12416,15 +12416,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 3,
+      "pending": 2,
       "voids": 0,
-      "bets": 5,
+      "bets": 6,
       "wins": 2,
-      "staked": 0.46,
+      "staked": 0.56,
       "returned": 0.97,
-      "profit": 0.51,
+      "profit": 0.41,
       "bank_start": 18.64,
-      "bank_end": 19.15
+      "bank_end": 19.05
     }
   ],
   "equity": [
@@ -13170,7 +13170,7 @@
     },
     {
       "date": "2026-12-28",
-      "bank": 19.15
+      "bank": 19.05
     }
   ]
 }
