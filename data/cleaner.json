@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-29T13:47:02+00:00",
+  "generated": "2026-12-29T14:47:02+00:00",
   "latest": "2026-12-29",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-29",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-29",
-    "bets": 353,
-    "wins": 117,
+    "bets": 354,
+    "wins": 118,
     "losses": 236,
-    "strike": 33.1,
-    "staked": 33.05,
-    "returned": 41.37,
-    "profit": 8.32,
-    "roi": 25.2,
+    "strike": 33.3,
+    "staked": 33.14,
+    "returned": 41.78,
+    "profit": 8.64,
+    "roi": 26.1,
     "bank_start": 10.0,
-    "bank_end": 18.32,
+    "bank_end": 18.64,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -27.8,
     "max_losing_run": 15,
-    "pending": 3,
+    "pending": 2,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 17.65,
-    "flat_profit": 6.67,
-    "flat_roi": 37.8,
+    "flat_staked": 17.7,
+    "flat_profit": 6.85,
+    "flat_roi": 38.7,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 133,
-        "wins": 27,
-        "staked": 13.23,
-        "profit": -3.86,
-        "roi": -29.2,
-        "strike": 20.3
+        "bets": 134,
+        "wins": 28,
+        "staked": 13.32,
+        "profit": -3.54,
+        "roi": -26.6,
+        "strike": 20.9
       }
     ],
     "recent": [
+      {
+        "time": "14:10",
+        "meeting": "Leopardstown",
+        "race": "Donohue Marquees Irish EBF Kerrymount Mares Hurdle (Grade 3)",
+        "class": "1",
+        "distance": "2m 4f 103y",
+        "horse": "Majolique",
+        "odds": "7/2",
+        "dec": 4.5,
+        "score": 132.1,
+        "gap": 17.82,
+        "stars": 4,
+        "jockey": "Paul Townend",
+        "trainer": "W P Mullins",
+        "value": true,
+        "status": "won",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.09,
+        "profit": 0.32,
+        "bank_after": 18.64,
+        "date": "2026-12-29"
+      },
       {
         "time": "13:10",
         "meeting": "Kelso",
@@ -402,29 +425,6 @@
         "stake": 0.09,
         "profit": 0.72,
         "bank_after": 19.09,
-        "date": "2026-12-28"
-      },
-      {
-        "time": "12:20",
-        "meeting": "Leicester",
-        "race": "Pravha Czech Pilsner Maiden Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "2m 4f 110y",
-        "horse": "Hunting Call",
-        "odds": "7/2",
-        "dec": 4.5,
-        "score": 105.3,
-        "gap": 20.27,
-        "stars": 4,
-        "jockey": "Ben Jones",
-        "trainer": "B Pauling",
-        "value": true,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 5,
-        "stake": 0.09,
-        "profit": -0.09,
-        "bank_after": 18.37,
         "date": "2026-12-28"
       }
     ]
@@ -12576,12 +12576,12 @@
           "jockey": "Paul Townend",
           "trainer": "W P Mullins",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": 0.32,
+          "bank_after": 18.64
         },
         {
           "time": "15:03",
@@ -12638,15 +12638,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 3,
+      "pending": 2,
       "voids": 0,
-      "bets": 6,
-      "wins": 0,
-      "staked": 0.54,
-      "returned": 0.0,
-      "profit": -0.54,
+      "bets": 7,
+      "wins": 1,
+      "staked": 0.63,
+      "returned": 0.41,
+      "profit": -0.22,
       "bank_start": 18.86,
-      "bank_end": 18.32
+      "bank_end": 18.64
     }
   ],
   "equity": [
@@ -13396,7 +13396,7 @@
     },
     {
       "date": "2026-12-29",
-      "bank": 18.32
+      "bank": 18.64
     }
   ]
 }
