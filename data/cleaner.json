@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-29T13:17:02+00:00",
+  "generated": "2026-12-29T13:47:02+00:00",
   "latest": "2026-12-29",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-29",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-29",
-    "bets": 352,
+    "bets": 353,
     "wins": 117,
-    "losses": 235,
-    "strike": 33.2,
-    "staked": 32.96,
+    "losses": 236,
+    "strike": 33.1,
+    "staked": 33.05,
     "returned": 41.37,
-    "profit": 8.41,
-    "roi": 25.5,
+    "profit": 8.32,
+    "roi": 25.2,
     "bank_start": 10.0,
-    "bank_end": 18.41,
+    "bank_end": 18.32,
     "peak": 25.03,
     "low": 9.95,
     "max_drawdown_pct": -27.8,
     "max_losing_run": 15,
-    "pending": 4,
+    "pending": 3,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 17.6,
-    "flat_profit": 6.72,
-    "flat_roi": 38.2,
+    "flat_staked": 17.65,
+    "flat_profit": 6.67,
+    "flat_roi": 37.8,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 132,
+        "bets": 133,
         "wins": 27,
-        "staked": 13.14,
-        "profit": -3.77,
-        "roi": -28.7,
-        "strike": 20.5
+        "staked": 13.23,
+        "profit": -3.86,
+        "roi": -29.2,
+        "strike": 20.3
       }
     ],
     "recent": [
+      {
+        "time": "13:10",
+        "meeting": "Kelso",
+        "race": "Border Chainsaw & Stihl Maiden Hurdle (GBB Race) (Div 2)",
+        "class": "4",
+        "distance": "2m 51y",
+        "horse": "King Kubala",
+        "odds": "5/2",
+        "dec": 3.5,
+        "score": 58.8,
+        "gap": 13.38,
+        "stars": 4,
+        "jockey": "Ryan Mania",
+        "trainer": "A M Thomson",
+        "value": true,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.09,
+        "profit": -0.09,
+        "bank_after": 18.32,
+        "date": "2026-12-29"
+      },
       {
         "time": "12:37",
         "meeting": "Kelso",
@@ -402,29 +425,6 @@
         "stake": 0.09,
         "profit": -0.09,
         "bank_after": 18.37,
-        "date": "2026-12-28"
-      },
-      {
-        "time": "12:00",
-        "meeting": "Limerick",
-        "race": "Whitebox Property Group Maiden Hurdle",
-        "class": "",
-        "distance": "2m",
-        "horse": "Satono Chevalier",
-        "odds": "25/1",
-        "dec": 26.0,
-        "score": 99.0,
-        "gap": 13.57,
-        "stars": 2,
-        "jockey": "Kieren Buckley",
-        "trainer": "M K Flannery",
-        "value": true,
-        "status": "lost",
-        "res": "LOSE",
-        "pos": 14,
-        "stake": 0.09,
-        "profit": -0.09,
-        "bank_after": 18.46,
         "date": "2026-12-28"
       }
     ]
@@ -12554,12 +12554,12 @@
           "jockey": "Ryan Mania",
           "trainer": "A M Thomson",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.09,
+          "bank_after": 18.32
         },
         {
           "time": "14:10",
@@ -12638,15 +12638,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 4,
+      "pending": 3,
       "voids": 0,
-      "bets": 5,
+      "bets": 6,
       "wins": 0,
-      "staked": 0.45,
+      "staked": 0.54,
       "returned": 0.0,
-      "profit": -0.45,
+      "profit": -0.54,
       "bank_start": 18.86,
-      "bank_end": 18.41
+      "bank_end": 18.32
     }
   ],
   "equity": [
@@ -13396,7 +13396,7 @@
     },
     {
       "date": "2026-12-29",
-      "bank": 18.41
+      "bank": 18.32
     }
   ]
 }
