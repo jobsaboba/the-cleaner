@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-29T14:47:02+00:00",
+  "generated": "2026-12-29T15:47:01+00:00",
   "latest": "2026-12-29",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-29",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-29",
-    "bets": 354,
-    "wins": 118,
-    "losses": 236,
-    "strike": 33.3,
-    "staked": 33.14,
-    "returned": 41.78,
-    "profit": 8.64,
-    "roi": 26.1,
+    "bets": 386,
+    "wins": 126,
+    "losses": 260,
+    "strike": 32.6,
+    "staked": 37.72,
+    "returned": 46.44,
+    "profit": 8.72,
+    "roi": 23.1,
     "bank_start": 10.0,
-    "bank_end": 18.64,
-    "peak": 25.03,
+    "bank_end": 18.72,
+    "peak": 26.74,
     "low": 9.95,
-    "max_drawdown_pct": -27.8,
-    "max_losing_run": 15,
-    "pending": 2,
+    "max_drawdown_pct": -31.6,
+    "max_losing_run": 17,
+    "pending": 4,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 17.7,
-    "flat_profit": 6.85,
-    "flat_roi": 38.7,
+    "flat_staked": 19.3,
+    "flat_profit": 6.9,
+    "flat_roi": 35.8,
     "months": [
       {
         "month": "2026-01",
@@ -97,57 +97,57 @@
       },
       {
         "month": "2026-07",
-        "bets": 5,
-        "wins": 2,
-        "staked": 0.35,
-        "profit": 0.09,
-        "roi": 25.7,
-        "strike": 40.0
+        "bets": 6,
+        "wins": 3,
+        "staked": 0.42,
+        "profit": 0.37,
+        "roi": 88.1,
+        "strike": 50.0
       },
       {
         "month": "2026-08",
-        "bets": 12,
-        "wins": 5,
-        "staked": 0.84,
-        "profit": 0.02,
-        "roi": 2.4,
-        "strike": 41.7
+        "bets": 14,
+        "wins": 6,
+        "staked": 0.98,
+        "profit": 0.3,
+        "roi": 30.6,
+        "strike": 42.9
       },
       {
         "month": "2026-09",
-        "bets": 3,
-        "wins": 1,
-        "staked": 0.21,
-        "profit": 0.04,
-        "roi": 19.0,
-        "strike": 33.3
+        "bets": 9,
+        "wins": 4,
+        "staked": 0.63,
+        "profit": 0.36,
+        "roi": 57.1,
+        "strike": 44.4
       },
       {
         "month": "2026-10",
         "bets": 8,
         "wins": 4,
-        "staked": 0.63,
-        "profit": 2.5,
-        "roi": 396.8,
+        "staked": 0.7,
+        "profit": 2.53,
+        "roi": 361.4,
         "strike": 50.0
       },
       {
         "month": "2026-11",
-        "bets": 139,
-        "wins": 50,
-        "staked": 14.84,
-        "profit": 5.74,
-        "roi": 38.7,
-        "strike": 36.0
+        "bets": 152,
+        "wins": 52,
+        "staked": 17.37,
+        "profit": 5.68,
+        "roi": 32.7,
+        "strike": 34.2
       },
       {
         "month": "2026-12",
-        "bets": 134,
-        "wins": 28,
-        "staked": 13.32,
-        "profit": -3.54,
-        "roi": -26.6,
-        "strike": 20.9
+        "bets": 144,
+        "wins": 29,
+        "staked": 14.67,
+        "profit": -4.31,
+        "roi": -29.4,
+        "strike": 20.1
       }
     ],
     "recent": [
@@ -171,7 +171,7 @@
         "pos": 1,
         "stake": 0.09,
         "profit": 0.32,
-        "bank_after": 18.64,
+        "bank_after": 18.72,
         "date": "2026-12-29"
       },
       {
@@ -194,7 +194,7 @@
         "pos": 2,
         "stake": 0.09,
         "profit": -0.09,
-        "bank_after": 18.32,
+        "bank_after": 18.4,
         "date": "2026-12-29"
       },
       {
@@ -217,7 +217,7 @@
         "pos": 3,
         "stake": 0.09,
         "profit": -0.09,
-        "bank_after": 18.41,
+        "bank_after": 18.49,
         "date": "2026-12-29"
       },
       {
@@ -240,7 +240,7 @@
         "pos": null,
         "stake": 0.09,
         "profit": -0.09,
-        "bank_after": 18.5,
+        "bank_after": 18.58,
         "date": "2026-12-29"
       },
       {
@@ -263,7 +263,7 @@
         "pos": 8,
         "stake": 0.09,
         "profit": -0.09,
-        "bank_after": 18.59,
+        "bank_after": 18.67,
         "date": "2026-12-29"
       },
       {
@@ -286,7 +286,7 @@
         "pos": 9,
         "stake": 0.09,
         "profit": -0.09,
-        "bank_after": 18.68,
+        "bank_after": 18.76,
         "date": "2026-12-29"
       },
       {
@@ -309,7 +309,7 @@
         "pos": null,
         "stake": 0.09,
         "profit": -0.09,
-        "bank_after": 18.77,
+        "bank_after": 18.85,
         "date": "2026-12-29"
       },
       {
@@ -330,9 +330,32 @@
         "status": "lost",
         "res": "PLACE",
         "pos": 2,
-        "stake": 0.09,
-        "profit": -0.09,
-        "bank_after": 18.86,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 18.94,
+        "date": "2026-12-28"
+      },
+      {
+        "time": "14:50",
+        "meeting": "Southwell",
+        "race": "AWC Finals Day At Newcastle 26th March Nursery (GBBPlus Race)",
+        "class": "4",
+        "distance": "1m 13y",
+        "horse": "National Pride",
+        "odds": "7/2",
+        "dec": 4.5,
+        "score": 75.5,
+        "gap": 12.39,
+        "stars": 3,
+        "jockey": "Cieren Fallon",
+        "trainer": "W J Haggas",
+        "value": false,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.04,
         "date": "2026-12-28"
       },
       {
@@ -355,7 +378,7 @@
         "pos": 3,
         "stake": 0.1,
         "profit": -0.1,
-        "bank_after": 18.95,
+        "bank_after": 19.14,
         "date": "2026-12-28"
       },
       {
@@ -378,7 +401,7 @@
         "pos": null,
         "stake": 0.1,
         "profit": -0.1,
-        "bank_after": 19.05,
+        "bank_after": 19.24,
         "date": "2026-12-28"
       },
       {
@@ -401,30 +424,7 @@
         "pos": 1,
         "stake": 0.1,
         "profit": 0.06,
-        "bank_after": 19.15,
-        "date": "2026-12-28"
-      },
-      {
-        "time": "12:30",
-        "meeting": "Limerick",
-        "race": "CUBE Maiden Hurdle",
-        "class": "",
-        "distance": "2m 5f 146y",
-        "horse": "Excessivebehaviour",
-        "odds": "8/1",
-        "dec": 9.0,
-        "score": 92.4,
-        "gap": 39.43,
-        "stars": 5,
-        "jockey": "Mark Walsh",
-        "trainer": "M Brassil",
-        "value": true,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.09,
-        "profit": 0.72,
-        "bank_after": 19.09,
+        "bank_after": 19.34,
         "date": "2026-12-28"
       }
     ]
@@ -463,7 +463,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -531,7 +531,7 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 6
       },
       "settled": true,
       "pending": 0,
@@ -623,7 +623,7 @@
         "nonhcp": 2,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 6
       },
       "settled": true,
       "pending": 0,
@@ -692,7 +692,7 @@
         "nonhcp": 2,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -738,7 +738,7 @@
         "nonhcp": 2,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -784,7 +784,7 @@
         "nonhcp": 2,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -830,7 +830,7 @@
         "nonhcp": 2,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -853,7 +853,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -876,7 +876,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -945,7 +945,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -991,7 +991,7 @@
         "nonhcp": 3,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 8
       },
       "settled": true,
       "pending": 0,
@@ -1037,7 +1037,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 2
       },
       "settled": true,
       "pending": 0,
@@ -1105,7 +1105,7 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -1128,7 +1128,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -1174,7 +1174,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -1197,7 +1197,7 @@
         "nonhcp": 2,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -1243,7 +1243,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -1289,7 +1289,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 2
       },
       "settled": true,
       "pending": 0,
@@ -1357,7 +1357,7 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -1380,7 +1380,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 2
       },
       "settled": true,
       "pending": 0,
@@ -1426,7 +1426,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -1516,7 +1516,7 @@
         "nonhcp": 3,
         "clean": 3,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 8
       },
       "settled": true,
       "pending": 0,
@@ -1562,7 +1562,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -1585,7 +1585,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -1631,7 +1631,7 @@
         "nonhcp": 3,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 8
       },
       "settled": true,
       "pending": 0,
@@ -1677,7 +1677,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -1700,7 +1700,7 @@
         "nonhcp": 1,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -1746,7 +1746,7 @@
         "nonhcp": 2,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 12
       },
       "settled": true,
       "pending": 0,
@@ -1792,7 +1792,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 7
       },
       "settled": true,
       "pending": 0,
@@ -1860,7 +1860,7 @@
         "nonhcp": 4,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 11
       },
       "settled": true,
       "pending": 0,
@@ -1906,7 +1906,7 @@
         "nonhcp": 2,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 6
       },
       "settled": true,
       "pending": 0,
@@ -1929,7 +1929,7 @@
         "nonhcp": 1,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -1975,7 +1975,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -1998,7 +1998,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -2088,7 +2088,7 @@
         "nonhcp": 5,
         "clean": 3,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 9
       },
       "settled": true,
       "pending": 0,
@@ -2134,7 +2134,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 7
       },
       "settled": true,
       "pending": 0,
@@ -2157,7 +2157,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -2180,7 +2180,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -2203,7 +2203,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -2249,7 +2249,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -2295,7 +2295,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -2363,7 +2363,7 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 2
       },
       "settled": true,
       "pending": 0,
@@ -2386,7 +2386,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -2432,7 +2432,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -2455,7 +2455,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 6
       },
       "settled": true,
       "pending": 0,
@@ -2478,7 +2478,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 7
       },
       "settled": true,
       "pending": 0,
@@ -2524,7 +2524,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -2592,7 +2592,7 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -2615,7 +2615,7 @@
         "nonhcp": 1,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -2638,7 +2638,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -2661,7 +2661,7 @@
         "nonhcp": 1,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -2684,7 +2684,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 6
       },
       "settled": true,
       "pending": 0,
@@ -2707,7 +2707,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 2
       },
       "settled": true,
       "pending": 0,
@@ -2753,7 +2753,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 9
       },
       "settled": true,
       "pending": 0,
@@ -2776,7 +2776,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -2799,7 +2799,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -2822,7 +2822,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -2868,7 +2868,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -2936,7 +2936,7 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 7
       },
       "settled": true,
       "pending": 0,
@@ -3004,7 +3004,7 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 6
       },
       "settled": true,
       "pending": 0,
@@ -3027,7 +3027,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 2
       },
       "settled": true,
       "pending": 0,
@@ -3095,7 +3095,7 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -3118,7 +3118,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -3141,7 +3141,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 2
       },
       "settled": true,
       "pending": 0,
@@ -3164,7 +3164,7 @@
         "nonhcp": 1,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -3187,7 +3187,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -3255,7 +3255,7 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 7
       },
       "settled": true,
       "pending": 0,
@@ -3301,7 +3301,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -3347,7 +3347,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 2
       },
       "settled": true,
       "pending": 0,
@@ -3393,7 +3393,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -3416,7 +3416,7 @@
         "nonhcp": 1,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 7
       },
       "settled": true,
       "pending": 0,
@@ -3439,7 +3439,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -3462,7 +3462,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -3485,7 +3485,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -3508,7 +3508,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -3531,7 +3531,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 2
       },
       "settled": true,
       "pending": 0,
@@ -3554,7 +3554,7 @@
         "nonhcp": 1,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -3577,7 +3577,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -3668,7 +3668,7 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -3691,7 +3691,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -3706,26 +3706,49 @@
     },
     {
       "date": "2026-07-28",
-      "picks": [],
+      "picks": [
+        {
+          "time": "17:00",
+          "meeting": "Ffos Las",
+          "race": "Support Our Local On-Course Bookmakers Nursery",
+          "class": "6",
+          "distance": "7f 80y",
+          "horse": "Ariane Sky",
+          "odds": "4/1",
+          "dec": 5.0,
+          "score": 122.3,
+          "gap": 105.3,
+          "stars": 3,
+          "jockey": "Mason Paetel",
+          "trainer": "James Owen",
+          "value": false,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
+          "stake": 0.07,
+          "profit": 0.28,
+          "bank_after": 14.16
+        }
+      ],
       "scan": {
         "races": 3,
         "live8": 3,
         "rank1": 3,
-        "nonhcp": 0,
-        "clean": 0,
+        "nonhcp": 1,
+        "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 0,
-      "wins": 0,
-      "staked": 0.0,
-      "returned": 0.0,
-      "profit": null,
+      "bets": 1,
+      "wins": 1,
+      "staked": 0.07,
+      "returned": 0.35,
+      "profit": 0.28,
       "bank_start": 13.88,
-      "bank_end": 13.88
+      "bank_end": 14.16
     },
     {
       "date": "2026-07-31",
@@ -3737,7 +3760,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -3747,8 +3770,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.88,
-      "bank_end": 13.88
+      "bank_start": 14.16,
+      "bank_end": 14.16
     },
     {
       "date": "2026-08-01",
@@ -3760,7 +3783,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -3770,8 +3793,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.88,
-      "bank_end": 13.88
+      "bank_start": 14.16,
+      "bank_end": 14.16
     },
     {
       "date": "2026-08-04",
@@ -3796,7 +3819,7 @@
           "pos": 1,
           "stake": 0.07,
           "profit": 0.06,
-          "bank_after": 13.94
+          "bank_after": 14.22
         }
       ],
       "scan": {
@@ -3806,7 +3829,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -3816,8 +3839,8 @@
       "staked": 0.07,
       "returned": 0.13,
       "profit": 0.06,
-      "bank_start": 13.88,
-      "bank_end": 13.94
+      "bank_start": 14.16,
+      "bank_end": 14.22
     },
     {
       "date": "2026-08-07",
@@ -3829,7 +3852,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -3839,8 +3862,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.94,
-      "bank_end": 13.94
+      "bank_start": 14.22,
+      "bank_end": 14.22
     },
     {
       "date": "2026-08-08",
@@ -3865,7 +3888,7 @@
           "pos": 2,
           "stake": 0.07,
           "profit": -0.07,
-          "bank_after": 13.87
+          "bank_after": 14.15
         },
         {
           "time": "19:30",
@@ -3887,7 +3910,7 @@
           "pos": 2,
           "stake": 0.07,
           "profit": -0.07,
-          "bank_after": 13.8
+          "bank_after": 14.08
         }
       ],
       "scan": {
@@ -3897,7 +3920,7 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 7
       },
       "settled": true,
       "pending": 0,
@@ -3907,12 +3930,34 @@
       "staked": 0.14,
       "returned": 0.0,
       "profit": -0.14,
-      "bank_start": 13.94,
-      "bank_end": 13.8
+      "bank_start": 14.22,
+      "bank_end": 14.08
     },
     {
       "date": "2026-08-09",
       "picks": [
+        {
+          "time": "13:41",
+          "meeting": "Chepstow",
+          "race": "Coral Supports Chepstow Centenary Celebrations Nursery",
+          "class": "6",
+          "distance": "5f 16y",
+          "horse": "Dreams Galore",
+          "odds": "5/1",
+          "dec": 6.0,
+          "score": 49.0,
+          "gap": 16.0,
+          "stars": 4,
+          "jockey": "Finley Marsh",
+          "trainer": "Ollie Sangster",
+          "value": true,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
+          "stake": 0.07,
+          "profit": 0.35,
+          "bank_after": 14.43
+        },
         {
           "time": "14:16",
           "meeting": "Chepstow",
@@ -3933,28 +3978,28 @@
           "pos": 1,
           "stake": 0.07,
           "profit": 0.19,
-          "bank_after": 13.99
+          "bank_after": 14.62
         }
       ],
       "scan": {
         "races": 4,
         "live8": 4,
         "rank1": 4,
-        "nonhcp": 1,
-        "clean": 1,
+        "nonhcp": 2,
+        "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 1,
-      "wins": 1,
-      "staked": 0.07,
-      "returned": 0.26,
-      "profit": 0.19,
-      "bank_start": 13.8,
-      "bank_end": 13.99
+      "bets": 2,
+      "wins": 2,
+      "staked": 0.14,
+      "returned": 0.68,
+      "profit": 0.54,
+      "bank_start": 14.08,
+      "bank_end": 14.62
     },
     {
       "date": "2026-08-10",
@@ -3979,7 +4024,7 @@
           "pos": 1,
           "stake": 0.07,
           "profit": 0.06,
-          "bank_after": 14.05
+          "bank_after": 14.68
         },
         {
           "time": "13:15",
@@ -4001,7 +4046,7 @@
           "pos": 1,
           "stake": 0.07,
           "profit": 0.18,
-          "bank_after": 14.23
+          "bank_after": 14.86
         }
       ],
       "scan": {
@@ -4011,7 +4056,7 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 8
       },
       "settled": true,
       "pending": 0,
@@ -4021,8 +4066,8 @@
       "staked": 0.14,
       "returned": 0.38,
       "profit": 0.24,
-      "bank_start": 13.99,
-      "bank_end": 14.23
+      "bank_start": 14.62,
+      "bank_end": 14.86
     },
     {
       "date": "2026-08-11",
@@ -4047,7 +4092,7 @@
           "pos": 7,
           "stake": 0.07,
           "profit": -0.07,
-          "bank_after": 14.16
+          "bank_after": 14.79
         }
       ],
       "scan": {
@@ -4057,7 +4102,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -4067,8 +4112,8 @@
       "staked": 0.07,
       "returned": 0.0,
       "profit": -0.07,
-      "bank_start": 14.23,
-      "bank_end": 14.16
+      "bank_start": 14.86,
+      "bank_end": 14.79
     },
     {
       "date": "2026-08-12",
@@ -4080,7 +4125,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 2
       },
       "settled": true,
       "pending": 0,
@@ -4090,8 +4135,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 14.16,
-      "bank_end": 14.16
+      "bank_start": 14.79,
+      "bank_end": 14.79
     },
     {
       "date": "2026-08-15",
@@ -4103,7 +4148,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -4113,8 +4158,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 14.16,
-      "bank_end": 14.16
+      "bank_start": 14.79,
+      "bank_end": 14.79
     },
     {
       "date": "2026-08-18",
@@ -4139,7 +4184,7 @@
           "pos": 4,
           "stake": 0.07,
           "profit": -0.07,
-          "bank_after": 14.09
+          "bank_after": 14.72
         }
       ],
       "scan": {
@@ -4149,7 +4194,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -4159,8 +4204,8 @@
       "staked": 0.07,
       "returned": 0.0,
       "profit": -0.07,
-      "bank_start": 14.16,
-      "bank_end": 14.09
+      "bank_start": 14.79,
+      "bank_end": 14.72
     },
     {
       "date": "2026-08-21",
@@ -4185,7 +4230,7 @@
           "pos": 2,
           "stake": 0.07,
           "profit": -0.07,
-          "bank_after": 14.02
+          "bank_after": 14.65
         }
       ],
       "scan": {
@@ -4195,7 +4240,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 9
       },
       "settled": true,
       "pending": 0,
@@ -4205,8 +4250,8 @@
       "staked": 0.07,
       "returned": 0.0,
       "profit": -0.07,
-      "bank_start": 14.09,
-      "bank_end": 14.02
+      "bank_start": 14.72,
+      "bank_end": 14.65
     },
     {
       "date": "2026-08-24",
@@ -4231,7 +4276,7 @@
           "pos": 1,
           "stake": 0.07,
           "profit": 0.02,
-          "bank_after": 14.04
+          "bank_after": 14.67
         }
       ],
       "scan": {
@@ -4241,7 +4286,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -4251,8 +4296,8 @@
       "staked": 0.07,
       "returned": 0.09,
       "profit": 0.02,
-      "bank_start": 14.02,
-      "bank_end": 14.04
+      "bank_start": 14.65,
+      "bank_end": 14.67
     },
     {
       "date": "2026-08-25",
@@ -4277,7 +4322,7 @@
           "pos": 4,
           "stake": 0.07,
           "profit": -0.07,
-          "bank_after": 13.97
+          "bank_after": 14.6
         }
       ],
       "scan": {
@@ -4287,7 +4332,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -4297,8 +4342,8 @@
       "staked": 0.07,
       "returned": 0.0,
       "profit": -0.07,
-      "bank_start": 14.04,
-      "bank_end": 13.97
+      "bank_start": 14.67,
+      "bank_end": 14.6
     },
     {
       "date": "2026-08-27",
@@ -4310,7 +4355,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -4320,8 +4365,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.97,
-      "bank_end": 13.97
+      "bank_start": 14.6,
+      "bank_end": 14.6
     },
     {
       "date": "2026-08-28",
@@ -4346,7 +4391,7 @@
           "pos": 5,
           "stake": 0.07,
           "profit": -0.07,
-          "bank_after": 13.9
+          "bank_after": 14.53
         }
       ],
       "scan": {
@@ -4356,7 +4401,7 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -4366,31 +4411,54 @@
       "staked": 0.07,
       "returned": 0.0,
       "profit": -0.07,
-      "bank_start": 13.97,
-      "bank_end": 13.9
+      "bank_start": 14.6,
+      "bank_end": 14.53
     },
     {
       "date": "2026-08-29",
-      "picks": [],
+      "picks": [
+        {
+          "time": "17:15",
+          "meeting": "Chepstow",
+          "race": "attheraces.com/marketmovers Nursery",
+          "class": "6",
+          "distance": "7f 16y",
+          "horse": "Sovereign Beach",
+          "odds": "15/8",
+          "dec": 2.875,
+          "score": 33.0,
+          "gap": 11.0,
+          "stars": 3,
+          "jockey": "S Donohoe",
+          "trainer": "Ollie Sangster",
+          "value": false,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 8,
+          "stake": 0.07,
+          "profit": -0.07,
+          "bank_after": 14.46
+        }
+      ],
       "scan": {
         "races": 3,
         "live8": 3,
         "rank1": 3,
-        "nonhcp": 0,
-        "clean": 0,
+        "nonhcp": 1,
+        "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 0,
+      "bets": 1,
       "wins": 0,
-      "staked": 0.0,
+      "staked": 0.07,
       "returned": 0.0,
-      "profit": null,
-      "bank_start": 13.9,
-      "bank_end": 13.9
+      "profit": -0.07,
+      "bank_start": 14.53,
+      "bank_end": 14.46
     },
     {
       "date": "2026-08-31",
@@ -4402,7 +4470,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -4412,31 +4480,54 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.9,
-      "bank_end": 13.9
+      "bank_start": 14.46,
+      "bank_end": 14.46
     },
     {
       "date": "2026-09-02",
-      "picks": [],
+      "picks": [
+        {
+          "time": "17:20",
+          "meeting": "Hamilton",
+          "race": "Molton Brown Luxury Fragrance Hamilton Park 2-Y-O Series Final Nursery",
+          "class": "2",
+          "distance": "6f 6y",
+          "horse": "Battle Fever",
+          "odds": "1/1",
+          "dec": 2.0,
+          "score": 50.0,
+          "gap": 11.0,
+          "stars": 5,
+          "jockey": "K Stott",
+          "trainer": "K A Ryan",
+          "value": false,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 3,
+          "stake": 0.07,
+          "profit": -0.07,
+          "bank_after": 14.39
+        }
+      ],
       "scan": {
         "races": 6,
         "live8": 6,
         "rank1": 6,
-        "nonhcp": 0,
-        "clean": 0,
+        "nonhcp": 1,
+        "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 6
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 0,
+      "bets": 1,
       "wins": 0,
-      "staked": 0.0,
+      "staked": 0.07,
       "returned": 0.0,
-      "profit": null,
-      "bank_start": 13.9,
-      "bank_end": 13.9
+      "profit": -0.07,
+      "bank_start": 14.46,
+      "bank_end": 14.39
     },
     {
       "date": "2026-09-04",
@@ -4448,7 +4539,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -4458,8 +4549,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.9,
-      "bank_end": 13.9
+      "bank_start": 14.39,
+      "bank_end": 14.39
     },
     {
       "date": "2026-09-07",
@@ -4471,7 +4562,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -4481,8 +4572,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.9,
-      "bank_end": 13.9
+      "bank_start": 14.39,
+      "bank_end": 14.39
     },
     {
       "date": "2026-09-08",
@@ -4494,7 +4585,7 @@
         "nonhcp": 1,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 2
       },
       "settled": true,
       "pending": 0,
@@ -4504,8 +4595,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.9,
-      "bank_end": 13.9
+      "bank_start": 14.39,
+      "bank_end": 14.39
     },
     {
       "date": "2026-09-12",
@@ -4530,28 +4621,50 @@
           "pos": 1,
           "stake": 0.07,
           "profit": 0.18,
-          "bank_after": 14.08
+          "bank_after": 14.57
+        },
+        {
+          "time": "16:20",
+          "meeting": "Musselburgh",
+          "race": "Royal Regiment Of Scotland Trophy Nursery",
+          "class": "5",
+          "distance": "5f 1y",
+          "horse": "Royal Strike",
+          "odds": "11/4",
+          "dec": 3.75,
+          "score": 42.0,
+          "gap": 4.0,
+          "stars": 4,
+          "jockey": "Pierre-Louis Jamin",
+          "trainer": "K R Burke",
+          "value": true,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
+          "stake": 0.07,
+          "profit": 0.19,
+          "bank_after": 14.76
         }
       ],
       "scan": {
         "races": 6,
         "live8": 6,
         "rank1": 6,
-        "nonhcp": 1,
-        "clean": 1,
+        "nonhcp": 2,
+        "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 6
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 1,
-      "wins": 1,
-      "staked": 0.07,
-      "returned": 0.25,
-      "profit": 0.18,
-      "bank_start": 13.9,
-      "bank_end": 14.08
+      "bets": 2,
+      "wins": 2,
+      "staked": 0.14,
+      "returned": 0.51,
+      "profit": 0.37,
+      "bank_start": 14.39,
+      "bank_end": 14.76
     },
     {
       "date": "2026-09-16",
@@ -4563,7 +4676,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -4573,8 +4686,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 14.08,
-      "bank_end": 14.08
+      "bank_start": 14.76,
+      "bank_end": 14.76
     },
     {
       "date": "2026-09-17",
@@ -4586,7 +4699,7 @@
         "nonhcp": 1,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 7
       },
       "settled": true,
       "pending": 0,
@@ -4596,12 +4709,56 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 14.08,
-      "bank_end": 14.08
+      "bank_start": 14.76,
+      "bank_end": 14.76
     },
     {
       "date": "2026-09-18",
       "picks": [
+        {
+          "time": "12:20",
+          "meeting": "Ayr",
+          "race": "Ladbrokes 'Bet 5 Get 30 New Customer Offer' Fillies' Nursery",
+          "class": "4",
+          "distance": "7f 50y",
+          "horse": "Diplomata",
+          "odds": "5/2",
+          "dec": 3.5,
+          "score": 71.0,
+          "gap": 27.0,
+          "stars": 5,
+          "jockey": "Tom Marquand",
+          "trainer": "W J Haggas",
+          "value": false,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
+          "stake": 0.07,
+          "profit": 0.18,
+          "bank_after": 14.94
+        },
+        {
+          "time": "12:55",
+          "meeting": "Ayr",
+          "race": "Get Home Safe With Thistle Cabs EBF Nursery",
+          "class": "2",
+          "distance": "6f",
+          "horse": "Dontlookanyfurther",
+          "odds": "2/1",
+          "dec": 3.0,
+          "score": 78.0,
+          "gap": 29.0,
+          "stars": 5,
+          "jockey": "Jason Hart",
+          "trainer": "J & S Quinn",
+          "value": false,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 9,
+          "stake": 0.07,
+          "profit": -0.07,
+          "bank_after": 14.87
+        },
         {
           "time": "13:30",
           "meeting": "Ayr",
@@ -4622,7 +4779,7 @@
           "pos": 5,
           "stake": 0.07,
           "profit": -0.07,
-          "bank_after": 14.01
+          "bank_after": 14.8
         },
         {
           "time": "14:05",
@@ -4644,28 +4801,28 @@
           "pos": 2,
           "stake": 0.07,
           "profit": -0.07,
-          "bank_after": 13.94
+          "bank_after": 14.73
         }
       ],
       "scan": {
         "races": 8,
         "live8": 8,
         "rank1": 8,
-        "nonhcp": 2,
-        "clean": 2,
+        "nonhcp": 4,
+        "clean": 4,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 8
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 2,
-      "wins": 0,
-      "staked": 0.14,
-      "returned": 0.0,
-      "profit": -0.14,
-      "bank_start": 14.08,
-      "bank_end": 13.94
+      "bets": 4,
+      "wins": 1,
+      "staked": 0.28,
+      "returned": 0.25,
+      "profit": -0.03,
+      "bank_start": 14.76,
+      "bank_end": 14.73
     },
     {
       "date": "2026-09-19",
@@ -4677,7 +4834,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -4687,8 +4844,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.94,
-      "bank_end": 13.94
+      "bank_start": 14.73,
+      "bank_end": 14.73
     },
     {
       "date": "2026-09-20",
@@ -4700,7 +4857,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -4710,8 +4867,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.94,
-      "bank_end": 13.94
+      "bank_start": 14.73,
+      "bank_end": 14.73
     },
     {
       "date": "2026-09-21",
@@ -4723,7 +4880,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 6
       },
       "settled": true,
       "pending": 0,
@@ -4733,8 +4890,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.94,
-      "bank_end": 13.94
+      "bank_start": 14.73,
+      "bank_end": 14.73
     },
     {
       "date": "2026-09-23",
@@ -4746,7 +4903,7 @@
         "nonhcp": 1,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 6
       },
       "settled": true,
       "pending": 0,
@@ -4756,8 +4913,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.94,
-      "bank_end": 13.94
+      "bank_start": 14.73,
+      "bank_end": 14.73
     },
     {
       "date": "2026-09-24",
@@ -4769,7 +4926,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -4779,31 +4936,54 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.94,
-      "bank_end": 13.94
+      "bank_start": 14.73,
+      "bank_end": 14.73
     },
     {
       "date": "2026-09-27",
-      "picks": [],
+      "picks": [
+        {
+          "time": "12:49",
+          "meeting": "Ffos Las",
+          "race": "Bridge, The Home Of The Carvery Nursery",
+          "class": "5",
+          "distance": "5f",
+          "horse": "Rhodes Runner",
+          "odds": "9/4",
+          "dec": 3.25,
+          "score": 55.0,
+          "gap": 26.0,
+          "stars": 5,
+          "jockey": "Rhys Clutterbuck",
+          "trainer": "R M Beckett",
+          "value": false,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
+          "stake": 0.07,
+          "profit": 0.16,
+          "bank_after": 14.89
+        }
+      ],
       "scan": {
         "races": 4,
         "live8": 4,
         "rank1": 4,
-        "nonhcp": 0,
-        "clean": 0,
+        "nonhcp": 1,
+        "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 0,
-      "wins": 0,
-      "staked": 0.0,
-      "returned": 0.0,
-      "profit": null,
-      "bank_start": 13.94,
-      "bank_end": 13.94
+      "bets": 1,
+      "wins": 1,
+      "staked": 0.07,
+      "returned": 0.23,
+      "profit": 0.16,
+      "bank_start": 14.73,
+      "bank_end": 14.89
     },
     {
       "date": "2026-09-28",
@@ -4815,7 +4995,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -4825,8 +5005,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.94,
-      "bank_end": 13.94
+      "bank_start": 14.89,
+      "bank_end": 14.89
     },
     {
       "date": "2026-09-29",
@@ -4838,7 +5018,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -4848,31 +5028,54 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.94,
-      "bank_end": 13.94
+      "bank_start": 14.89,
+      "bank_end": 14.89
     },
     {
       "date": "2026-09-30",
-      "picks": [],
+      "picks": [
+        {
+          "time": "14:23",
+          "meeting": "Musselburgh",
+          "race": "Dropkicks Split The G Nursery",
+          "class": "5",
+          "distance": "7f 15y",
+          "horse": "Brandenburg",
+          "odds": "4/1",
+          "dec": 5.0,
+          "score": 44.0,
+          "gap": 11.0,
+          "stars": 5,
+          "jockey": "P Mulrennan",
+          "trainer": "Mrs A Duffield",
+          "value": true,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 4,
+          "stake": 0.07,
+          "profit": -0.07,
+          "bank_after": 14.82
+        }
+      ],
       "scan": {
         "races": 3,
         "live8": 3,
         "rank1": 3,
-        "nonhcp": 0,
-        "clean": 0,
+        "nonhcp": 1,
+        "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 0,
+      "bets": 1,
       "wins": 0,
-      "staked": 0.0,
+      "staked": 0.07,
       "returned": 0.0,
-      "profit": null,
-      "bank_start": 13.94,
-      "bank_end": 13.94
+      "profit": -0.07,
+      "bank_start": 14.89,
+      "bank_end": 14.82
     },
     {
       "date": "2026-10-04",
@@ -4884,7 +5087,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -4894,8 +5097,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.94,
-      "bank_end": 13.94
+      "bank_start": 14.82,
+      "bank_end": 14.82
     },
     {
       "date": "2026-10-08",
@@ -4907,7 +5110,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -4917,8 +5120,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.94,
-      "bank_end": 13.94
+      "bank_start": 14.82,
+      "bank_end": 14.82
     },
     {
       "date": "2026-10-09",
@@ -4930,7 +5133,7 @@
         "nonhcp": 3,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 7
       },
       "settled": true,
       "pending": 0,
@@ -4940,8 +5143,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 13.94,
-      "bank_end": 13.94
+      "bank_start": 14.82,
+      "bank_end": 14.82
     },
     {
       "date": "2026-10-10",
@@ -4966,7 +5169,7 @@
           "pos": 1,
           "stake": 0.07,
           "profit": 2.31,
-          "bank_after": 16.25
+          "bank_after": 17.13
         },
         {
           "time": "13:45",
@@ -4986,9 +5189,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.08,
-          "profit": -0.08,
-          "bank_after": 16.17
+          "stake": 0.09,
+          "profit": -0.09,
+          "bank_after": 17.04
         },
         {
           "time": "16:10",
@@ -5008,9 +5211,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.08,
-          "profit": 0.14,
-          "bank_after": 16.31
+          "stake": 0.09,
+          "profit": 0.16,
+          "bank_after": 17.2
         }
       ],
       "scan": {
@@ -5020,18 +5223,18 @@
         "nonhcp": 3,
         "clean": 3,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 7
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 3,
       "wins": 2,
-      "staked": 0.23,
-      "returned": 2.6,
-      "profit": 2.37,
-      "bank_start": 13.94,
-      "bank_end": 16.31
+      "staked": 0.25,
+      "returned": 2.63,
+      "profit": 2.38,
+      "bank_start": 14.82,
+      "bank_end": 17.2
     },
     {
       "date": "2026-10-11",
@@ -5043,7 +5246,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
@@ -5053,8 +5256,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 16.31,
-      "bank_end": 16.31
+      "bank_start": 17.2,
+      "bank_end": 17.2
     },
     {
       "date": "2026-10-12",
@@ -5077,9 +5280,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.08,
-          "profit": 0.13,
-          "bank_after": 16.44
+          "stake": 0.09,
+          "profit": 0.15,
+          "bank_after": 17.35
         }
       ],
       "scan": {
@@ -5089,18 +5292,18 @@
         "nonhcp": 1,
         "clean": 1,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 1,
       "wins": 1,
-      "staked": 0.08,
-      "returned": 0.21,
-      "profit": 0.13,
-      "bank_start": 16.31,
-      "bank_end": 16.44
+      "staked": 0.09,
+      "returned": 0.24,
+      "profit": 0.15,
+      "bank_start": 17.2,
+      "bank_end": 17.35
     },
     {
       "date": "2026-10-14",
@@ -5112,7 +5315,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 3
       },
       "settled": true,
       "pending": 0,
@@ -5122,8 +5325,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 16.44,
-      "bank_end": 16.44
+      "bank_start": 17.35,
+      "bank_end": 17.35
     },
     {
       "date": "2026-10-15",
@@ -5146,9 +5349,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.08,
-          "profit": 0.24,
-          "bank_after": 16.68
+          "stake": 0.09,
+          "profit": 0.27,
+          "bank_after": 17.62
         },
         {
           "time": "12:55",
@@ -5168,9 +5371,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.08,
-          "profit": -0.08,
-          "bank_after": 16.6
+          "stake": 0.09,
+          "profit": -0.09,
+          "bank_after": 17.53
         }
       ],
       "scan": {
@@ -5180,18 +5383,18 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 4
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 2,
       "wins": 1,
-      "staked": 0.16,
-      "returned": 0.32,
-      "profit": 0.16,
-      "bank_start": 16.44,
-      "bank_end": 16.6
+      "staked": 0.18,
+      "returned": 0.36,
+      "profit": 0.18,
+      "bank_start": 17.35,
+      "bank_end": 17.53
     },
     {
       "date": "2026-10-22",
@@ -5203,7 +5406,7 @@
         "nonhcp": 3,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -5213,8 +5416,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 16.6,
-      "bank_end": 16.6
+      "bank_start": 17.53,
+      "bank_end": 17.53
     },
     {
       "date": "2026-10-24",
@@ -5226,7 +5429,7 @@
         "nonhcp": 0,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 1
       },
       "settled": true,
       "pending": 0,
@@ -5236,8 +5439,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 16.6,
-      "bank_end": 16.6
+      "bank_start": 17.53,
+      "bank_end": 17.53
     },
     {
       "date": "2026-10-27",
@@ -5249,7 +5452,7 @@
         "nonhcp": 1,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 6
       },
       "settled": true,
       "pending": 0,
@@ -5259,8 +5462,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 16.6,
-      "bank_end": 16.6
+      "bank_start": 17.53,
+      "bank_end": 17.53
     },
     {
       "date": "2026-10-29",
@@ -5283,9 +5486,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.08,
-          "profit": -0.08,
-          "bank_after": 16.52
+          "stake": 0.09,
+          "profit": -0.09,
+          "bank_after": 17.44
         },
         {
           "time": "14:00",
@@ -5305,9 +5508,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.08,
-          "profit": -0.08,
-          "bank_after": 16.44
+          "stake": 0.09,
+          "profit": -0.09,
+          "bank_after": 17.35
         }
       ],
       "scan": {
@@ -5317,18 +5520,18 @@
         "nonhcp": 2,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 2
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 2,
       "wins": 0,
-      "staked": 0.16,
+      "staked": 0.18,
       "returned": 0.0,
-      "profit": -0.16,
-      "bank_start": 16.6,
-      "bank_end": 16.44
+      "profit": -0.18,
+      "bank_start": 17.53,
+      "bank_end": 17.35
     },
     {
       "date": "2026-10-31",
@@ -5340,7 +5543,7 @@
         "nonhcp": 1,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 5
       },
       "settled": true,
       "pending": 0,
@@ -5350,8 +5553,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 16.44,
-      "bank_end": 16.44
+      "bank_start": 17.35,
+      "bank_end": 17.35
     },
     {
       "date": "2026-11-04",
@@ -5374,9 +5577,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.08,
-          "profit": -0.08,
-          "bank_after": 16.36
+          "stake": 0.09,
+          "profit": -0.09,
+          "bank_after": 17.26
         },
         {
           "time": "12:51",
@@ -5396,9 +5599,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.08,
-          "profit": -0.08,
-          "bank_after": 16.28
+          "stake": 0.09,
+          "profit": -0.09,
+          "bank_after": 17.17
         },
         {
           "time": "13:25",
@@ -5418,9 +5621,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.08,
-          "profit": 0.2,
-          "bank_after": 16.48
+          "stake": 0.09,
+          "profit": 0.22,
+          "bank_after": 17.39
         },
         {
           "time": "13:58",
@@ -5440,9 +5643,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.08,
+          "stake": 0.09,
           "profit": 0.05,
-          "bank_after": 16.53
+          "bank_after": 17.44
         },
         {
           "time": "16:10",
@@ -5462,9 +5665,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.08,
-          "profit": 0.2,
-          "bank_after": 16.73
+          "stake": 0.09,
+          "profit": 0.22,
+          "bank_after": 17.66
         }
       ],
       "scan": {
@@ -5474,18 +5677,18 @@
         "nonhcp": 5,
         "clean": 5,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 14
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 5,
       "wins": 3,
-      "staked": 0.4,
-      "returned": 0.69,
-      "profit": 0.29,
-      "bank_start": 16.44,
-      "bank_end": 16.73
+      "staked": 0.45,
+      "returned": 0.76,
+      "profit": 0.31,
+      "bank_start": 17.35,
+      "bank_end": 17.66
     },
     {
       "date": "2026-11-06",
@@ -5508,9 +5711,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.08,
+          "stake": 0.09,
           "profit": 0.05,
-          "bank_after": 16.78
+          "bank_after": 17.71
         },
         {
           "time": "15:20",
@@ -5530,9 +5733,31 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.08,
-          "profit": 0.2,
-          "bank_after": 16.98
+          "stake": 0.09,
+          "profit": 0.22,
+          "bank_after": 17.93
+        },
+        {
+          "time": "16:00",
+          "meeting": "Newcastle",
+          "race": "AWC Finals Day At Newcastle 26th March Nursery",
+          "class": "6",
+          "distance": "7f 14y",
+          "horse": "Printing Money",
+          "odds": "3/1",
+          "dec": 4.0,
+          "score": 50.0,
+          "gap": 19.0,
+          "stars": 4,
+          "jockey": "L Morris",
+          "trainer": "Dylan Cunha",
+          "value": false,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 3,
+          "stake": 0.09,
+          "profit": -0.09,
+          "bank_after": 17.84
         },
         {
           "time": "17:00",
@@ -5552,9 +5777,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.08,
-          "profit": -0.08,
-          "bank_after": 16.9
+          "stake": 0.09,
+          "profit": -0.09,
+          "bank_after": 17.75
         },
         {
           "time": "17:45",
@@ -5574,9 +5799,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.08,
-          "profit": 0.18,
-          "bank_after": 17.08
+          "stake": 0.09,
+          "profit": 0.2,
+          "bank_after": 17.95
         },
         {
           "time": "18:45",
@@ -5598,7 +5823,7 @@
           "pos": 5,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 16.99
+          "bank_after": 17.86
         },
         {
           "time": "19:15",
@@ -5618,30 +5843,30 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.08,
-          "profit": 0.96,
-          "bank_after": 17.95
+          "stake": 0.09,
+          "profit": 1.08,
+          "bank_after": 18.94
         }
       ],
       "scan": {
         "races": 21,
         "live8": 21,
         "rank1": 21,
-        "nonhcp": 6,
-        "clean": 6,
+        "nonhcp": 7,
+        "clean": 7,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 21
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 6,
+      "bets": 7,
       "wins": 4,
-      "staked": 0.49,
-      "returned": 1.71,
-      "profit": 1.22,
-      "bank_start": 16.73,
-      "bank_end": 17.95
+      "staked": 0.63,
+      "returned": 1.91,
+      "profit": 1.28,
+      "bank_start": 17.66,
+      "bank_end": 18.94
     },
     {
       "date": "2026-11-07",
@@ -5666,7 +5891,29 @@
           "pos": 1,
           "stake": 0.09,
           "profit": 0.14,
-          "bank_after": 18.09
+          "bank_after": 19.08
+        },
+        {
+          "time": "13:35",
+          "meeting": "Doncaster",
+          "race": "Virgin Bet Supports Safer Gambling Nursery",
+          "class": "4",
+          "distance": "6f 2y",
+          "horse": "My Boo Boo",
+          "odds": "13/8",
+          "dec": 2.625,
+          "score": 78.0,
+          "gap": 21.0,
+          "stars": 4,
+          "jockey": "Oisin Murphy",
+          "trainer": "Brian Toomey",
+          "value": false,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
+          "stake": 0.1,
+          "profit": 0.16,
+          "bank_after": 19.24
         },
         {
           "time": "13:50",
@@ -5686,9 +5933,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.09,
-          "profit": 0.18,
-          "bank_after": 18.27
+          "stake": 0.1,
+          "profit": 0.2,
+          "bank_after": 19.44
         },
         {
           "time": "14:10",
@@ -5708,9 +5955,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 15,
-          "stake": 0.09,
-          "profit": -0.09,
-          "bank_after": 18.18
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 19.34
         },
         {
           "time": "14:45",
@@ -5730,9 +5977,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.09,
-          "profit": -0.09,
-          "bank_after": 18.09
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 19.24
         },
         {
           "time": "15:40",
@@ -5752,9 +5999,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.09,
-          "profit": 0.08,
-          "bank_after": 18.17
+          "stake": 0.1,
+          "profit": 0.09,
+          "bank_after": 19.33
         },
         {
           "time": "15:50",
@@ -5774,30 +6021,30 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 8,
-          "stake": 0.09,
-          "profit": -0.09,
-          "bank_after": 18.08
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 19.23
         }
       ],
       "scan": {
         "races": 31,
         "live8": 31,
         "rank1": 31,
-        "nonhcp": 9,
-        "clean": 6,
+        "nonhcp": 10,
+        "clean": 7,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 31
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 6,
-      "wins": 3,
-      "staked": 0.54,
-      "returned": 0.67,
-      "profit": 0.13,
-      "bank_start": 17.95,
-      "bank_end": 18.08
+      "bets": 7,
+      "wins": 4,
+      "staked": 0.69,
+      "returned": 0.98,
+      "profit": 0.29,
+      "bank_start": 18.94,
+      "bank_end": 19.23
     },
     {
       "date": "2026-11-08",
@@ -5820,9 +6067,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.09,
-          "profit": 0.02,
-          "bank_after": 18.1
+          "stake": 0.1,
+          "profit": 0.03,
+          "bank_after": 19.26
         },
         {
           "time": "13:20",
@@ -5842,9 +6089,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 5,
-          "stake": 0.09,
-          "profit": -0.09,
-          "bank_after": 18.01
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 19.16
         },
         {
           "time": "13:30",
@@ -5864,9 +6111,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.09,
+          "stake": 0.1,
           "profit": 0.04,
-          "bank_after": 18.05
+          "bank_after": 19.2
         },
         {
           "time": "15:02",
@@ -5886,9 +6133,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.09,
-          "profit": 0.09,
-          "bank_after": 18.14
+          "stake": 0.1,
+          "profit": 0.1,
+          "bank_after": 19.3
         },
         {
           "time": "15:13",
@@ -5908,9 +6155,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.09,
+          "stake": 0.1,
           "profit": 0.06,
-          "bank_after": 18.2
+          "bank_after": 19.36
         },
         {
           "time": "15:48",
@@ -5930,9 +6177,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.09,
-          "profit": 0.11,
-          "bank_after": 18.31
+          "stake": 0.1,
+          "profit": 0.12,
+          "bank_after": 19.48
         }
       ],
       "scan": {
@@ -5942,18 +6189,18 @@
         "nonhcp": 7,
         "clean": 6,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 13
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 6,
       "wins": 5,
-      "staked": 0.54,
-      "returned": 0.77,
-      "profit": 0.23,
-      "bank_start": 18.08,
-      "bank_end": 18.31
+      "staked": 0.6,
+      "returned": 0.85,
+      "profit": 0.25,
+      "bank_start": 19.23,
+      "bank_end": 19.48
     },
     {
       "date": "2026-11-09",
@@ -5976,9 +6223,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.09,
-          "profit": -0.09,
-          "bank_after": 18.22
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 19.38
         },
         {
           "time": "13:00",
@@ -5998,9 +6245,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.09,
-          "profit": 0.2,
-          "bank_after": 18.42
+          "stake": 0.1,
+          "profit": 0.23,
+          "bank_after": 19.61
         },
         {
           "time": "13:10",
@@ -6020,9 +6267,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.09,
+          "stake": 0.1,
           "profit": 0.05,
-          "bank_after": 18.47
+          "bank_after": 19.66
         },
         {
           "time": "13:30",
@@ -6042,9 +6289,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.09,
-          "profit": 0.12,
-          "bank_after": 18.59
+          "stake": 0.1,
+          "profit": 0.14,
+          "bank_after": 19.8
         },
         {
           "time": "14:03",
@@ -6064,9 +6311,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.09,
-          "profit": 0.45,
-          "bank_after": 19.04
+          "stake": 0.1,
+          "profit": 0.5,
+          "bank_after": 20.3
         },
         {
           "time": "15:13",
@@ -6088,7 +6335,7 @@
           "pos": 1,
           "stake": 0.1,
           "profit": 1.4,
-          "bank_after": 20.44
+          "bank_after": 21.7
         },
         {
           "time": "15:35",
@@ -6108,9 +6355,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.1,
-          "profit": 0.08,
-          "bank_after": 20.52
+          "stake": 0.11,
+          "profit": 0.09,
+          "bank_after": 21.79
         }
       ],
       "scan": {
@@ -6120,18 +6367,18 @@
         "nonhcp": 7,
         "clean": 7,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 13
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 7,
       "wins": 6,
-      "staked": 0.65,
-      "returned": 2.86,
-      "profit": 2.21,
-      "bank_start": 18.31,
-      "bank_end": 20.52
+      "staked": 0.71,
+      "returned": 3.02,
+      "profit": 2.31,
+      "bank_start": 19.48,
+      "bank_end": 21.79
     },
     {
       "date": "2026-11-10",
@@ -6154,9 +6401,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.1,
-          "profit": 4.0,
-          "bank_after": 24.52
+          "stake": 0.11,
+          "profit": 4.4,
+          "bank_after": 26.19
         },
         {
           "time": "13:00",
@@ -6176,9 +6423,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 24.4
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 26.06
         },
         {
           "time": "14:00",
@@ -6198,9 +6445,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.12,
-          "profit": 0.27,
-          "bank_after": 24.67
+          "stake": 0.13,
+          "profit": 0.29,
+          "bank_after": 26.35
         },
         {
           "time": "15:00",
@@ -6220,9 +6467,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 8,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 24.55
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 26.22
         }
       ],
       "scan": {
@@ -6232,18 +6479,18 @@
         "nonhcp": 4,
         "clean": 4,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 7
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 4,
       "wins": 2,
-      "staked": 0.46,
-      "returned": 4.49,
-      "profit": 4.03,
-      "bank_start": 20.52,
-      "bank_end": 24.55
+      "staked": 0.5,
+      "returned": 4.93,
+      "profit": 4.43,
+      "bank_start": 21.79,
+      "bank_end": 26.22
     },
     {
       "date": "2026-11-11",
@@ -6266,9 +6513,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.12,
-          "profit": 0.48,
-          "bank_after": 25.03
+          "stake": 0.13,
+          "profit": 0.52,
+          "bank_after": 26.74
         },
         {
           "time": "16:02",
@@ -6290,7 +6537,7 @@
           "pos": 2,
           "stake": 0.13,
           "profit": -0.13,
-          "bank_after": 24.9
+          "bank_after": 26.61
         },
         {
           "time": "16:32",
@@ -6310,9 +6557,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 24.78
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 26.48
         }
       ],
       "scan": {
@@ -6322,18 +6569,18 @@
         "nonhcp": 5,
         "clean": 3,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 11
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 3,
       "wins": 1,
-      "staked": 0.37,
-      "returned": 0.6,
-      "profit": 0.23,
-      "bank_start": 24.55,
-      "bank_end": 24.78
+      "staked": 0.39,
+      "returned": 0.65,
+      "profit": 0.26,
+      "bank_start": 26.22,
+      "bank_end": 26.48
     },
     {
       "date": "2026-11-12",
@@ -6356,9 +6603,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 24.66
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 26.35
         },
         {
           "time": "12:06",
@@ -6378,9 +6625,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 24.54
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 26.22
         },
         {
           "time": "12:41",
@@ -6400,9 +6647,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 24.42
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 26.09
         },
         {
           "time": "14:03",
@@ -6422,9 +6669,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.12,
-          "profit": 0.18,
-          "bank_after": 24.6
+          "stake": 0.13,
+          "profit": 0.2,
+          "bank_after": 26.29
         }
       ],
       "scan": {
@@ -6434,18 +6681,18 @@
         "nonhcp": 5,
         "clean": 4,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 12
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 4,
       "wins": 1,
-      "staked": 0.48,
-      "returned": 0.3,
-      "profit": -0.18,
-      "bank_start": 24.78,
-      "bank_end": 24.6
+      "staked": 0.52,
+      "returned": 0.33,
+      "profit": -0.19,
+      "bank_start": 26.48,
+      "bank_end": 26.29
     },
     {
       "date": "2026-11-13",
@@ -6468,9 +6715,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 7,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 24.48
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 26.16
         },
         {
           "time": "19:30",
@@ -6490,9 +6737,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 7,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 24.36
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 26.03
         }
       ],
       "scan": {
@@ -6502,18 +6749,18 @@
         "nonhcp": 3,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 12
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 2,
       "wins": 0,
-      "staked": 0.24,
+      "staked": 0.26,
       "returned": 0.0,
-      "profit": -0.24,
-      "bank_start": 24.6,
-      "bank_end": 24.36
+      "profit": -0.26,
+      "bank_start": 26.29,
+      "bank_end": 26.03
     },
     {
       "date": "2026-11-14",
@@ -6536,9 +6783,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 24.24
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 25.9
         },
         {
           "time": "15:35",
@@ -6558,9 +6805,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 5,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 24.12
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 25.77
         },
         {
           "time": "15:45",
@@ -6580,9 +6827,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 6,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 24.0
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 25.64
         },
         {
           "time": "15:53",
@@ -6602,9 +6849,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 7,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 23.88
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 25.51
         },
         {
           "time": "16:00",
@@ -6624,9 +6871,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 23.76
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 25.38
         }
       ],
       "scan": {
@@ -6636,18 +6883,18 @@
         "nonhcp": 6,
         "clean": 5,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 15
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 5,
       "wins": 0,
-      "staked": 0.6,
+      "staked": 0.65,
       "returned": 0.0,
-      "profit": -0.6,
-      "bank_start": 24.36,
-      "bank_end": 23.76
+      "profit": -0.65,
+      "bank_start": 26.03,
+      "bank_end": 25.38
     },
     {
       "date": "2026-11-15",
@@ -6670,9 +6917,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 12,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 23.64
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 25.25
         },
         {
           "time": "12:10",
@@ -6692,9 +6939,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 23.52
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 25.12
         },
         {
           "time": "12:50",
@@ -6714,9 +6961,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 5,
-          "stake": 0.12,
-          "profit": -0.12,
-          "bank_after": 23.4
+          "stake": 0.13,
+          "profit": -0.13,
+          "bank_after": 24.99
         },
         {
           "time": "14:20",
@@ -6738,7 +6985,7 @@
           "pos": 2,
           "stake": 0.12,
           "profit": -0.12,
-          "bank_after": 23.28
+          "bank_after": 24.87
         },
         {
           "time": "14:25",
@@ -6760,7 +7007,7 @@
           "pos": 5,
           "stake": 0.12,
           "profit": -0.12,
-          "bank_after": 23.16
+          "bank_after": 24.75
         },
         {
           "time": "15:35",
@@ -6782,7 +7029,7 @@
           "pos": 6,
           "stake": 0.12,
           "profit": -0.12,
-          "bank_after": 23.04
+          "bank_after": 24.63
         },
         {
           "time": "15:45",
@@ -6804,7 +7051,7 @@
           "pos": 2,
           "stake": 0.12,
           "profit": -0.12,
-          "bank_after": 22.92
+          "bank_after": 24.51
         }
       ],
       "scan": {
@@ -6814,18 +7061,18 @@
         "nonhcp": 8,
         "clean": 7,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 16
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 7,
       "wins": 0,
-      "staked": 0.84,
+      "staked": 0.87,
       "returned": 0.0,
-      "profit": -0.84,
-      "bank_start": 23.76,
-      "bank_end": 22.92
+      "profit": -0.87,
+      "bank_start": 25.38,
+      "bank_end": 24.51
     },
     {
       "date": "2026-11-16",
@@ -6837,7 +7084,7 @@
         "nonhcp": 3,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 11
       },
       "settled": true,
       "pending": 0,
@@ -6847,8 +7094,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 22.92,
-      "bank_end": 22.92
+      "bank_start": 24.51,
+      "bank_end": 24.51
     },
     {
       "date": "2026-11-17",
@@ -6871,9 +7118,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 6,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.81
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.39
         },
         {
           "time": "12:10",
@@ -6893,9 +7140,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.19,
-          "bank_after": 23.0
+          "stake": 0.12,
+          "profit": 0.21,
+          "bank_after": 24.6
         },
         {
           "time": "12:40",
@@ -6917,7 +7164,7 @@
           "pos": 3,
           "stake": 0.12,
           "profit": -0.12,
-          "bank_after": 22.88
+          "bank_after": 24.48
         },
         {
           "time": "15:50",
@@ -6937,9 +7184,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.77
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.36
         }
       ],
       "scan": {
@@ -6949,18 +7196,18 @@
         "nonhcp": 6,
         "clean": 4,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 16
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 4,
       "wins": 1,
-      "staked": 0.45,
-      "returned": 0.3,
+      "staked": 0.48,
+      "returned": 0.33,
       "profit": -0.15,
-      "bank_start": 22.92,
-      "bank_end": 22.77
+      "bank_start": 24.51,
+      "bank_end": 24.36
     },
     {
       "date": "2026-11-18",
@@ -6983,9 +7230,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.15,
-          "bank_after": 22.92
+          "stake": 0.12,
+          "profit": 0.16,
+          "bank_after": 24.52
         },
         {
           "time": "14:00",
@@ -7005,9 +7252,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.81
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.4
         },
         {
           "time": "14:48",
@@ -7027,9 +7274,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.11,
-          "bank_after": 22.92
+          "stake": 0.12,
+          "profit": 0.12,
+          "bank_after": 24.52
         },
         {
           "time": "16:00",
@@ -7049,9 +7296,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.81
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.4
         },
         {
           "time": "17:07",
@@ -7071,9 +7318,31 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 7,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.7
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.28
+        },
+        {
+          "time": "18:00",
+          "meeting": "Kempton",
+          "race": "Unibet's New VAR Goal Guarantee Nursery",
+          "class": "5",
+          "distance": "1m",
+          "horse": "Divine Rhythm",
+          "odds": "7/2",
+          "dec": 4.5,
+          "score": 83.3,
+          "gap": 29.29,
+          "stars": 5,
+          "jockey": "Ross Coakley",
+          "trainer": "W J Haggas",
+          "value": false,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
+          "stake": 0.12,
+          "profit": 0.42,
+          "bank_after": 24.7
         },
         {
           "time": "18:30",
@@ -7093,34 +7362,56 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 13,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.59
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.58
         }
       ],
       "scan": {
         "races": 25,
         "live8": 24,
         "rank1": 23,
-        "nonhcp": 9,
-        "clean": 6,
+        "nonhcp": 10,
+        "clean": 7,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 23
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 6,
-      "wins": 2,
-      "staked": 0.66,
-      "returned": 0.48,
-      "profit": -0.18,
-      "bank_start": 22.77,
-      "bank_end": 22.59
+      "bets": 7,
+      "wins": 3,
+      "staked": 0.84,
+      "returned": 1.06,
+      "profit": 0.22,
+      "bank_start": 24.36,
+      "bank_end": 24.58
     },
     {
       "date": "2026-11-19",
       "picks": [
+        {
+          "time": "11:48",
+          "meeting": "Lingfield",
+          "race": "AWC Finals Day At Newcastle 26th March Nursery",
+          "class": "4",
+          "distance": "7f 1y",
+          "horse": "Show Me Glory",
+          "odds": "11/4",
+          "dec": 3.75,
+          "score": 82.0,
+          "gap": 34.22,
+          "stars": 3,
+          "jockey": "Callum Hutchinson",
+          "trainer": "A M Balding",
+          "value": false,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 8,
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.46
+        },
         {
           "time": "11:57",
           "meeting": "Warwick",
@@ -7139,9 +7430,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 6,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.48
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.34
         },
         {
           "time": "12:08",
@@ -7161,9 +7452,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.08,
-          "bank_after": 22.56
+          "stake": 0.12,
+          "profit": 0.09,
+          "bank_after": 24.43
         },
         {
           "time": "12:18",
@@ -7183,9 +7474,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 5,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.45
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.31
         },
         {
           "time": "12:27",
@@ -7205,9 +7496,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.34
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.19
         },
         {
           "time": "12:53",
@@ -7227,9 +7518,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.19,
-          "bank_after": 22.53
+          "stake": 0.12,
+          "profit": 0.21,
+          "bank_after": 24.4
         },
         {
           "time": "13:50",
@@ -7249,9 +7540,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 7,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.42
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.28
         },
         {
           "time": "14:03",
@@ -7271,9 +7562,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.31
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.16
         },
         {
           "time": "14:38",
@@ -7293,9 +7584,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 6,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.2
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.04
         },
         {
           "time": "15:17",
@@ -7315,9 +7606,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.09
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.92
         },
         {
           "time": "15:30",
@@ -7337,30 +7628,52 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.1,
-          "bank_after": 22.19
+          "stake": 0.12,
+          "profit": 0.11,
+          "bank_after": 24.03
+        },
+        {
+          "time": "16:40",
+          "meeting": "Newcastle",
+          "race": "AW Trials Day - Lingfield 2nd Jan 2027 Nursery",
+          "class": "6",
+          "distance": "6f",
+          "horse": "Yorkshire Dream",
+          "odds": "8/1",
+          "dec": 9.0,
+          "score": 49.0,
+          "gap": 11.0,
+          "stars": 3,
+          "jockey": "A Mullen",
+          "trainer": "B Haslam",
+          "value": true,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 11,
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.91
         }
       ],
       "scan": {
         "races": 28,
         "live8": 27,
         "rank1": 26,
-        "nonhcp": 14,
-        "clean": 11,
+        "nonhcp": 16,
+        "clean": 13,
         "no_price": 1,
-        "missing_flag": 0
+        "missing_flag": 26
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 10,
+      "bets": 12,
       "wins": 3,
-      "staked": 1.1,
-      "returned": 0.7,
-      "profit": -0.4,
-      "bank_start": 22.59,
-      "bank_end": 22.19
+      "staked": 1.44,
+      "returned": 0.77,
+      "profit": -0.67,
+      "bank_start": 24.58,
+      "bank_end": 23.91
     },
     {
       "date": "2026-11-20",
@@ -7383,9 +7696,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.08
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.79
         },
         {
           "time": "12:00",
@@ -7405,9 +7718,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 21.97
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.67
         },
         {
           "time": "15:17",
@@ -7427,9 +7740,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.33,
-          "bank_after": 22.3
+          "stake": 0.12,
+          "profit": 0.36,
+          "bank_after": 24.03
         },
         {
           "time": "17:30",
@@ -7449,9 +7762,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.39,
-          "bank_after": 22.69
+          "stake": 0.12,
+          "profit": 0.42,
+          "bank_after": 24.45
         },
         {
           "time": "18:00",
@@ -7471,9 +7784,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.58
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.33
         },
         {
           "time": "18:15",
@@ -7493,9 +7806,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 10,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.47
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.21
         },
         {
           "time": "18:45",
@@ -7515,9 +7828,31 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 8,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.36
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.09
+        },
+        {
+          "time": "19:00",
+          "meeting": "Wolverhampton",
+          "race": "AWC Trials Day - Lingfield 2nd January 2027 Nursery",
+          "class": "6",
+          "distance": "7f 36y",
+          "horse": "Perfect Hope",
+          "odds": "10/3",
+          "dec": 4.3333,
+          "score": 89.3,
+          "gap": 42.99,
+          "stars": 4,
+          "jockey": "S M Levey",
+          "trainer": "T Ward",
+          "value": false,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 3,
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.97
         },
         {
           "time": "19:15",
@@ -7537,30 +7872,30 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.25
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.85
         }
       ],
       "scan": {
         "races": 30,
         "live8": 28,
         "rank1": 27,
-        "nonhcp": 10,
-        "clean": 8,
+        "nonhcp": 11,
+        "clean": 9,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 27
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 8,
+      "bets": 9,
       "wins": 2,
-      "staked": 0.88,
-      "returned": 0.94,
-      "profit": 0.06,
-      "bank_start": 22.19,
-      "bank_end": 22.25
+      "staked": 1.08,
+      "returned": 1.02,
+      "profit": -0.06,
+      "bank_start": 23.91,
+      "bank_end": 23.85
     },
     {
       "date": "2026-11-21",
@@ -7583,9 +7918,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 7,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.14
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.73
         },
         {
           "time": "12:13",
@@ -7605,9 +7940,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.22,
-          "bank_after": 22.36
+          "stake": 0.12,
+          "profit": 0.24,
+          "bank_after": 23.97
         },
         {
           "time": "12:28",
@@ -7627,9 +7962,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.25
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.85
         },
         {
           "time": "14:45",
@@ -7649,9 +7984,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.14
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.73
         },
         {
           "time": "15:10",
@@ -7671,9 +8006,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 7,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.03
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.61
         },
         {
           "time": "15:53",
@@ -7693,30 +8028,52 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 8,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 21.92
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.49
+        },
+        {
+          "time": "16:30",
+          "meeting": "Newcastle",
+          "race": "AWC Finals Day At Newcastle 26th March Nursery",
+          "class": "6",
+          "distance": "1m 5y",
+          "horse": "Sankhum Galaxy",
+          "odds": "8/1",
+          "dec": 9.0,
+          "score": 65.5,
+          "gap": 1.45,
+          "stars": 3,
+          "jockey": "A Mullen",
+          "trainer": "B Haslam",
+          "value": true,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 7,
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.37
         }
       ],
       "scan": {
         "races": 33,
         "live8": 32,
         "rank1": 31,
-        "nonhcp": 10,
-        "clean": 6,
+        "nonhcp": 11,
+        "clean": 7,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 31
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 6,
+      "bets": 7,
       "wins": 1,
-      "staked": 0.66,
-      "returned": 0.33,
-      "profit": -0.33,
-      "bank_start": 22.25,
-      "bank_end": 21.92
+      "staked": 0.84,
+      "returned": 0.36,
+      "profit": -0.48,
+      "bank_start": 23.85,
+      "bank_end": 23.37
     },
     {
       "date": "2026-11-22",
@@ -7739,9 +8096,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 21.81
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.25
         },
         {
           "time": "12:19",
@@ -7761,9 +8118,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 21.7
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.13
         },
         {
           "time": "12:30",
@@ -7783,9 +8140,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 6,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 21.59
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.01
         },
         {
           "time": "12:49",
@@ -7805,9 +8162,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 21.48
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 22.89
         },
         {
           "time": "13:19",
@@ -7829,7 +8186,7 @@
           "pos": 4,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.37
+          "bank_after": 22.78
         },
         {
           "time": "13:49",
@@ -7851,7 +8208,7 @@
           "pos": 5,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.26
+          "bank_after": 22.67
         },
         {
           "time": "14:49",
@@ -7873,7 +8230,7 @@
           "pos": 10,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.15
+          "bank_after": 22.56
         },
         {
           "time": "15:00",
@@ -7895,7 +8252,7 @@
           "pos": 3,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.04
+          "bank_after": 22.45
         },
         {
           "time": "15:30",
@@ -7917,7 +8274,7 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.13,
-          "bank_after": 21.17
+          "bank_after": 22.58
         }
       ],
       "scan": {
@@ -7927,18 +8284,18 @@
         "nonhcp": 12,
         "clean": 9,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 24
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 9,
       "wins": 1,
-      "staked": 0.99,
+      "staked": 1.03,
       "returned": 0.24,
-      "profit": -0.75,
-      "bank_start": 21.92,
-      "bank_end": 21.17
+      "profit": -0.79,
+      "bank_start": 23.37,
+      "bank_end": 22.58
     },
     {
       "date": "2026-11-23",
@@ -7963,7 +8320,7 @@
           "pos": 7,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.06
+          "bank_after": 22.47
         },
         {
           "time": "12:45",
@@ -7985,7 +8342,7 @@
           "pos": 3,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 20.95
+          "bank_after": 22.36
         },
         {
           "time": "14:07",
@@ -8005,9 +8362,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.1,
-          "profit": 0.33,
-          "bank_after": 21.28
+          "stake": 0.11,
+          "profit": 0.37,
+          "bank_after": 22.73
         },
         {
           "time": "14:42",
@@ -8029,7 +8386,7 @@
           "pos": 2,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.17
+          "bank_after": 22.62
         },
         {
           "time": "16:05",
@@ -8051,7 +8408,7 @@
           "pos": 4,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.06
+          "bank_after": 22.51
         },
         {
           "time": "17:30",
@@ -8073,7 +8430,7 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.33,
-          "bank_after": 21.39
+          "bank_after": 22.84
         }
       ],
       "scan": {
@@ -8083,22 +8440,44 @@
         "nonhcp": 7,
         "clean": 6,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 27
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 6,
       "wins": 2,
-      "staked": 0.65,
-      "returned": 0.87,
-      "profit": 0.22,
-      "bank_start": 21.17,
-      "bank_end": 21.39
+      "staked": 0.66,
+      "returned": 0.92,
+      "profit": 0.26,
+      "bank_start": 22.58,
+      "bank_end": 22.84
     },
     {
       "date": "2026-11-24",
       "picks": [
+        {
+          "time": "12:08",
+          "meeting": "Lingfield",
+          "race": "AWC Season 14 Has Begun Nursery",
+          "class": "6",
+          "distance": "6f 1y",
+          "horse": "Pride's Queen",
+          "odds": "3/1",
+          "dec": 4.0,
+          "score": 96.4,
+          "gap": 51.51,
+          "stars": 5,
+          "jockey": "Marco Ghiani",
+          "trainer": "M Botti",
+          "value": false,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 5,
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 22.73
+        },
         {
           "time": "12:38",
           "meeting": "Lingfield",
@@ -8119,7 +8498,7 @@
           "pos": 8,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.28
+          "bank_after": 22.62
         },
         {
           "time": "12:45",
@@ -8141,7 +8520,7 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.1,
-          "bank_after": 21.38
+          "bank_after": 22.72
         },
         {
           "time": "12:56",
@@ -8163,7 +8542,29 @@
           "pos": 7,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.27
+          "bank_after": 22.61
+        },
+        {
+          "time": "13:08",
+          "meeting": "Lingfield",
+          "race": "All-Weather Championship Is Back Nursery",
+          "class": "6",
+          "distance": "5f 6y",
+          "horse": "Fancied Angel",
+          "odds": "13/2",
+          "dec": 7.5,
+          "score": 70.9,
+          "gap": 1.88,
+          "stars": 4,
+          "jockey": "Charles Bishop",
+          "trainer": "Adam Kirby",
+          "value": true,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 3,
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 22.5
         },
         {
           "time": "13:15",
@@ -8185,7 +8586,7 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.04,
-          "bank_after": 21.31
+          "bank_after": 22.54
         },
         {
           "time": "13:26",
@@ -8207,7 +8608,7 @@
           "pos": 6,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.2
+          "bank_after": 22.43
         },
         {
           "time": "14:45",
@@ -8229,7 +8630,7 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.22,
-          "bank_after": 21.42
+          "bank_after": 22.65
         },
         {
           "time": "15:50",
@@ -8251,7 +8652,7 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.14,
-          "bank_after": 21.56
+          "bank_after": 22.79
         },
         {
           "time": "17:30",
@@ -8273,7 +8674,7 @@
           "pos": 2,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.45
+          "bank_after": 22.68
         },
         {
           "time": "18:00",
@@ -8295,28 +8696,28 @@
           "pos": 2,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.34
+          "bank_after": 22.57
         }
       ],
       "scan": {
         "races": 37,
         "live8": 30,
         "rank1": 30,
-        "nonhcp": 10,
-        "clean": 9,
+        "nonhcp": 12,
+        "clean": 11,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 30
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 9,
+      "bets": 11,
       "wins": 4,
-      "staked": 0.99,
+      "staked": 1.21,
       "returned": 0.94,
-      "profit": -0.05,
-      "bank_start": 21.39,
-      "bank_end": 21.34
+      "profit": -0.27,
+      "bank_start": 22.84,
+      "bank_end": 22.57
     },
     {
       "date": "2026-11-25",
@@ -8341,7 +8742,7 @@
           "pos": 3,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.23
+          "bank_after": 22.46
         },
         {
           "time": "15:16",
@@ -8363,7 +8764,7 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.07,
-          "bank_after": 21.3
+          "bank_after": 22.53
         },
         {
           "time": "17:10",
@@ -8385,7 +8786,29 @@
           "pos": 10,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.19
+          "bank_after": 22.42
+        },
+        {
+          "time": "17:50",
+          "meeting": "Kempton",
+          "race": "Try Unibet's New Racing Bet Builder Nursery",
+          "class": "6",
+          "distance": "1m",
+          "horse": "Casablanca Dream",
+          "odds": "11/4",
+          "dec": 3.75,
+          "score": 84.5,
+          "gap": 34.44,
+          "stars": 3,
+          "jockey": "Oisin Murphy",
+          "trainer": "M Botti",
+          "value": false,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 22.31
         },
         {
           "time": "19:00",
@@ -8407,28 +8830,28 @@
           "pos": 2,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.08
+          "bank_after": 22.2
         }
       ],
       "scan": {
         "races": 37,
         "live8": 34,
         "rank1": 34,
-        "nonhcp": 10,
-        "clean": 4,
+        "nonhcp": 11,
+        "clean": 5,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 34
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 4,
+      "bets": 5,
       "wins": 1,
-      "staked": 0.44,
+      "staked": 0.55,
       "returned": 0.18,
-      "profit": -0.26,
-      "bank_start": 21.34,
-      "bank_end": 21.08
+      "profit": -0.37,
+      "bank_start": 22.57,
+      "bank_end": 22.2
     },
     {
       "date": "2026-11-26",
@@ -8453,7 +8876,7 @@
           "pos": null,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 20.97
+          "bank_after": 22.09
         },
         {
           "time": "13:47",
@@ -8473,9 +8896,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.1,
-          "profit": 0.8,
-          "bank_after": 21.77
+          "stake": 0.11,
+          "profit": 0.88,
+          "bank_after": 22.97
         },
         {
           "time": "13:56",
@@ -8497,7 +8920,7 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.18,
-          "bank_after": 21.95
+          "bank_after": 23.15
         },
         {
           "time": "14:31",
@@ -8517,9 +8940,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.17,
-          "bank_after": 22.12
+          "stake": 0.12,
+          "profit": 0.18,
+          "bank_after": 23.33
         },
         {
           "time": "15:06",
@@ -8539,9 +8962,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.28,
-          "bank_after": 22.4
+          "stake": 0.12,
+          "profit": 0.3,
+          "bank_after": 23.63
         },
         {
           "time": "15:24",
@@ -8561,9 +8984,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.44,
-          "bank_after": 22.84
+          "stake": 0.12,
+          "profit": 0.48,
+          "bank_after": 24.11
         }
       ],
       "scan": {
@@ -8573,18 +8996,18 @@
         "nonhcp": 7,
         "clean": 6,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 21
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 6,
       "wins": 5,
-      "staked": 0.65,
-      "returned": 2.41,
-      "profit": 1.76,
-      "bank_start": 21.08,
-      "bank_end": 22.84
+      "staked": 0.69,
+      "returned": 2.6,
+      "profit": 1.91,
+      "bank_start": 22.2,
+      "bank_end": 24.11
     },
     {
       "date": "2026-11-27",
@@ -8607,9 +9030,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.73
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.99
         },
         {
           "time": "12:10",
@@ -8629,9 +9052,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.62
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.87
         },
         {
           "time": "14:40",
@@ -8651,9 +9074,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.51
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.75
         },
         {
           "time": "15:00",
@@ -8673,9 +9096,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.4
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.63
         },
         {
           "time": "17:30",
@@ -8695,9 +9118,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.29
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.51
         }
       ],
       "scan": {
@@ -8707,18 +9130,18 @@
         "nonhcp": 7,
         "clean": 5,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 18
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 5,
       "wins": 0,
-      "staked": 0.55,
+      "staked": 0.6,
       "returned": 0.0,
-      "profit": -0.55,
-      "bank_start": 22.84,
-      "bank_end": 22.29
+      "profit": -0.6,
+      "bank_start": 24.11,
+      "bank_end": 23.51
     },
     {
       "date": "2026-11-28",
@@ -8741,9 +9164,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.49,
-          "bank_after": 22.78
+          "stake": 0.12,
+          "profit": 0.54,
+          "bank_after": 24.05
         },
         {
           "time": "11:45",
@@ -8763,9 +9186,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.67
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.93
         },
         {
           "time": "12:25",
@@ -8785,9 +9208,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.07,
-          "bank_after": 22.74
+          "stake": 0.12,
+          "profit": 0.08,
+          "bank_after": 24.01
         },
         {
           "time": "14:40",
@@ -8807,9 +9230,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.21,
-          "bank_after": 22.95
+          "stake": 0.12,
+          "profit": 0.22,
+          "bank_after": 24.23
         },
         {
           "time": "15:10",
@@ -8829,9 +9252,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.84
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 24.11
         },
         {
           "time": "15:43",
@@ -8851,30 +9274,74 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.73
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.99
+        },
+        {
+          "time": "17:00",
+          "meeting": "Southwell",
+          "race": "All-Weather Championship Is Back Nursery",
+          "class": "5",
+          "distance": "7f 14y",
+          "horse": "Arthur Carrot",
+          "odds": "4/1",
+          "dec": 5.0,
+          "score": 116.9,
+          "gap": 28.71,
+          "stars": 5,
+          "jockey": "Jack Callan",
+          "trainer": "G Boughey",
+          "value": false,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 9,
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.87
+        },
+        {
+          "time": "19:00",
+          "meeting": "Southwell",
+          "race": "AWC Finals Day At Newcastle 26th March Nursery",
+          "class": "4",
+          "distance": "6f 16y",
+          "horse": "Palms Oasis",
+          "odds": "5/1",
+          "dec": 6.0,
+          "score": 132.0,
+          "gap": 9.85,
+          "stars": 5,
+          "jockey": "Ross Coakley",
+          "trainer": "R Varian",
+          "value": true,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 4,
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.75
         }
       ],
       "scan": {
         "races": 34,
         "live8": 30,
         "rank1": 28,
-        "nonhcp": 12,
-        "clean": 6,
+        "nonhcp": 14,
+        "clean": 8,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 28
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 6,
+      "bets": 8,
       "wins": 3,
-      "staked": 0.66,
-      "returned": 1.1,
-      "profit": 0.44,
-      "bank_start": 22.29,
-      "bank_end": 22.73
+      "staked": 0.96,
+      "returned": 1.2,
+      "profit": 0.24,
+      "bank_start": 23.51,
+      "bank_end": 23.75
     },
     {
       "date": "2026-11-29",
@@ -8897,9 +9364,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.62
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.63
         },
         {
           "time": "13:50",
@@ -8919,9 +9386,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.51
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.51
         },
         {
           "time": "15:41",
@@ -8941,9 +9408,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.4
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.39
         }
       ],
       "scan": {
@@ -8953,18 +9420,18 @@
         "nonhcp": 7,
         "clean": 3,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 15
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 3,
       "wins": 0,
-      "staked": 0.33,
+      "staked": 0.36,
       "returned": 0.0,
-      "profit": -0.33,
-      "bank_start": 22.73,
-      "bank_end": 22.4
+      "profit": -0.36,
+      "bank_start": 23.75,
+      "bank_end": 23.39
     },
     {
       "date": "2026-11-30",
@@ -8987,9 +9454,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.29
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.27
         },
         {
           "time": "15:12",
@@ -9009,30 +9476,52 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.18
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.15
+        },
+        {
+          "time": "16:30",
+          "meeting": "Wolverhampton",
+          "race": "All-Weather Championship Is Back Nursery",
+          "class": "6",
+          "distance": "5f 21y",
+          "horse": "Cavan Lady",
+          "odds": "11/4",
+          "dec": 3.75,
+          "score": 62.9,
+          "gap": 20.84,
+          "stars": 4,
+          "jockey": "C J Whiteley",
+          "trainer": "S Hanlon",
+          "value": false,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 8,
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.03
         }
       ],
       "scan": {
         "races": 26,
         "live8": 18,
         "rank1": 17,
-        "nonhcp": 7,
-        "clean": 2,
+        "nonhcp": 8,
+        "clean": 3,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 17
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 2,
+      "bets": 3,
       "wins": 0,
-      "staked": 0.22,
+      "staked": 0.36,
       "returned": 0.0,
-      "profit": -0.22,
-      "bank_start": 22.4,
-      "bank_end": 22.18
+      "profit": -0.36,
+      "bank_start": 23.39,
+      "bank_end": 23.03
     },
     {
       "date": "2026-12-01",
@@ -9055,9 +9544,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 5,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.07
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 22.91
         },
         {
           "time": "13:20",
@@ -9079,7 +9568,7 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.28,
-          "bank_after": 22.35
+          "bank_after": 23.19
         },
         {
           "time": "13:40",
@@ -9099,9 +9588,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 7,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.24
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.07
         },
         {
           "time": "14:15",
@@ -9121,9 +9610,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.11,
-          "profit": 0.33,
-          "bank_after": 22.57
+          "stake": 0.12,
+          "profit": 0.36,
+          "bank_after": 23.43
         },
         {
           "time": "15:35",
@@ -9143,9 +9632,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 15,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.46
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.31
         }
       ],
       "scan": {
@@ -9155,18 +9644,18 @@
         "nonhcp": 8,
         "clean": 5,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 22
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 5,
       "wins": 2,
-      "staked": 0.55,
-      "returned": 0.83,
+      "staked": 0.59,
+      "returned": 0.87,
       "profit": 0.28,
-      "bank_start": 22.18,
-      "bank_end": 22.46
+      "bank_start": 23.03,
+      "bank_end": 23.31
     },
     {
       "date": "2026-12-02",
@@ -9189,9 +9678,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.35
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.19
         },
         {
           "time": "16:10",
@@ -9211,9 +9700,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.24
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 23.07
         },
         {
           "time": "17:00",
@@ -9233,9 +9722,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.11,
-          "profit": -0.11,
-          "bank_after": 22.13
+          "stake": 0.12,
+          "profit": -0.12,
+          "bank_after": 22.95
         }
       ],
       "scan": {
@@ -9245,18 +9734,18 @@
         "nonhcp": 5,
         "clean": 3,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 27
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 3,
       "wins": 0,
-      "staked": 0.33,
+      "staked": 0.36,
       "returned": 0.0,
-      "profit": -0.33,
-      "bank_start": 22.46,
-      "bank_end": 22.13
+      "profit": -0.36,
+      "bank_start": 23.31,
+      "bank_end": 22.95
     },
     {
       "date": "2026-12-03",
@@ -9281,7 +9770,7 @@
           "pos": 2,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 22.02
+          "bank_after": 22.84
         },
         {
           "time": "12:23",
@@ -9303,7 +9792,7 @@
           "pos": 2,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.91
+          "bank_after": 22.73
         },
         {
           "time": "15:00",
@@ -9325,28 +9814,50 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.18,
-          "bank_after": 22.09
+          "bank_after": 22.91
+        },
+        {
+          "time": "17:45",
+          "meeting": "Chelmsford City",
+          "race": "AW Trials Day - Lingfield 2nd Jan 2027 Nursery",
+          "class": "6",
+          "distance": "7f",
+          "horse": "Solar Mission",
+          "odds": "3/1",
+          "dec": 4.0,
+          "score": 60.6,
+          "gap": 9.89,
+          "stars": 5,
+          "jockey": "William Cox",
+          "trainer": "G Nicholls",
+          "value": true,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 3,
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 22.8
         }
       ],
       "scan": {
         "races": 23,
         "live8": 23,
         "rank1": 22,
-        "nonhcp": 7,
-        "clean": 3,
+        "nonhcp": 8,
+        "clean": 4,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 22
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 3,
+      "bets": 4,
       "wins": 1,
-      "staked": 0.33,
+      "staked": 0.44,
       "returned": 0.29,
-      "profit": -0.04,
-      "bank_start": 22.13,
-      "bank_end": 22.09
+      "profit": -0.15,
+      "bank_start": 22.95,
+      "bank_end": 22.8
     },
     {
       "date": "2026-12-04",
@@ -9371,7 +9882,7 @@
           "pos": 7,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.98
+          "bank_after": 22.69
         },
         {
           "time": "13:00",
@@ -9393,7 +9904,7 @@
           "pos": 4,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.87
+          "bank_after": 22.58
         },
         {
           "time": "15:36",
@@ -9415,7 +9926,7 @@
           "pos": 2,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.76
+          "bank_after": 22.47
         },
         {
           "time": "17:30",
@@ -9437,7 +9948,7 @@
           "pos": 5,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.65
+          "bank_after": 22.36
         },
         {
           "time": "19:30",
@@ -9459,7 +9970,7 @@
           "pos": 9,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.54
+          "bank_after": 22.25
         }
       ],
       "scan": {
@@ -9469,7 +9980,7 @@
         "nonhcp": 6,
         "clean": 5,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 27
       },
       "settled": true,
       "pending": 0,
@@ -9479,8 +9990,8 @@
       "staked": 0.55,
       "returned": 0.0,
       "profit": -0.55,
-      "bank_start": 22.09,
-      "bank_end": 21.54
+      "bank_start": 22.8,
+      "bank_end": 22.25
     },
     {
       "date": "2026-12-05",
@@ -9505,7 +10016,7 @@
           "pos": 2,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.43
+          "bank_after": 22.14
         },
         {
           "time": "12:12",
@@ -9527,7 +10038,7 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.1,
-          "bank_after": 21.53
+          "bank_after": 22.24
         },
         {
           "time": "12:45",
@@ -9549,7 +10060,7 @@
           "pos": 3,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.42
+          "bank_after": 22.13
         },
         {
           "time": "15:05",
@@ -9571,7 +10082,7 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.19,
-          "bank_after": 21.61
+          "bank_after": 22.32
         },
         {
           "time": "15:10",
@@ -9593,7 +10104,7 @@
           "pos": 7,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.5
+          "bank_after": 22.21
         },
         {
           "time": "15:38",
@@ -9615,28 +10126,50 @@
           "pos": 6,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.39
+          "bank_after": 22.1
+        },
+        {
+          "time": "16:20",
+          "meeting": "Newcastle",
+          "race": "All-Weather Championship Is Back Nursery",
+          "class": "6",
+          "distance": "7f 14y",
+          "horse": "Eagle Storm",
+          "odds": "7/2",
+          "dec": 4.5,
+          "score": 111.3,
+          "gap": 76.05,
+          "stars": 5,
+          "jockey": "Jason Hart",
+          "trainer": "J Candlish",
+          "value": false,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
+          "stake": 0.11,
+          "profit": 0.39,
+          "bank_after": 22.49
         }
       ],
       "scan": {
         "races": 33,
         "live8": 32,
         "rank1": 30,
-        "nonhcp": 10,
-        "clean": 7,
+        "nonhcp": 11,
+        "clean": 8,
         "no_price": 1,
-        "missing_flag": 0
+        "missing_flag": 30
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 6,
-      "wins": 2,
-      "staked": 0.66,
-      "returned": 0.51,
-      "profit": -0.15,
-      "bank_start": 21.54,
-      "bank_end": 21.39
+      "bets": 7,
+      "wins": 3,
+      "staked": 0.77,
+      "returned": 1.01,
+      "profit": 0.24,
+      "bank_start": 22.25,
+      "bank_end": 22.49
     },
     {
       "date": "2026-12-06",
@@ -9661,7 +10194,7 @@
           "pos": 2,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.28
+          "bank_after": 22.38
         },
         {
           "time": "12:25",
@@ -9683,7 +10216,7 @@
           "pos": 3,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.17
+          "bank_after": 22.27
         },
         {
           "time": "12:45",
@@ -9705,7 +10238,7 @@
           "pos": 2,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.06
+          "bank_after": 22.16
         },
         {
           "time": "12:55",
@@ -9727,7 +10260,7 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.19,
-          "bank_after": 21.25
+          "bank_after": 22.35
         },
         {
           "time": "15:30",
@@ -9749,7 +10282,7 @@
           "pos": 2,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.14
+          "bank_after": 22.24
         }
       ],
       "scan": {
@@ -9759,7 +10292,7 @@
         "nonhcp": 8,
         "clean": 5,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 15
       },
       "settled": true,
       "pending": 0,
@@ -9769,8 +10302,8 @@
       "staked": 0.55,
       "returned": 0.3,
       "profit": -0.25,
-      "bank_start": 21.39,
-      "bank_end": 21.14
+      "bank_start": 22.49,
+      "bank_end": 22.24
     },
     {
       "date": "2026-12-07",
@@ -9795,7 +10328,7 @@
           "pos": 3,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.03
+          "bank_after": 22.13
         },
         {
           "time": "12:37",
@@ -9817,7 +10350,7 @@
           "pos": 1,
           "stake": 0.11,
           "profit": 0.1,
-          "bank_after": 21.13
+          "bank_after": 22.23
         },
         {
           "time": "12:45",
@@ -9839,7 +10372,7 @@
           "pos": 3,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.02
+          "bank_after": 22.12
         },
         {
           "time": "13:25",
@@ -9861,7 +10394,7 @@
           "pos": 4,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 20.91
+          "bank_after": 22.01
         },
         {
           "time": "15:25",
@@ -9881,9 +10414,31 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.81
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.9
+        },
+        {
+          "time": "17:00",
+          "meeting": "Wolverhampton",
+          "race": "AWC 1M Bonus Nursery",
+          "class": "6",
+          "distance": "1m 142y",
+          "horse": "Eagle Storm",
+          "odds": "6/4",
+          "dec": 2.5,
+          "score": 120.2,
+          "gap": 42.18,
+          "stars": 5,
+          "jockey": "Harry Vigors",
+          "trainer": "J Candlish",
+          "value": false,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.79
         },
         {
           "time": "18:00",
@@ -9903,30 +10458,30 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 8,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.71
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.68
         }
       ],
       "scan": {
         "races": 22,
         "live8": 22,
         "rank1": 21,
-        "nonhcp": 8,
-        "clean": 6,
+        "nonhcp": 9,
+        "clean": 7,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 21
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 6,
+      "bets": 7,
       "wins": 1,
-      "staked": 0.64,
+      "staked": 0.77,
       "returned": 0.21,
-      "profit": -0.43,
-      "bank_start": 21.14,
-      "bank_end": 20.71
+      "profit": -0.56,
+      "bank_start": 22.24,
+      "bank_end": 21.68
     },
     {
       "date": "2026-12-08",
@@ -9949,30 +10504,74 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.61
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.57
+        },
+        {
+          "time": "17:15",
+          "meeting": "Southwell",
+          "race": "AW Trials Day - Lingfield 2nd Jan 2027 Nursery",
+          "class": "5",
+          "distance": "6f 16y",
+          "horse": "Enamored",
+          "odds": "6/1",
+          "dec": 7.0,
+          "score": 81.5,
+          "gap": 18.24,
+          "stars": 4,
+          "jockey": "Cieren Fallon",
+          "trainer": "E A L Dunlop",
+          "value": true,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 4,
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.46
+        },
+        {
+          "time": "18:30",
+          "meeting": "Wolverhampton",
+          "race": "All-Weather Championship Is Back Nursery",
+          "class": "5",
+          "distance": "7f 36y",
+          "horse": "Printing Money",
+          "odds": "9/4",
+          "dec": 3.25,
+          "score": 97.0,
+          "gap": 7.0,
+          "stars": 5,
+          "jockey": "A Mullen",
+          "trainer": "Dylan Cunha",
+          "value": false,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 5,
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.35
         }
       ],
       "scan": {
         "races": 24,
         "live8": 23,
         "rank1": 22,
-        "nonhcp": 6,
-        "clean": 1,
+        "nonhcp": 8,
+        "clean": 3,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 22
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 1,
+      "bets": 3,
       "wins": 0,
-      "staked": 0.1,
+      "staked": 0.33,
       "returned": 0.0,
-      "profit": -0.1,
-      "bank_start": 20.71,
-      "bank_end": 20.61
+      "profit": -0.33,
+      "bank_start": 21.68,
+      "bank_end": 21.35
     },
     {
       "date": "2026-12-09",
@@ -9995,9 +10594,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.51
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.24
         },
         {
           "time": "12:31",
@@ -10017,9 +10616,9 @@
           "status": "won",
           "res": "WIN",
           "pos": 1,
-          "stake": 0.1,
-          "profit": 0.25,
-          "bank_after": 20.76
+          "stake": 0.11,
+          "profit": 0.28,
+          "bank_after": 21.52
         },
         {
           "time": "15:00",
@@ -10039,9 +10638,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.66
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.41
         },
         {
           "time": "16:45",
@@ -10061,9 +10660,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 6,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.56
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.3
         },
         {
           "time": "17:00",
@@ -10083,9 +10682,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 5,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.46
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.19
         },
         {
           "time": "17:15",
@@ -10105,9 +10704,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.36
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.08
         },
         {
           "time": "18:15",
@@ -10127,9 +10726,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.26
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 20.97
         },
         {
           "time": "19:00",
@@ -10151,7 +10750,7 @@
           "pos": 2,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 20.16
+          "bank_after": 20.87
         }
       ],
       "scan": {
@@ -10161,18 +10760,18 @@
         "nonhcp": 12,
         "clean": 8,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 30
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 8,
       "wins": 1,
-      "staked": 0.8,
-      "returned": 0.35,
-      "profit": -0.45,
-      "bank_start": 20.61,
-      "bank_end": 20.16
+      "staked": 0.87,
+      "returned": 0.39,
+      "profit": -0.48,
+      "bank_start": 21.35,
+      "bank_end": 20.87
     },
     {
       "date": "2026-12-10",
@@ -10197,7 +10796,7 @@
           "pos": 2,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 20.06
+          "bank_after": 20.77
         },
         {
           "time": "12:25",
@@ -10219,7 +10818,7 @@
           "pos": 1,
           "stake": 0.1,
           "profit": 0.11,
-          "bank_after": 20.17
+          "bank_after": 20.88
         },
         {
           "time": "12:55",
@@ -10241,7 +10840,7 @@
           "pos": 2,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 20.07
+          "bank_after": 20.78
         },
         {
           "time": "13:15",
@@ -10263,7 +10862,7 @@
           "pos": 5,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.97
+          "bank_after": 20.68
         },
         {
           "time": "15:15",
@@ -10285,7 +10884,7 @@
           "pos": 4,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.87
+          "bank_after": 20.58
         },
         {
           "time": "15:25",
@@ -10307,28 +10906,50 @@
           "pos": 1,
           "stake": 0.1,
           "profit": 0.55,
-          "bank_after": 20.42
+          "bank_after": 21.13
+        },
+        {
+          "time": "17:00",
+          "meeting": "Chelmsford City",
+          "race": "All-Weather Championship Is Back Nursery",
+          "class": "6",
+          "distance": "6f",
+          "horse": "Black Cuillin",
+          "odds": "6/4",
+          "dec": 2.5,
+          "score": 71.6,
+          "gap": 27.28,
+          "stars": 5,
+          "jockey": "Harry Vigors",
+          "trainer": "R Menzies",
+          "value": false,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.02
         }
       ],
       "scan": {
         "races": 20,
         "live8": 19,
         "rank1": 19,
-        "nonhcp": 8,
-        "clean": 6,
+        "nonhcp": 9,
+        "clean": 7,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 19
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 6,
+      "bets": 7,
       "wins": 2,
-      "staked": 0.6,
+      "staked": 0.71,
       "returned": 0.86,
-      "profit": 0.26,
-      "bank_start": 20.16,
-      "bank_end": 20.42
+      "profit": 0.15,
+      "bank_start": 20.87,
+      "bank_end": 21.02
     },
     {
       "date": "2026-12-11",
@@ -10351,9 +10972,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.32
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 20.91
         },
         {
           "time": "17:15",
@@ -10375,7 +10996,7 @@
           "pos": 4,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 20.22
+          "bank_after": 20.81
         },
         {
           "time": "18:45",
@@ -10397,7 +11018,7 @@
           "pos": 5,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 20.12
+          "bank_after": 20.71
         },
         {
           "time": "19:15",
@@ -10419,7 +11040,7 @@
           "pos": 1,
           "stake": 0.1,
           "profit": 0.2,
-          "bank_after": 20.32
+          "bank_after": 20.91
         }
       ],
       "scan": {
@@ -10429,18 +11050,18 @@
         "nonhcp": 7,
         "clean": 4,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 21
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 4,
       "wins": 1,
-      "staked": 0.4,
+      "staked": 0.41,
       "returned": 0.3,
-      "profit": -0.1,
-      "bank_start": 20.42,
-      "bank_end": 20.32
+      "profit": -0.11,
+      "bank_start": 21.02,
+      "bank_end": 20.91
     },
     {
       "date": "2026-12-12",
@@ -10465,7 +11086,7 @@
           "pos": 1,
           "stake": 0.1,
           "profit": 0.8,
-          "bank_after": 21.12
+          "bank_after": 21.71
         },
         {
           "time": "12:12",
@@ -10487,7 +11108,7 @@
           "pos": 2,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 21.01
+          "bank_after": 21.6
         },
         {
           "time": "12:30",
@@ -10509,7 +11130,7 @@
           "pos": 2,
           "stake": 0.11,
           "profit": -0.11,
-          "bank_after": 20.9
+          "bank_after": 21.49
         },
         {
           "time": "13:37",
@@ -10529,9 +11150,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.8
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.38
         },
         {
           "time": "15:22",
@@ -10551,9 +11172,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": null,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.7
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.27
         },
         {
           "time": "16:15",
@@ -10573,9 +11194,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 7,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.6
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.16
         }
       ],
       "scan": {
@@ -10585,18 +11206,18 @@
         "nonhcp": 8,
         "clean": 6,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 28
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 6,
       "wins": 1,
-      "staked": 0.62,
+      "staked": 0.65,
       "returned": 0.9,
-      "profit": 0.28,
-      "bank_start": 20.32,
-      "bank_end": 20.6
+      "profit": 0.25,
+      "bank_start": 20.91,
+      "bank_end": 21.16
     },
     {
       "date": "2026-12-13",
@@ -10619,9 +11240,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": null,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.5
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 21.05
         },
         {
           "time": "13:18",
@@ -10641,9 +11262,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.1,
-          "profit": -0.1,
-          "bank_after": 20.4
+          "stake": 0.11,
+          "profit": -0.11,
+          "bank_after": 20.94
         },
         {
           "time": "13:25",
@@ -10665,7 +11286,7 @@
           "pos": 1,
           "stake": 0.1,
           "profit": 0.06,
-          "bank_after": 20.46
+          "bank_after": 21.0
         },
         {
           "time": "15:18",
@@ -10687,7 +11308,7 @@
           "pos": 2,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 20.36
+          "bank_after": 20.9
         }
       ],
       "scan": {
@@ -10697,18 +11318,18 @@
         "nonhcp": 5,
         "clean": 4,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 15
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 4,
       "wins": 1,
-      "staked": 0.4,
+      "staked": 0.42,
       "returned": 0.16,
-      "profit": -0.24,
-      "bank_start": 20.6,
-      "bank_end": 20.36
+      "profit": -0.26,
+      "bank_start": 21.16,
+      "bank_end": 20.9
     },
     {
       "date": "2026-12-14",
@@ -10733,7 +11354,7 @@
           "pos": 4,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 20.26
+          "bank_after": 20.8
         },
         {
           "time": "12:50",
@@ -10755,7 +11376,7 @@
           "pos": null,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 20.16
+          "bank_after": 20.7
         },
         {
           "time": "13:20",
@@ -10777,7 +11398,7 @@
           "pos": 2,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 20.06
+          "bank_after": 20.6
         },
         {
           "time": "13:50",
@@ -10799,7 +11420,7 @@
           "pos": null,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.96
+          "bank_after": 20.5
         },
         {
           "time": "14:20",
@@ -10821,7 +11442,7 @@
           "pos": 1,
           "stake": 0.1,
           "profit": 0.3,
-          "bank_after": 20.26
+          "bank_after": 20.8
         },
         {
           "time": "15:30",
@@ -10843,7 +11464,7 @@
           "pos": 4,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 20.16
+          "bank_after": 20.7
         },
         {
           "time": "17:00",
@@ -10865,7 +11486,7 @@
           "pos": 2,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 20.06
+          "bank_after": 20.6
         },
         {
           "time": "17:30",
@@ -10887,7 +11508,7 @@
           "pos": 4,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.96
+          "bank_after": 20.5
         },
         {
           "time": "18:00",
@@ -10909,7 +11530,7 @@
           "pos": 7,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.86
+          "bank_after": 20.4
         }
       ],
       "scan": {
@@ -10919,7 +11540,7 @@
         "nonhcp": 9,
         "clean": 9,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 20
       },
       "settled": true,
       "pending": 0,
@@ -10929,8 +11550,8 @@
       "staked": 0.9,
       "returned": 0.4,
       "profit": -0.5,
-      "bank_start": 20.36,
-      "bank_end": 19.86
+      "bank_start": 20.9,
+      "bank_end": 20.4
     },
     {
       "date": "2026-12-15",
@@ -10942,7 +11563,7 @@
         "nonhcp": 2,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 8
       },
       "settled": true,
       "pending": 0,
@@ -10952,8 +11573,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 19.86,
-      "bank_end": 19.86
+      "bank_start": 20.4,
+      "bank_end": 20.4
     },
     {
       "date": "2026-12-16",
@@ -10978,7 +11599,29 @@
           "pos": 3,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.76
+          "bank_after": 20.3
+        },
+        {
+          "time": "13:27",
+          "meeting": "Southwell",
+          "race": "All-Weather Championships Nursery",
+          "class": "6",
+          "distance": "4f 214y",
+          "horse": "Dadawada",
+          "odds": "5/1",
+          "dec": 6.0,
+          "score": 60.5,
+          "gap": 17.55,
+          "stars": 4,
+          "jockey": "Olivia Tubb",
+          "trainer": "C N Kellett",
+          "value": false,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 5,
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 20.2
         },
         {
           "time": "15:20",
@@ -11000,7 +11643,7 @@
           "pos": 2,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.66
+          "bank_after": 20.1
         },
         {
           "time": "15:32",
@@ -11022,7 +11665,7 @@
           "pos": 1,
           "stake": 0.1,
           "profit": 0.28,
-          "bank_after": 19.94
+          "bank_after": 20.38
         },
         {
           "time": "16:10",
@@ -11044,7 +11687,7 @@
           "pos": 6,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.84
+          "bank_after": 20.28
         },
         {
           "time": "19:30",
@@ -11066,28 +11709,28 @@
           "pos": 4,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.74
+          "bank_after": 20.18
         }
       ],
       "scan": {
         "races": 31,
         "live8": 28,
         "rank1": 26,
-        "nonhcp": 8,
-        "clean": 5,
+        "nonhcp": 9,
+        "clean": 6,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 26
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 5,
+      "bets": 6,
       "wins": 1,
-      "staked": 0.5,
+      "staked": 0.6,
       "returned": 0.38,
-      "profit": -0.12,
-      "bank_start": 19.86,
-      "bank_end": 19.74
+      "profit": -0.22,
+      "bank_start": 20.4,
+      "bank_end": 20.18
     },
     {
       "date": "2026-12-17",
@@ -11112,7 +11755,7 @@
           "pos": 4,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.64
+          "bank_after": 20.08
         },
         {
           "time": "12:34",
@@ -11134,7 +11777,7 @@
           "pos": 2,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.54
+          "bank_after": 19.98
         },
         {
           "time": "12:51",
@@ -11156,7 +11799,7 @@
           "pos": 1,
           "stake": 0.1,
           "profit": 0.23,
-          "bank_after": 19.77
+          "bank_after": 20.21
         },
         {
           "time": "12:57",
@@ -11178,7 +11821,7 @@
           "pos": 3,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.67
+          "bank_after": 20.11
         },
         {
           "time": "13:15",
@@ -11200,7 +11843,7 @@
           "pos": 3,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.57
+          "bank_after": 20.01
         },
         {
           "time": "13:45",
@@ -11222,7 +11865,7 @@
           "pos": 2,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.47
+          "bank_after": 19.91
         },
         {
           "time": "14:27",
@@ -11244,7 +11887,7 @@
           "pos": 1,
           "stake": 0.1,
           "profit": 0.1,
-          "bank_after": 19.57
+          "bank_after": 20.01
         },
         {
           "time": "15:21",
@@ -11266,7 +11909,7 @@
           "pos": null,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.47
+          "bank_after": 19.91
         }
       ],
       "scan": {
@@ -11276,7 +11919,7 @@
         "nonhcp": 13,
         "clean": 8,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 29
       },
       "settled": true,
       "pending": 0,
@@ -11286,8 +11929,8 @@
       "staked": 0.8,
       "returned": 0.53,
       "profit": -0.27,
-      "bank_start": 19.74,
-      "bank_end": 19.47
+      "bank_start": 20.18,
+      "bank_end": 19.91
     },
     {
       "date": "2026-12-18",
@@ -11312,7 +11955,7 @@
           "pos": 8,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.37
+          "bank_after": 19.81
         },
         {
           "time": "15:30",
@@ -11334,7 +11977,29 @@
           "pos": 3,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.27
+          "bank_after": 19.71
+        },
+        {
+          "time": "15:40",
+          "meeting": "Southwell",
+          "race": "ARC All Weather Bonus Nursery",
+          "class": "6",
+          "distance": "7f 14y",
+          "horse": "Pon Pon Dalia",
+          "odds": "20/1",
+          "dec": 21.0,
+          "score": 63.5,
+          "gap": 3.61,
+          "stars": 3,
+          "jockey": "Marco Ghiani",
+          "trainer": "M Botti",
+          "value": true,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 5,
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 19.61
         },
         {
           "time": "18:20",
@@ -11356,7 +12021,7 @@
           "pos": 10,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.17
+          "bank_after": 19.51
         },
         {
           "time": "18:50",
@@ -11378,32 +12043,54 @@
           "pos": 3,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.07
+          "bank_after": 19.41
         }
       ],
       "scan": {
         "races": 31,
         "live8": 30,
         "rank1": 28,
-        "nonhcp": 6,
-        "clean": 4,
+        "nonhcp": 7,
+        "clean": 5,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 28
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 4,
+      "bets": 5,
       "wins": 0,
-      "staked": 0.4,
+      "staked": 0.5,
       "returned": 0.0,
-      "profit": -0.4,
-      "bank_start": 19.47,
-      "bank_end": 19.07
+      "profit": -0.5,
+      "bank_start": 19.91,
+      "bank_end": 19.41
     },
     {
       "date": "2026-12-19",
       "picks": [
+        {
+          "time": "13:39",
+          "meeting": "Wolverhampton",
+          "race": "AWC Finals Day - Newcastle 26th March Nursery",
+          "class": "6",
+          "distance": "1m 1f 104y",
+          "horse": "Pressured",
+          "odds": "9/2",
+          "dec": 5.5,
+          "score": 119.3,
+          "gap": 58.9,
+          "stars": 3,
+          "jockey": "Billy Loughnane",
+          "trainer": "E A L Dunlop",
+          "value": true,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 8,
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 19.31
+        },
         {
           "time": "13:52",
           "meeting": "Thurles",
@@ -11424,7 +12111,7 @@
           "pos": null,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 18.97
+          "bank_after": 19.21
         },
         {
           "time": "14:09",
@@ -11444,9 +12131,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.09,
-          "profit": -0.09,
-          "bank_after": 18.88
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 19.11
         },
         {
           "time": "14:27",
@@ -11466,9 +12153,9 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.09,
-          "profit": -0.09,
-          "bank_after": 18.79
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 19.01
         },
         {
           "time": "15:10",
@@ -11488,9 +12175,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 9,
-          "stake": 0.09,
-          "profit": -0.09,
-          "bank_after": 18.7
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 18.91
         },
         {
           "time": "15:35",
@@ -11512,7 +12199,7 @@
           "pos": 6,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.61
+          "bank_after": 18.82
         },
         {
           "time": "16:15",
@@ -11534,28 +12221,28 @@
           "pos": 3,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.52
+          "bank_after": 18.73
         }
       ],
       "scan": {
         "races": 37,
         "live8": 32,
         "rank1": 32,
-        "nonhcp": 8,
-        "clean": 6,
+        "nonhcp": 9,
+        "clean": 7,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 32
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 6,
+      "bets": 7,
       "wins": 0,
-      "staked": 0.55,
+      "staked": 0.68,
       "returned": 0.0,
-      "profit": -0.55,
-      "bank_start": 19.07,
-      "bank_end": 18.52
+      "profit": -0.68,
+      "bank_start": 19.41,
+      "bank_end": 18.73
     },
     {
       "date": "2026-12-20",
@@ -11567,7 +12254,7 @@
         "nonhcp": 2,
         "clean": 0,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 7
       },
       "settled": true,
       "pending": 0,
@@ -11577,8 +12264,8 @@
       "staked": 0.0,
       "returned": 0.0,
       "profit": null,
-      "bank_start": 18.52,
-      "bank_end": 18.52
+      "bank_start": 18.73,
+      "bank_end": 18.73
     },
     {
       "date": "2026-12-21",
@@ -11603,7 +12290,7 @@
           "pos": null,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.43
+          "bank_after": 18.64
         },
         {
           "time": "12:30",
@@ -11625,7 +12312,7 @@
           "pos": 4,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.34
+          "bank_after": 18.55
         },
         {
           "time": "15:10",
@@ -11647,7 +12334,7 @@
           "pos": 5,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.25
+          "bank_after": 18.46
         },
         {
           "time": "18:30",
@@ -11669,7 +12356,7 @@
           "pos": 2,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.16
+          "bank_after": 18.37
         }
       ],
       "scan": {
@@ -11679,7 +12366,7 @@
         "nonhcp": 5,
         "clean": 4,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 16
       },
       "settled": true,
       "pending": 0,
@@ -11689,8 +12376,8 @@
       "staked": 0.36,
       "returned": 0.0,
       "profit": -0.36,
-      "bank_start": 18.52,
-      "bank_end": 18.16
+      "bank_start": 18.73,
+      "bank_end": 18.37
     },
     {
       "date": "2026-12-22",
@@ -11715,7 +12402,7 @@
           "pos": 1,
           "stake": 0.09,
           "profit": 0.36,
-          "bank_after": 18.52
+          "bank_after": 18.73
         },
         {
           "time": "15:15",
@@ -11737,7 +12424,7 @@
           "pos": 7,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.43
+          "bank_after": 18.64
         }
       ],
       "scan": {
@@ -11747,7 +12434,7 @@
         "nonhcp": 3,
         "clean": 2,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 14
       },
       "settled": true,
       "pending": 0,
@@ -11757,8 +12444,8 @@
       "staked": 0.18,
       "returned": 0.45,
       "profit": 0.27,
-      "bank_start": 18.16,
-      "bank_end": 18.43
+      "bank_start": 18.37,
+      "bank_end": 18.64
     },
     {
       "date": "2026-12-26",
@@ -11783,7 +12470,7 @@
           "pos": 1,
           "stake": 0.09,
           "profit": 0.11,
-          "bank_after": 18.54
+          "bank_after": 18.75
         },
         {
           "time": "12:05",
@@ -11805,7 +12492,7 @@
           "pos": 2,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.45
+          "bank_after": 18.66
         },
         {
           "time": "12:25",
@@ -11827,7 +12514,7 @@
           "pos": 2,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.36
+          "bank_after": 18.57
         },
         {
           "time": "12:35",
@@ -11849,7 +12536,7 @@
           "pos": 3,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.27
+          "bank_after": 18.48
         },
         {
           "time": "12:45",
@@ -11871,7 +12558,7 @@
           "pos": null,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.18
+          "bank_after": 18.39
         },
         {
           "time": "12:58",
@@ -11893,7 +12580,7 @@
           "pos": 1,
           "stake": 0.09,
           "profit": 0.07,
-          "bank_after": 18.25
+          "bank_after": 18.46
         },
         {
           "time": "13:10",
@@ -11915,7 +12602,7 @@
           "pos": 3,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.16
+          "bank_after": 18.37
         },
         {
           "time": "14:30",
@@ -11937,7 +12624,7 @@
           "pos": null,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.07
+          "bank_after": 18.28
         },
         {
           "time": "15:22",
@@ -11959,7 +12646,7 @@
           "pos": 1,
           "stake": 0.09,
           "profit": 0.15,
-          "bank_after": 18.22
+          "bank_after": 18.43
         },
         {
           "time": "15:25",
@@ -11981,7 +12668,7 @@
           "pos": null,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.13
+          "bank_after": 18.34
         },
         {
           "time": "15:32",
@@ -12003,7 +12690,7 @@
           "pos": 1,
           "stake": 0.09,
           "profit": 0.14,
-          "bank_after": 18.27
+          "bank_after": 18.48
         },
         {
           "time": "15:52",
@@ -12025,7 +12712,7 @@
           "pos": null,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.18
+          "bank_after": 18.39
         }
       ],
       "scan": {
@@ -12035,7 +12722,7 @@
         "nonhcp": 18,
         "clean": 12,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 34
       },
       "settled": true,
       "pending": 0,
@@ -12045,8 +12732,8 @@
       "staked": 1.08,
       "returned": 0.83,
       "profit": -0.25,
-      "bank_start": 18.43,
-      "bank_end": 18.18
+      "bank_start": 18.64,
+      "bank_end": 18.39
     },
     {
       "date": "2026-12-27",
@@ -12071,7 +12758,7 @@
           "pos": 1,
           "stake": 0.09,
           "profit": 0.36,
-          "bank_after": 18.54
+          "bank_after": 18.75
         },
         {
           "time": "12:15",
@@ -12093,7 +12780,7 @@
           "pos": 1,
           "stake": 0.09,
           "profit": 0.22,
-          "bank_after": 18.76
+          "bank_after": 18.97
         },
         {
           "time": "12:20",
@@ -12115,7 +12802,7 @@
           "pos": 1,
           "stake": 0.09,
           "profit": 0.25,
-          "bank_after": 19.01
+          "bank_after": 19.22
         },
         {
           "time": "12:27",
@@ -12137,7 +12824,7 @@
           "pos": 5,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 18.91
+          "bank_after": 19.12
         },
         {
           "time": "13:17",
@@ -12157,9 +12844,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": null,
-          "stake": 0.09,
-          "profit": -0.09,
-          "bank_after": 18.82
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 19.02
         },
         {
           "time": "15:42",
@@ -12179,9 +12866,9 @@
           "status": "lost",
           "res": "LOSE",
           "pos": 5,
-          "stake": 0.09,
-          "profit": -0.09,
-          "bank_after": 18.73
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 18.92
         },
         {
           "time": "15:55",
@@ -12203,7 +12890,7 @@
           "pos": null,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.64
+          "bank_after": 18.83
         }
       ],
       "scan": {
@@ -12213,18 +12900,18 @@
         "nonhcp": 10,
         "clean": 7,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 31
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
       "bets": 7,
       "wins": 3,
-      "staked": 0.64,
+      "staked": 0.66,
       "returned": 1.1,
-      "profit": 0.46,
-      "bank_start": 18.18,
-      "bank_end": 18.64
+      "profit": 0.44,
+      "bank_start": 18.39,
+      "bank_end": 18.83
     },
     {
       "date": "2026-12-28",
@@ -12249,7 +12936,7 @@
           "pos": 6,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.55
+          "bank_after": 18.74
         },
         {
           "time": "12:00",
@@ -12271,7 +12958,7 @@
           "pos": 14,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.46
+          "bank_after": 18.65
         },
         {
           "time": "12:20",
@@ -12293,7 +12980,7 @@
           "pos": 5,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.37
+          "bank_after": 18.56
         },
         {
           "time": "12:30",
@@ -12315,7 +13002,7 @@
           "pos": 1,
           "stake": 0.09,
           "profit": 0.72,
-          "bank_after": 19.09
+          "bank_after": 19.28
         },
         {
           "time": "12:50",
@@ -12337,7 +13024,7 @@
           "pos": 1,
           "stake": 0.1,
           "profit": 0.06,
-          "bank_after": 19.15
+          "bank_after": 19.34
         },
         {
           "time": "13:25",
@@ -12359,7 +13046,7 @@
           "pos": null,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 19.05
+          "bank_after": 19.24
         },
         {
           "time": "14:35",
@@ -12381,7 +13068,29 @@
           "pos": 3,
           "stake": 0.1,
           "profit": -0.1,
-          "bank_after": 18.95
+          "bank_after": 19.14
+        },
+        {
+          "time": "14:50",
+          "meeting": "Southwell",
+          "race": "AWC Finals Day At Newcastle 26th March Nursery (GBBPlus Race)",
+          "class": "4",
+          "distance": "1m 13y",
+          "horse": "National Pride",
+          "odds": "7/2",
+          "dec": 4.5,
+          "score": 75.5,
+          "gap": 12.39,
+          "stars": 3,
+          "jockey": "Cieren Fallon",
+          "trainer": "W J Haggas",
+          "value": false,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 19.04
         },
         {
           "time": "15:10",
@@ -12401,30 +13110,30 @@
           "status": "lost",
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.09,
-          "profit": -0.09,
-          "bank_after": 18.86
+          "stake": 0.1,
+          "profit": -0.1,
+          "bank_after": 18.94
         }
       ],
       "scan": {
         "races": 32,
         "live8": 30,
         "rank1": 29,
-        "nonhcp": 12,
-        "clean": 8,
+        "nonhcp": 13,
+        "clean": 9,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 29
       },
       "settled": true,
       "pending": 0,
       "voids": 0,
-      "bets": 8,
+      "bets": 9,
       "wins": 2,
-      "staked": 0.75,
+      "staked": 0.86,
       "returned": 0.97,
-      "profit": 0.22,
-      "bank_start": 18.64,
-      "bank_end": 18.86
+      "profit": 0.11,
+      "bank_start": 18.83,
+      "bank_end": 18.94
     },
     {
       "date": "2026-12-29",
@@ -12449,7 +13158,7 @@
           "pos": null,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.77
+          "bank_after": 18.85
         },
         {
           "time": "12:00",
@@ -12471,7 +13180,7 @@
           "pos": 9,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.68
+          "bank_after": 18.76
         },
         {
           "time": "12:20",
@@ -12493,7 +13202,7 @@
           "pos": 8,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.59
+          "bank_after": 18.67
         },
         {
           "time": "12:30",
@@ -12515,7 +13224,7 @@
           "pos": null,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.5
+          "bank_after": 18.58
         },
         {
           "time": "12:37",
@@ -12537,7 +13246,7 @@
           "pos": 3,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.41
+          "bank_after": 18.49
         },
         {
           "time": "13:10",
@@ -12559,7 +13268,7 @@
           "pos": 2,
           "stake": 0.09,
           "profit": -0.09,
-          "bank_after": 18.32
+          "bank_after": 18.4
         },
         {
           "time": "14:10",
@@ -12581,7 +13290,7 @@
           "pos": 1,
           "stake": 0.09,
           "profit": 0.32,
-          "bank_after": 18.64
+          "bank_after": 18.72
         },
         {
           "time": "15:03",
@@ -12626,27 +13335,71 @@
           "stake": 0.09,
           "profit": null,
           "bank_after": null
+        },
+        {
+          "time": "18:00",
+          "meeting": "Wolverhampton",
+          "race": "All Weather Championships Season 14 Nursery",
+          "class": "5",
+          "distance": "6f 20y",
+          "horse": "Raslan",
+          "odds": "9/4",
+          "dec": 3.25,
+          "score": 128.3,
+          "gap": 41.0,
+          "stars": 5,
+          "jockey": "Billy Loughnane",
+          "trainer": "G Boughey",
+          "value": false,
+          "status": "pending",
+          "res": null,
+          "pos": null,
+          "stake": 0.09,
+          "profit": null,
+          "bank_after": null
+        },
+        {
+          "time": "19:00",
+          "meeting": "Wolverhampton",
+          "race": "AWC Finals Day At Newcastle 26th March Nursery",
+          "class": "6",
+          "distance": "1m 142y",
+          "horse": "Cloud Summit",
+          "odds": "12/1",
+          "dec": 13.0,
+          "score": 82.3,
+          "gap": 34.14,
+          "stars": 4,
+          "jockey": "Billy Loughnane",
+          "trainer": "G Boughey",
+          "value": true,
+          "status": "pending",
+          "res": null,
+          "pos": null,
+          "stake": 0.09,
+          "profit": null,
+          "bank_after": null
         }
       ],
       "scan": {
         "races": 27,
         "live8": 23,
         "rank1": 23,
-        "nonhcp": 11,
-        "clean": 9,
+        "nonhcp": 13,
+        "clean": 11,
         "no_price": 0,
-        "missing_flag": 0
+        "missing_flag": 23
       },
       "settled": false,
-      "pending": 2,
+      "pending": 4,
       "voids": 0,
       "bets": 7,
       "wins": 1,
       "staked": 0.63,
       "returned": 0.41,
       "profit": -0.22,
-      "bank_start": 18.86,
-      "bank_end": 18.64
+      "bank_start": 18.94,
+      "bank_end": 18.72
     }
   ],
   "equity": [
@@ -12996,407 +13749,407 @@
     },
     {
       "date": "2026-07-28",
-      "bank": 13.88
+      "bank": 14.16
     },
     {
       "date": "2026-07-31",
-      "bank": 13.88
+      "bank": 14.16
     },
     {
       "date": "2026-08-01",
-      "bank": 13.88
+      "bank": 14.16
     },
     {
       "date": "2026-08-04",
-      "bank": 13.94
+      "bank": 14.22
     },
     {
       "date": "2026-08-07",
-      "bank": 13.94
+      "bank": 14.22
     },
     {
       "date": "2026-08-08",
-      "bank": 13.8
+      "bank": 14.08
     },
     {
       "date": "2026-08-09",
-      "bank": 13.99
+      "bank": 14.62
     },
     {
       "date": "2026-08-10",
-      "bank": 14.23
+      "bank": 14.86
     },
     {
       "date": "2026-08-11",
-      "bank": 14.16
+      "bank": 14.79
     },
     {
       "date": "2026-08-12",
-      "bank": 14.16
+      "bank": 14.79
     },
     {
       "date": "2026-08-15",
-      "bank": 14.16
+      "bank": 14.79
     },
     {
       "date": "2026-08-18",
-      "bank": 14.09
+      "bank": 14.72
     },
     {
       "date": "2026-08-21",
-      "bank": 14.02
+      "bank": 14.65
     },
     {
       "date": "2026-08-24",
-      "bank": 14.04
+      "bank": 14.67
     },
     {
       "date": "2026-08-25",
-      "bank": 13.97
+      "bank": 14.6
     },
     {
       "date": "2026-08-27",
-      "bank": 13.97
+      "bank": 14.6
     },
     {
       "date": "2026-08-28",
-      "bank": 13.9
+      "bank": 14.53
     },
     {
       "date": "2026-08-29",
-      "bank": 13.9
+      "bank": 14.46
     },
     {
       "date": "2026-08-31",
-      "bank": 13.9
+      "bank": 14.46
     },
     {
       "date": "2026-09-02",
-      "bank": 13.9
+      "bank": 14.39
     },
     {
       "date": "2026-09-04",
-      "bank": 13.9
+      "bank": 14.39
     },
     {
       "date": "2026-09-07",
-      "bank": 13.9
+      "bank": 14.39
     },
     {
       "date": "2026-09-08",
-      "bank": 13.9
+      "bank": 14.39
     },
     {
       "date": "2026-09-12",
-      "bank": 14.08
+      "bank": 14.76
     },
     {
       "date": "2026-09-16",
-      "bank": 14.08
+      "bank": 14.76
     },
     {
       "date": "2026-09-17",
-      "bank": 14.08
+      "bank": 14.76
     },
     {
       "date": "2026-09-18",
-      "bank": 13.94
+      "bank": 14.73
     },
     {
       "date": "2026-09-19",
-      "bank": 13.94
+      "bank": 14.73
     },
     {
       "date": "2026-09-20",
-      "bank": 13.94
+      "bank": 14.73
     },
     {
       "date": "2026-09-21",
-      "bank": 13.94
+      "bank": 14.73
     },
     {
       "date": "2026-09-23",
-      "bank": 13.94
+      "bank": 14.73
     },
     {
       "date": "2026-09-24",
-      "bank": 13.94
+      "bank": 14.73
     },
     {
       "date": "2026-09-27",
-      "bank": 13.94
+      "bank": 14.89
     },
     {
       "date": "2026-09-28",
-      "bank": 13.94
+      "bank": 14.89
     },
     {
       "date": "2026-09-29",
-      "bank": 13.94
+      "bank": 14.89
     },
     {
       "date": "2026-09-30",
-      "bank": 13.94
+      "bank": 14.82
     },
     {
       "date": "2026-10-04",
-      "bank": 13.94
+      "bank": 14.82
     },
     {
       "date": "2026-10-08",
-      "bank": 13.94
+      "bank": 14.82
     },
     {
       "date": "2026-10-09",
-      "bank": 13.94
+      "bank": 14.82
     },
     {
       "date": "2026-10-10",
-      "bank": 16.31
+      "bank": 17.2
     },
     {
       "date": "2026-10-11",
-      "bank": 16.31
+      "bank": 17.2
     },
     {
       "date": "2026-10-12",
-      "bank": 16.44
+      "bank": 17.35
     },
     {
       "date": "2026-10-14",
-      "bank": 16.44
+      "bank": 17.35
     },
     {
       "date": "2026-10-15",
-      "bank": 16.6
+      "bank": 17.53
     },
     {
       "date": "2026-10-22",
-      "bank": 16.6
+      "bank": 17.53
     },
     {
       "date": "2026-10-24",
-      "bank": 16.6
+      "bank": 17.53
     },
     {
       "date": "2026-10-27",
-      "bank": 16.6
+      "bank": 17.53
     },
     {
       "date": "2026-10-29",
-      "bank": 16.44
+      "bank": 17.35
     },
     {
       "date": "2026-10-31",
-      "bank": 16.44
+      "bank": 17.35
     },
     {
       "date": "2026-11-04",
-      "bank": 16.73
+      "bank": 17.66
     },
     {
       "date": "2026-11-06",
-      "bank": 17.95
+      "bank": 18.94
     },
     {
       "date": "2026-11-07",
-      "bank": 18.08
+      "bank": 19.23
     },
     {
       "date": "2026-11-08",
-      "bank": 18.31
+      "bank": 19.48
     },
     {
       "date": "2026-11-09",
-      "bank": 20.52
+      "bank": 21.79
     },
     {
       "date": "2026-11-10",
-      "bank": 24.55
+      "bank": 26.22
     },
     {
       "date": "2026-11-11",
-      "bank": 24.78
+      "bank": 26.48
     },
     {
       "date": "2026-11-12",
-      "bank": 24.6
+      "bank": 26.29
     },
     {
       "date": "2026-11-13",
-      "bank": 24.36
+      "bank": 26.03
     },
     {
       "date": "2026-11-14",
-      "bank": 23.76
+      "bank": 25.38
     },
     {
       "date": "2026-11-15",
-      "bank": 22.92
+      "bank": 24.51
     },
     {
       "date": "2026-11-16",
-      "bank": 22.92
+      "bank": 24.51
     },
     {
       "date": "2026-11-17",
-      "bank": 22.77
+      "bank": 24.36
     },
     {
       "date": "2026-11-18",
-      "bank": 22.59
+      "bank": 24.58
     },
     {
       "date": "2026-11-19",
-      "bank": 22.19
+      "bank": 23.91
     },
     {
       "date": "2026-11-20",
-      "bank": 22.25
+      "bank": 23.85
     },
     {
       "date": "2026-11-21",
-      "bank": 21.92
+      "bank": 23.37
     },
     {
       "date": "2026-11-22",
-      "bank": 21.17
+      "bank": 22.58
     },
     {
       "date": "2026-11-23",
-      "bank": 21.39
-    },
-    {
-      "date": "2026-11-24",
-      "bank": 21.34
-    },
-    {
-      "date": "2026-11-25",
-      "bank": 21.08
-    },
-    {
-      "date": "2026-11-26",
       "bank": 22.84
     },
     {
+      "date": "2026-11-24",
+      "bank": 22.57
+    },
+    {
+      "date": "2026-11-25",
+      "bank": 22.2
+    },
+    {
+      "date": "2026-11-26",
+      "bank": 24.11
+    },
+    {
       "date": "2026-11-27",
-      "bank": 22.29
+      "bank": 23.51
     },
     {
       "date": "2026-11-28",
-      "bank": 22.73
+      "bank": 23.75
     },
     {
       "date": "2026-11-29",
-      "bank": 22.4
+      "bank": 23.39
     },
     {
       "date": "2026-11-30",
-      "bank": 22.18
+      "bank": 23.03
     },
     {
       "date": "2026-12-01",
-      "bank": 22.46
+      "bank": 23.31
     },
     {
       "date": "2026-12-02",
-      "bank": 22.13
+      "bank": 22.95
     },
     {
       "date": "2026-12-03",
-      "bank": 22.09
+      "bank": 22.8
     },
     {
       "date": "2026-12-04",
-      "bank": 21.54
+      "bank": 22.25
     },
     {
       "date": "2026-12-05",
-      "bank": 21.39
+      "bank": 22.49
     },
     {
       "date": "2026-12-06",
-      "bank": 21.14
+      "bank": 22.24
     },
     {
       "date": "2026-12-07",
-      "bank": 20.71
+      "bank": 21.68
     },
     {
       "date": "2026-12-08",
-      "bank": 20.61
+      "bank": 21.35
     },
     {
       "date": "2026-12-09",
-      "bank": 20.16
+      "bank": 20.87
     },
     {
       "date": "2026-12-10",
-      "bank": 20.42
+      "bank": 21.02
     },
     {
       "date": "2026-12-11",
-      "bank": 20.32
+      "bank": 20.91
     },
     {
       "date": "2026-12-12",
-      "bank": 20.6
+      "bank": 21.16
     },
     {
       "date": "2026-12-13",
-      "bank": 20.36
+      "bank": 20.9
     },
     {
       "date": "2026-12-14",
-      "bank": 19.86
+      "bank": 20.4
     },
     {
       "date": "2026-12-15",
-      "bank": 19.86
+      "bank": 20.4
     },
     {
       "date": "2026-12-16",
-      "bank": 19.74
+      "bank": 20.18
     },
     {
       "date": "2026-12-17",
-      "bank": 19.47
+      "bank": 19.91
     },
     {
       "date": "2026-12-18",
-      "bank": 19.07
+      "bank": 19.41
     },
     {
       "date": "2026-12-19",
-      "bank": 18.52
+      "bank": 18.73
     },
     {
       "date": "2026-12-20",
-      "bank": 18.52
+      "bank": 18.73
     },
     {
       "date": "2026-12-21",
-      "bank": 18.16
+      "bank": 18.37
     },
     {
       "date": "2026-12-22",
-      "bank": 18.43
+      "bank": 18.64
     },
     {
       "date": "2026-12-26",
-      "bank": 18.18
+      "bank": 18.39
     },
     {
       "date": "2026-12-27",
-      "bank": 18.64
+      "bank": 18.83
     },
     {
       "date": "2026-12-28",
-      "bank": 18.86
+      "bank": 18.94
     },
     {
       "date": "2026-12-29",
-      "bank": 18.64
+      "bank": 18.72
     }
   ]
 }
