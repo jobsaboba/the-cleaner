@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-30T05:12:02+00:00",
+  "generated": "2026-12-30T13:17:02+00:00",
   "latest": "2026-12-30",
   "rule": {
     "min_runners": 8,
@@ -19,27 +19,27 @@
     "first_day": "2026-01-01",
     "last_day": "2026-12-30",
     "first_bet": "2026-01-01",
-    "last_bet": "2026-12-29",
-    "bets": 388,
-    "wins": 127,
+    "last_bet": "2026-12-30",
+    "bets": 389,
+    "wins": 128,
     "losses": 261,
-    "strike": 32.7,
-    "staked": 37.9,
-    "returned": 46.8,
-    "profit": 8.9,
-    "roi": 23.5,
+    "strike": 32.9,
+    "staked": 37.99,
+    "returned": 47.09,
+    "profit": 9.1,
+    "roi": 24.0,
     "bank_start": 10.0,
-    "bank_end": 18.9,
+    "bank_end": 19.1,
     "peak": 26.74,
     "low": 9.95,
     "max_drawdown_pct": -31.6,
     "max_losing_run": 17,
-    "pending": 1,
+    "pending": 0,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 19.4,
-    "flat_profit": 7.0,
-    "flat_roi": 36.1,
+    "flat_staked": 19.45,
+    "flat_profit": 7.12,
+    "flat_roi": 36.6,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 146,
-        "wins": 30,
-        "staked": 14.85,
-        "profit": -4.13,
-        "roi": -27.8,
-        "strike": 20.5
+        "bets": 147,
+        "wins": 31,
+        "staked": 14.94,
+        "profit": -3.93,
+        "roi": -26.3,
+        "strike": 21.1
       }
     ],
     "recent": [
+      {
+        "time": "12:30",
+        "meeting": "Taunton",
+        "race": "Boyle Sports Now Open In Taunton Juvenile Hurdle (GBB Race)",
+        "class": "4",
+        "distance": "2m 104y",
+        "horse": "Pass The Buck",
+        "odds": "9/4",
+        "dec": 3.25,
+        "score": 79.2,
+        "gap": 12.75,
+        "stars": 4,
+        "jockey": "Paul O'Brien",
+        "trainer": "Harry Derham",
+        "value": false,
+        "status": "won",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.09,
+        "profit": 0.2,
+        "bank_after": 19.1,
+        "date": "2026-12-30"
+      },
       {
         "time": "15:33",
         "meeting": "Limerick",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 19.04,
-        "date": "2026-12-28"
-      },
-      {
-        "time": "14:35",
-        "meeting": "Leopardstown",
-        "race": "Savills Chase (Grade 1)",
-        "class": "1",
-        "distance": "3m 100y",
-        "horse": "Gaelic Warrior",
-        "odds": "7/4",
-        "dec": 2.75,
-        "score": 278.0,
-        "gap": 117.34,
-        "stars": 5,
-        "jockey": "Paul Townend",
-        "trainer": "W P Mullins",
-        "value": false,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 3,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.14,
         "date": "2026-12-28"
       }
     ]
@@ -13375,12 +13375,12 @@
           "jockey": "Paul O'Brien",
           "trainer": "Harry Derham",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": 0.2,
+          "bank_after": 19.1
         }
       ],
       "scan": {
@@ -13392,16 +13392,16 @@
         "no_price": 0,
         "missing_flag": 0
       },
-      "settled": false,
-      "pending": 1,
+      "settled": true,
+      "pending": 0,
       "voids": 0,
-      "bets": 0,
-      "wins": 0,
-      "staked": 0.0,
-      "returned": 0.0,
-      "profit": null,
+      "bets": 1,
+      "wins": 1,
+      "staked": 0.09,
+      "returned": 0.29,
+      "profit": 0.2,
       "bank_start": 18.9,
-      "bank_end": 18.9
+      "bank_end": 19.1
     }
   ],
   "equity": [
@@ -14155,7 +14155,7 @@
     },
     {
       "date": "2026-12-30",
-      "bank": 18.9
+      "bank": 19.1
     }
   ]
 }
