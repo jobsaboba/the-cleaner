@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-31T13:17:01+00:00",
+  "generated": "2026-12-31T14:17:01+00:00",
   "latest": "2026-12-31",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2026-12-31",
     "first_bet": "2026-01-01",
     "last_bet": "2026-12-31",
-    "bets": 390,
-    "wins": 128,
+    "bets": 391,
+    "wins": 129,
     "losses": 262,
-    "strike": 32.8,
-    "staked": 38.09,
-    "returned": 47.09,
-    "profit": 9.0,
-    "roi": 23.6,
+    "strike": 33.0,
+    "staked": 38.19,
+    "returned": 47.42,
+    "profit": 9.23,
+    "roi": 24.2,
     "bank_start": 10.0,
-    "bank_end": 19.0,
+    "bank_end": 19.23,
     "peak": 26.74,
     "low": 9.95,
     "max_drawdown_pct": -31.6,
     "max_losing_run": 17,
-    "pending": 4,
+    "pending": 3,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 19.5,
-    "flat_profit": 7.07,
-    "flat_roi": 36.2,
+    "flat_staked": 19.55,
+    "flat_profit": 7.18,
+    "flat_roi": 36.7,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 148,
-        "wins": 31,
-        "staked": 15.04,
-        "profit": -4.03,
-        "roi": -26.8,
-        "strike": 20.9
+        "bets": 149,
+        "wins": 32,
+        "staked": 15.14,
+        "profit": -3.8,
+        "roi": -25.1,
+        "strike": 21.5
       }
     ],
     "recent": [
+      {
+        "time": "13:31",
+        "meeting": "Punchestown",
+        "race": "Download The Tote App 3-Y-O Maiden Hurdle",
+        "class": "",
+        "distance": "2m 105y",
+        "horse": "Noble Sea",
+        "odds": "9/4",
+        "dec": 3.25,
+        "score": 157.6,
+        "gap": 76.41,
+        "stars": 4,
+        "jockey": "Paul Townend",
+        "trainer": "W P Mullins",
+        "value": false,
+        "status": "won",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.1,
+        "profit": 0.23,
+        "bank_after": 19.23,
+        "date": "2026-12-31"
+      },
       {
         "time": "12:21",
         "meeting": "Punchestown",
@@ -403,29 +426,6 @@
         "profit": -0.09,
         "bank_after": 18.85,
         "date": "2026-12-29"
-      },
-      {
-        "time": "15:10",
-        "meeting": "Leopardstown",
-        "race": "Tattersalls Ireland MSL Mercedes-Benz Sales Bumper",
-        "class": "",
-        "distance": "2m 34y",
-        "horse": "Julius Caesar",
-        "odds": "3/1",
-        "dec": 4.0,
-        "score": 96.3,
-        "gap": 42.67,
-        "stars": 4,
-        "jockey": "Mr P W Mullins",
-        "trainer": "W P Mullins",
-        "value": false,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 18.94,
-        "date": "2026-12-28"
       }
     ]
   },
@@ -13443,12 +13443,12 @@
           "jockey": "Paul Townend",
           "trainer": "W P Mullins",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": 0.23,
+          "bank_after": 19.23
         },
         {
           "time": "15:25",
@@ -13527,15 +13527,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 4,
+      "pending": 3,
       "voids": 0,
-      "bets": 1,
-      "wins": 0,
-      "staked": 0.1,
-      "returned": 0.0,
-      "profit": -0.1,
+      "bets": 2,
+      "wins": 1,
+      "staked": 0.2,
+      "returned": 0.33,
+      "profit": 0.13,
       "bank_start": 19.1,
-      "bank_end": 19.0
+      "bank_end": 19.23
     }
   ],
   "equity": [
@@ -14293,7 +14293,7 @@
     },
     {
       "date": "2026-12-31",
-      "bank": 19.0
+      "bank": 19.23
     }
   ]
 }
