@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-31T05:12:02+00:00",
+  "generated": "2026-12-31T13:17:01+00:00",
   "latest": "2026-12-31",
   "rule": {
     "min_runners": 8,
@@ -19,27 +19,27 @@
     "first_day": "2026-01-01",
     "last_day": "2026-12-31",
     "first_bet": "2026-01-01",
-    "last_bet": "2026-12-30",
-    "bets": 389,
+    "last_bet": "2026-12-31",
+    "bets": 390,
     "wins": 128,
-    "losses": 261,
-    "strike": 32.9,
-    "staked": 37.99,
+    "losses": 262,
+    "strike": 32.8,
+    "staked": 38.09,
     "returned": 47.09,
-    "profit": 9.1,
-    "roi": 24.0,
+    "profit": 9.0,
+    "roi": 23.6,
     "bank_start": 10.0,
-    "bank_end": 19.1,
+    "bank_end": 19.0,
     "peak": 26.74,
     "low": 9.95,
     "max_drawdown_pct": -31.6,
     "max_losing_run": 17,
-    "pending": 5,
+    "pending": 4,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 19.45,
-    "flat_profit": 7.12,
-    "flat_roi": 36.6,
+    "flat_staked": 19.5,
+    "flat_profit": 7.07,
+    "flat_roi": 36.2,
     "months": [
       {
         "month": "2026-01",
@@ -142,15 +142,38 @@
       },
       {
         "month": "2026-12",
-        "bets": 147,
+        "bets": 148,
         "wins": 31,
-        "staked": 14.94,
-        "profit": -3.93,
-        "roi": -26.3,
-        "strike": 21.1
+        "staked": 15.04,
+        "profit": -4.03,
+        "roi": -26.8,
+        "strike": 20.9
       }
     ],
     "recent": [
+      {
+        "time": "12:21",
+        "meeting": "Punchestown",
+        "race": "Tote's Cheers To 2027 Beginners Chase",
+        "class": "",
+        "distance": "3m",
+        "horse": "Largy Hill",
+        "odds": "7/2",
+        "dec": 4.5,
+        "score": 187.6,
+        "gap": 99.52,
+        "stars": 4,
+        "jockey": "Paul Townend",
+        "trainer": "W P Mullins",
+        "value": true,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.0,
+        "date": "2026-12-31"
+      },
       {
         "time": "12:30",
         "meeting": "Taunton",
@@ -402,29 +425,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 18.94,
-        "date": "2026-12-28"
-      },
-      {
-        "time": "14:50",
-        "meeting": "Southwell",
-        "race": "AWC Finals Day At Newcastle 26th March Nursery (GBBPlus Race)",
-        "class": "4",
-        "distance": "1m 13y",
-        "horse": "National Pride",
-        "odds": "7/2",
-        "dec": 4.5,
-        "score": 75.5,
-        "gap": 12.39,
-        "stars": 3,
-        "jockey": "Cieren Fallon",
-        "trainer": "W J Haggas",
-        "value": false,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.04,
         "date": "2026-12-28"
       }
     ]
@@ -13421,12 +13421,12 @@
           "jockey": "Paul Townend",
           "trainer": "W P Mullins",
           "value": true,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.0
         },
         {
           "time": "13:31",
@@ -13527,15 +13527,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 5,
+      "pending": 4,
       "voids": 0,
-      "bets": 0,
+      "bets": 1,
       "wins": 0,
-      "staked": 0.0,
+      "staked": 0.1,
       "returned": 0.0,
-      "profit": null,
+      "profit": -0.1,
       "bank_start": 19.1,
-      "bank_end": 19.1
+      "bank_end": 19.0
     }
   ],
   "equity": [
@@ -14293,7 +14293,7 @@
     },
     {
       "date": "2026-12-31",
-      "bank": 19.1
+      "bank": 19.0
     }
   ]
 }
