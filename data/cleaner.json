@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2027-01-01T13:17:01+00:00",
+  "generated": "2027-01-01T13:47:02+00:00",
   "latest": "2027-01-01",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2027-01-01",
     "first_bet": "2026-01-01",
     "last_bet": "2027-01-01",
-    "bets": 396,
-    "wins": 130,
+    "bets": 397,
+    "wins": 131,
     "losses": 266,
-    "strike": 32.8,
-    "staked": 38.69,
-    "returned": 47.61,
-    "profit": 8.92,
-    "roi": 23.1,
+    "strike": 33.0,
+    "staked": 38.78,
+    "returned": 47.88,
+    "profit": 9.1,
+    "roi": 23.5,
     "bank_start": 10.0,
-    "bank_end": 18.92,
+    "bank_end": 19.1,
     "peak": 26.74,
     "low": 9.95,
     "max_drawdown_pct": -31.6,
     "max_losing_run": 17,
-    "pending": 3,
+    "pending": 2,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 19.8,
-    "flat_profit": 7.03,
-    "flat_roi": 35.5,
+    "flat_staked": 19.85,
+    "flat_profit": 7.13,
+    "flat_roi": 35.9,
     "months": [
       {
         "month": "2026-01",
@@ -151,15 +151,38 @@
       },
       {
         "month": "2027-01",
-        "bets": 2,
-        "wins": 0,
-        "staked": 0.2,
-        "profit": -0.2,
-        "roi": -100.0,
-        "strike": 0.0
+        "bets": 3,
+        "wins": 1,
+        "staked": 0.29,
+        "profit": -0.02,
+        "roi": -6.9,
+        "strike": 33.3
       }
     ],
     "recent": [
+      {
+        "time": "13:10",
+        "meeting": "Tramore",
+        "race": "Ryans Cleaning Services Maiden Hurdle",
+        "class": "",
+        "distance": "2m 5f 120y",
+        "horse": "Manuscrit",
+        "odds": "2/1",
+        "dec": 3.0,
+        "score": 166.6,
+        "gap": 121.4,
+        "stars": 4,
+        "jockey": "Paul Townend",
+        "trainer": "W P Mullins",
+        "value": false,
+        "status": "won",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.09,
+        "profit": 0.18,
+        "bank_after": 19.1,
+        "date": "2027-01-01"
+      },
       {
         "time": "12:20",
         "meeting": "Exeter",
@@ -411,29 +434,6 @@
         "stake": 0.09,
         "profit": 0.32,
         "bank_after": 18.72,
-        "date": "2026-12-29"
-      },
-      {
-        "time": "13:10",
-        "meeting": "Kelso",
-        "race": "Border Chainsaw & Stihl Maiden Hurdle (GBB Race) (Div 2)",
-        "class": "4",
-        "distance": "2m 51y",
-        "horse": "King Kubala",
-        "odds": "5/2",
-        "dec": 3.5,
-        "score": 58.8,
-        "gap": 13.38,
-        "stars": 4,
-        "jockey": "Ryan Mania",
-        "trainer": "A M Thomson",
-        "value": true,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.09,
-        "profit": -0.09,
-        "bank_after": 18.4,
         "date": "2026-12-29"
       }
     ]
@@ -13608,12 +13608,12 @@
           "jockey": "Paul Townend",
           "trainer": "W P Mullins",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": 0.18,
+          "bank_after": 19.1
         },
         {
           "time": "14:20",
@@ -13633,7 +13633,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.09,
+          "stake": 0.1,
           "profit": null,
           "bank_after": null
         },
@@ -13655,7 +13655,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.09,
+          "stake": 0.1,
           "profit": null,
           "bank_after": null
         }
@@ -13670,15 +13670,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 3,
+      "pending": 2,
       "voids": 0,
-      "bets": 2,
-      "wins": 0,
-      "staked": 0.2,
-      "returned": 0.0,
-      "profit": -0.2,
+      "bets": 3,
+      "wins": 1,
+      "staked": 0.29,
+      "returned": 0.27,
+      "profit": -0.02,
       "bank_start": 19.12,
-      "bank_end": 18.92
+      "bank_end": 19.1
     }
   ],
   "equity": [
@@ -14440,7 +14440,7 @@
     },
     {
       "date": "2027-01-01",
-      "bank": 18.92
+      "bank": 19.1
     }
   ]
 }
