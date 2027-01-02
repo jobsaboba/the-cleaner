@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2027-01-02T13:17:02+00:00",
+  "generated": "2027-01-02T13:47:02+00:00",
   "latest": "2027-01-02",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2027-01-02",
     "first_bet": "2026-01-01",
     "last_bet": "2027-01-02",
-    "bets": 400,
-    "wins": 132,
+    "bets": 401,
+    "wins": 133,
     "losses": 268,
-    "strike": 33.0,
-    "staked": 39.07,
-    "returned": 48.04,
-    "profit": 8.97,
-    "roi": 23.0,
+    "strike": 33.2,
+    "staked": 39.16,
+    "returned": 48.31,
+    "profit": 9.15,
+    "roi": 23.4,
     "bank_start": 10.0,
-    "bank_end": 18.97,
+    "bank_end": 19.15,
     "peak": 26.74,
     "low": 9.95,
     "max_drawdown_pct": -31.6,
     "max_losing_run": 17,
-    "pending": 6,
+    "pending": 5,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 20.0,
-    "flat_profit": 7.07,
-    "flat_roi": 35.3,
+    "flat_staked": 20.05,
+    "flat_profit": 7.17,
+    "flat_roi": 35.7,
     "months": [
       {
         "month": "2026-01",
@@ -151,15 +151,38 @@
       },
       {
         "month": "2027-01",
-        "bets": 6,
-        "wins": 2,
-        "staked": 0.58,
-        "profit": -0.15,
-        "roi": -25.9,
-        "strike": 33.3
+        "bets": 7,
+        "wins": 3,
+        "staked": 0.67,
+        "profit": 0.03,
+        "roi": 4.5,
+        "strike": 42.9
       }
     ],
     "recent": [
+      {
+        "time": "13:00",
+        "meeting": "Cork",
+        "race": "ITM Irish Stallion Trail 15th - 16th January Maiden Hurdle",
+        "class": "",
+        "distance": "3m",
+        "horse": "Northern Silence",
+        "odds": "2/1",
+        "dec": 3.0,
+        "score": 46.0,
+        "gap": 11.8,
+        "stars": 5,
+        "jockey": "Danny Gilligan",
+        "trainer": "G Elliott",
+        "value": false,
+        "status": "won",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.09,
+        "profit": 0.18,
+        "bank_after": 19.15,
+        "date": "2027-01-02"
+      },
       {
         "time": "12:00",
         "meeting": "Cork",
@@ -412,29 +435,6 @@
         "profit": -0.1,
         "bank_after": 19.0,
         "date": "2026-12-31"
-      },
-      {
-        "time": "12:30",
-        "meeting": "Taunton",
-        "race": "Boyle Sports Now Open In Taunton Juvenile Hurdle (GBB Race)",
-        "class": "4",
-        "distance": "2m 104y",
-        "horse": "Pass The Buck",
-        "odds": "9/4",
-        "dec": 3.25,
-        "score": 79.2,
-        "gap": 12.75,
-        "stars": 4,
-        "jockey": "Paul O'Brien",
-        "trainer": "Harry Derham",
-        "value": false,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.09,
-        "profit": 0.2,
-        "bank_after": 19.1,
-        "date": "2026-12-30"
       }
     ]
   },
@@ -13720,12 +13720,12 @@
           "jockey": "Danny Gilligan",
           "trainer": "G Elliott",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "won",
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": 0.18,
+          "bank_after": 19.15
         },
         {
           "time": "14:10",
@@ -13745,7 +13745,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.09,
+          "stake": 0.1,
           "profit": null,
           "bank_after": null
         },
@@ -13767,7 +13767,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.09,
+          "stake": 0.1,
           "profit": null,
           "bank_after": null
         },
@@ -13789,7 +13789,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.09,
+          "stake": 0.1,
           "profit": null,
           "bank_after": null
         },
@@ -13811,7 +13811,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.09,
+          "stake": 0.1,
           "profit": null,
           "bank_after": null
         },
@@ -13833,7 +13833,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.09,
+          "stake": 0.1,
           "profit": null,
           "bank_after": null
         }
@@ -13848,15 +13848,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 6,
+      "pending": 5,
       "voids": 0,
-      "bets": 1,
-      "wins": 1,
-      "staked": 0.09,
-      "returned": 0.16,
-      "profit": 0.07,
+      "bets": 2,
+      "wins": 2,
+      "staked": 0.18,
+      "returned": 0.43,
+      "profit": 0.25,
       "bank_start": 18.9,
-      "bank_end": 18.97
+      "bank_end": 19.15
     }
   ],
   "equity": [
@@ -14622,7 +14622,7 @@
     },
     {
       "date": "2027-01-02",
-      "bank": 18.97
+      "bank": 19.15
     }
   ]
 }
