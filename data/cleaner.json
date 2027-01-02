@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2027-01-02T13:47:02+00:00",
+  "generated": "2027-01-02T14:47:02+00:00",
   "latest": "2027-01-02",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2027-01-02",
     "first_bet": "2026-01-01",
     "last_bet": "2027-01-02",
-    "bets": 401,
+    "bets": 402,
     "wins": 133,
-    "losses": 268,
-    "strike": 33.2,
-    "staked": 39.16,
+    "losses": 269,
+    "strike": 33.1,
+    "staked": 39.26,
     "returned": 48.31,
-    "profit": 9.15,
-    "roi": 23.4,
+    "profit": 9.05,
+    "roi": 23.1,
     "bank_start": 10.0,
-    "bank_end": 19.15,
+    "bank_end": 19.05,
     "peak": 26.74,
     "low": 9.95,
     "max_drawdown_pct": -31.6,
     "max_losing_run": 17,
-    "pending": 5,
+    "pending": 4,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 20.05,
-    "flat_profit": 7.17,
-    "flat_roi": 35.7,
+    "flat_staked": 20.1,
+    "flat_profit": 7.12,
+    "flat_roi": 35.4,
     "months": [
       {
         "month": "2026-01",
@@ -151,15 +151,38 @@
       },
       {
         "month": "2027-01",
-        "bets": 7,
+        "bets": 8,
         "wins": 3,
-        "staked": 0.67,
-        "profit": 0.03,
-        "roi": 4.5,
-        "strike": 42.9
+        "staked": 0.77,
+        "profit": -0.07,
+        "roi": -9.1,
+        "strike": 37.5
       }
     ],
     "recent": [
+      {
+        "time": "14:10",
+        "meeting": "Cork",
+        "race": "Mallow Beginners Chase",
+        "class": "",
+        "distance": "2m 3f 100y",
+        "horse": "He's On Fire",
+        "odds": "4/6",
+        "dec": 1.6667,
+        "score": 194.4,
+        "gap": 80.57,
+        "stars": 4,
+        "jockey": "Paul Townend",
+        "trainer": "W P Mullins",
+        "value": false,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 19.05,
+        "date": "2027-01-02"
+      },
       {
         "time": "13:00",
         "meeting": "Cork",
@@ -411,29 +434,6 @@
         "stake": 0.1,
         "profit": 0.23,
         "bank_after": 19.23,
-        "date": "2026-12-31"
-      },
-      {
-        "time": "12:21",
-        "meeting": "Punchestown",
-        "race": "Tote's Cheers To 2027 Beginners Chase",
-        "class": "",
-        "distance": "3m",
-        "horse": "Largy Hill",
-        "odds": "7/2",
-        "dec": 4.5,
-        "score": 187.6,
-        "gap": 99.52,
-        "stars": 4,
-        "jockey": "Paul Townend",
-        "trainer": "W P Mullins",
-        "value": true,
-        "status": "lost",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.1,
-        "profit": -0.1,
-        "bank_after": 19.0,
         "date": "2026-12-31"
       }
     ]
@@ -13742,12 +13742,12 @@
           "jockey": "Paul Townend",
           "trainer": "W P Mullins",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 19.05
         },
         {
           "time": "15:17",
@@ -13848,15 +13848,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 5,
+      "pending": 4,
       "voids": 0,
-      "bets": 2,
+      "bets": 3,
       "wins": 2,
-      "staked": 0.18,
+      "staked": 0.28,
       "returned": 0.43,
-      "profit": 0.25,
+      "profit": 0.15,
       "bank_start": 18.9,
-      "bank_end": 19.15
+      "bank_end": 19.05
     }
   ],
   "equity": [
@@ -14622,7 +14622,7 @@
     },
     {
       "date": "2027-01-02",
-      "bank": 19.15
+      "bank": 19.05
     }
   ]
 }
