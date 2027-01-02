@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2027-01-02T15:47:02+00:00",
+  "generated": "2027-01-02T16:17:01+00:00",
   "latest": "2027-01-02",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2027-01-02",
     "first_bet": "2026-01-01",
     "last_bet": "2027-01-02",
-    "bets": 403,
+    "bets": 404,
     "wins": 133,
-    "losses": 270,
-    "strike": 33.0,
-    "staked": 39.36,
+    "losses": 271,
+    "strike": 32.9,
+    "staked": 39.45,
     "returned": 48.31,
-    "profit": 8.95,
-    "roi": 22.7,
+    "profit": 8.86,
+    "roi": 22.5,
     "bank_start": 10.0,
-    "bank_end": 18.95,
+    "bank_end": 18.86,
     "peak": 26.74,
     "low": 9.95,
     "max_drawdown_pct": -31.6,
     "max_losing_run": 17,
-    "pending": 3,
+    "pending": 2,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 20.15,
-    "flat_profit": 7.07,
-    "flat_roi": 35.1,
+    "flat_staked": 20.2,
+    "flat_profit": 7.02,
+    "flat_roi": 34.7,
     "months": [
       {
         "month": "2026-01",
@@ -151,15 +151,38 @@
       },
       {
         "month": "2027-01",
-        "bets": 9,
+        "bets": 10,
         "wins": 3,
-        "staked": 0.87,
-        "profit": -0.17,
-        "roi": -19.5,
-        "strike": 33.3
+        "staked": 0.96,
+        "profit": -0.26,
+        "roi": -27.1,
+        "strike": 30.0
       }
     ],
     "recent": [
+      {
+        "time": "15:54",
+        "meeting": "Cork",
+        "race": "Irish Stallion Farms EBF Mares (Pro/Am) Flat Race",
+        "class": "",
+        "distance": "2m",
+        "horse": "A Walk To Remember",
+        "odds": "11/8",
+        "dec": 2.375,
+        "score": 136.5,
+        "gap": 116.19,
+        "stars": 4,
+        "jockey": "Mr P W Mullins",
+        "trainer": "W P Mullins",
+        "value": false,
+        "status": "lost",
+        "res": "PLACE",
+        "pos": 2,
+        "stake": 0.09,
+        "profit": -0.09,
+        "bank_after": 18.86,
+        "date": "2027-01-02"
+      },
       {
         "time": "15:17",
         "meeting": "Cork",
@@ -411,29 +434,6 @@
         "stake": 0.1,
         "profit": -0.1,
         "bank_after": 19.22,
-        "date": "2026-12-31"
-      },
-      {
-        "time": "15:25",
-        "meeting": "Uttoxeter",
-        "race": "QuinnBet Mares' Open Maiden NH Flat Race (GBB Race)",
-        "class": "5",
-        "distance": "1m 7f 168y",
-        "horse": "Mifa D'airy",
-        "odds": "10/11",
-        "dec": 1.9091,
-        "score": 114.6,
-        "gap": 84.15,
-        "stars": 5,
-        "jockey": "Harry Skelton",
-        "trainer": "D Skelton",
-        "value": false,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.1,
-        "profit": 0.09,
-        "bank_after": 19.32,
         "date": "2026-12-31"
       }
     ]
@@ -13786,12 +13786,12 @@
           "jockey": "Mr P W Mullins",
           "trainer": "W P Mullins",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.09,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.09,
+          "bank_after": 18.86
         },
         {
           "time": "16:10",
@@ -13848,15 +13848,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 3,
+      "pending": 2,
       "voids": 0,
-      "bets": 4,
+      "bets": 5,
       "wins": 2,
-      "staked": 0.38,
+      "staked": 0.47,
       "returned": 0.43,
-      "profit": 0.05,
+      "profit": -0.04,
       "bank_start": 18.9,
-      "bank_end": 18.95
+      "bank_end": 18.86
     }
   ],
   "equity": [
@@ -14622,7 +14622,7 @@
     },
     {
       "date": "2027-01-02",
-      "bank": 18.95
+      "bank": 18.86
     }
   ]
 }
