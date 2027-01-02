@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2027-01-02T14:47:02+00:00",
+  "generated": "2027-01-02T15:47:02+00:00",
   "latest": "2027-01-02",
   "rule": {
     "min_runners": 8,
@@ -20,26 +20,26 @@
     "last_day": "2027-01-02",
     "first_bet": "2026-01-01",
     "last_bet": "2027-01-02",
-    "bets": 402,
+    "bets": 403,
     "wins": 133,
-    "losses": 269,
-    "strike": 33.1,
-    "staked": 39.26,
+    "losses": 270,
+    "strike": 33.0,
+    "staked": 39.36,
     "returned": 48.31,
-    "profit": 9.05,
-    "roi": 23.1,
+    "profit": 8.95,
+    "roi": 22.7,
     "bank_start": 10.0,
-    "bank_end": 19.05,
+    "bank_end": 18.95,
     "peak": 26.74,
     "low": 9.95,
     "max_drawdown_pct": -31.6,
     "max_losing_run": 17,
-    "pending": 4,
+    "pending": 3,
     "voids": 0,
     "flat_stake": 0.05,
-    "flat_staked": 20.1,
-    "flat_profit": 7.12,
-    "flat_roi": 35.4,
+    "flat_staked": 20.15,
+    "flat_profit": 7.07,
+    "flat_roi": 35.1,
     "months": [
       {
         "month": "2026-01",
@@ -151,15 +151,38 @@
       },
       {
         "month": "2027-01",
-        "bets": 8,
+        "bets": 9,
         "wins": 3,
-        "staked": 0.77,
-        "profit": -0.07,
-        "roi": -9.1,
-        "strike": 37.5
+        "staked": 0.87,
+        "profit": -0.17,
+        "roi": -19.5,
+        "strike": 33.3
       }
     ],
     "recent": [
+      {
+        "time": "15:17",
+        "meeting": "Cork",
+        "race": "William Hill Challenge Series Beginners Chase",
+        "class": "",
+        "distance": "2m 4f",
+        "horse": "Might Be The One",
+        "odds": "5/2",
+        "dec": 3.5,
+        "score": 95.2,
+        "gap": 44.42,
+        "stars": 5,
+        "jockey": "Darragh O'Keeffe",
+        "trainer": "A McNamara",
+        "value": false,
+        "status": "lost",
+        "res": "LOSE",
+        "pos": 7,
+        "stake": 0.1,
+        "profit": -0.1,
+        "bank_after": 18.95,
+        "date": "2027-01-02"
+      },
       {
         "time": "14:10",
         "meeting": "Cork",
@@ -411,29 +434,6 @@
         "stake": 0.1,
         "profit": 0.09,
         "bank_after": 19.32,
-        "date": "2026-12-31"
-      },
-      {
-        "time": "13:31",
-        "meeting": "Punchestown",
-        "race": "Download The Tote App 3-Y-O Maiden Hurdle",
-        "class": "",
-        "distance": "2m 105y",
-        "horse": "Noble Sea",
-        "odds": "9/4",
-        "dec": 3.25,
-        "score": 157.6,
-        "gap": 76.41,
-        "stars": 4,
-        "jockey": "Paul Townend",
-        "trainer": "W P Mullins",
-        "value": false,
-        "status": "won",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.1,
-        "profit": 0.23,
-        "bank_after": 19.23,
         "date": "2026-12-31"
       }
     ]
@@ -13764,12 +13764,12 @@
           "jockey": "Darragh O'Keeffe",
           "trainer": "A McNamara",
           "value": false,
-          "status": "pending",
-          "res": null,
-          "pos": null,
+          "status": "lost",
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.1,
-          "profit": null,
-          "bank_after": null
+          "profit": -0.1,
+          "bank_after": 18.95
         },
         {
           "time": "15:54",
@@ -13789,7 +13789,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.1,
+          "stake": 0.09,
           "profit": null,
           "bank_after": null
         },
@@ -13811,7 +13811,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.1,
+          "stake": 0.09,
           "profit": null,
           "bank_after": null
         },
@@ -13833,7 +13833,7 @@
           "status": "pending",
           "res": null,
           "pos": null,
-          "stake": 0.1,
+          "stake": 0.09,
           "profit": null,
           "bank_after": null
         }
@@ -13848,15 +13848,15 @@
         "missing_flag": 0
       },
       "settled": false,
-      "pending": 4,
+      "pending": 3,
       "voids": 0,
-      "bets": 3,
+      "bets": 4,
       "wins": 2,
-      "staked": 0.28,
+      "staked": 0.38,
       "returned": 0.43,
-      "profit": 0.15,
+      "profit": 0.05,
       "bank_start": 18.9,
-      "bank_end": 19.05
+      "bank_end": 18.95
     }
   ],
   "equity": [
@@ -14622,7 +14622,7 @@
     },
     {
       "date": "2027-01-02",
-      "bank": 19.05
+      "bank": 18.95
     }
   ]
 }
